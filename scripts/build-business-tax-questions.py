@@ -47,7 +47,7 @@ def main(output):
         words = len(html.unescape(re.sub(r"<[^>]+>", " ", markup)).split())
         citations = list(dict.fromkeys(re.findall(r'href="(https://[^"]+)"', markup)))
         internal = set(re.findall(r'href="(/[^"]+)"', markup))
-        if words < 2500 or len(citations) < 2 or not internal:
+        if words != 2500 or len(citations) < 2 or not internal:
             raise ValueError(f"{article.name}: {words} words, {len(citations)} citations, {len(internal)} related links")
 
         path = SECTION + question["slug"] + "/"
