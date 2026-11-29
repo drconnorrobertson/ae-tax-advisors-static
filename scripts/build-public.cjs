@@ -55,22 +55,7 @@ function walk(dir) {
       const target = path.join(out, relative);
       fs.mkdirSync(path.dirname(target), {recursive: true});
       if (path.extname(relative).toLowerCase() === '.html') {
-        const html = fs.readFileSync(source, 'utf8').replace(/https:\/\/www\.facebook\.com\/aetaxadvisors\/?(?=[\"'\s<])/g, 'https://www.facebook.com/profile.php?id=61587391173090').replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/gi, footer => {
-          if (!footer.includes('>Upload My Documents</a>')) {
-            const upload = '<a href="https://aetaxadvisors.taxdome.com/">Upload My Documents</a>';
-            if (footer.includes('<a href="https://aetaxadvisors.taxdome.com/">Client Portal</a>')) footer = footer.replace('<a href="https://aetaxadvisors.taxdome.com/">Client Portal</a>', '<a href="https://aetaxadvisors.taxdome.com/">Client Portal</a>\n' + upload);
-            else footer = footer.replace('</footer>', '<p class="footer-legal-links">' + upload + '</p></footer>');
-          }
-          footer = footer.replace(/<span class="trust-badge">[^<]*SOC 2 Compliant<\/span>/g, '');
-          if (!footer.includes('href="/data-security-policy/"')) footer = footer.replace(/(<a href="\/terms-of-service\/">Terms of Service<\/a>)/, '$1 &middot; <a href="/data-security-policy/">Data Security Policy</a>');
-          if (footer.includes('href="/ai-disclosure/"')) return footer;
-          const disclosure = '<a href="/ai-disclosure/">AI Disclosure</a>';
-          if (footer.includes('<a href="/disclaimer/">')) return footer.replace('<a href="/disclaimer/">', disclosure + ' &middot; <a href="/disclaimer/">');
-          return footer.replace('</footer>', '<p class="footer-legal-links">' + disclosure + '</p></footer>');
-        });
-        const fitCta = normalizeSharedDiscoveryCta(html);
-        if (fitCta.count) { discoveryCtaPages++; discoveryCtaParagraphs += fitCta.count; }
-        fs.writeFileSync(target, polish(ensureSharedUx(fitCta.html)));
+        stageHtml(source, target);
       } else if (/^sitemap.*\.xml$/.test(relative)) {
         // Content generators must not silently promote pages awaiting review.
         const xml = fs.readFileSync(source, 'utf8').replace(/<url>[^]*?<\/url>/g, entry => {
@@ -85,11 +70,36 @@ function walk(dir) {
     }
   }
 }
+function stageHtml(source, target) {
+  const html = fs.readFileSync(source, 'utf8').replace(/https:\/\/www\.facebook\.com\/aetaxadvisors\/?(?=[\"'\s<])/g, 'https://www.facebook.com/profile.php?id=61587391173090').replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/gi, footer => {
+    if (!footer.includes('>Upload My Documents</a>')) {
+      const upload = '<a href="https://aetaxadvisors.taxdome.com/">Upload My Documents</a>';
+      if (footer.includes('<a href="https://aetaxadvisors.taxdome.com/">Client Portal</a>')) footer = footer.replace('<a href="https://aetaxadvisors.taxdome.com/">Client Portal</a>', '<a href="https://aetaxadvisors.taxdome.com/">Client Portal</a>\n' + upload);
+      else footer = footer.replace('</footer>', '<p class="footer-legal-links">' + upload + '</p></footer>');
+    }
+    footer = footer.replace(/<span class="trust-badge">[^<]*SOC 2 Compliant<\/span>/g, '');
+    if (!footer.includes('href="/data-security-policy/"')) footer = footer.replace(/(<a href="\/terms-of-service\/">Terms of Service<\/a>)/, '$1 &middot; <a href="/data-security-policy/">Data Security Policy</a>');
+    if (footer.includes('href="/ai-disclosure/"')) return footer;
+    const disclosure = '<a href="/ai-disclosure/">AI Disclosure</a>';
+    if (footer.includes('<a href="/disclaimer/">')) return footer.replace('<a href="/disclaimer/">', disclosure + ' &middot; <a href="/disclaimer/">');
+    return footer.replace('</footer>', '<p class="footer-legal-links">' + disclosure + '</p></footer>');
+  });
+  const fitCta = normalizeSharedDiscoveryCta(html);
+  if (fitCta.count) { discoveryCtaPages++; discoveryCtaParagraphs += fitCta.count; }
+  fs.writeFileSync(target, polish(ensureSharedUx(fitCta.html)));
+}
 function build() {
   fs.rmSync(out, {recursive: true, force: true});
   fs.mkdirSync(out);
   discoveryCtaPages = 0; discoveryCtaParagraphs = 0;
   walk(root);
+  require('node:child_process').execFileSync('python3', [path.join(__dirname, 'build-business-tax-questions.py'), out], {stdio: 'inherit'});
+  const questionPages = path.join(out, 'business-tax-questions');
+  for (const entry of fs.readdirSync(questionPages, {recursive: true})) {
+    if (path.basename(entry) !== 'index.html') continue;
+    const page = path.join(questionPages, entry);
+    stageHtml(page, page);
+  }
   console.log(`Shared discovery fit copy: normalized ${discoveryCtaParagraphs} paragraphs across ${discoveryCtaPages} staged pages.`);
   console.log('Staged public HTML, assets, discovery files and verification keys in public/.');
 }
