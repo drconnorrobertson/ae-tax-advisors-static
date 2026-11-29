@@ -893,6 +893,11 @@
       "statusCode": 301
     },
     {
+      "source": "/wp-content/uploads/2026/02/AE-Tax-Equipment-Leasing-Strategy.pdf",
+      "destination": "/equipment-leasing/",
+      "statusCode": 301
+    },
+    {
       "source": "/wp-content/:path*",
       "destination": "/",
       "statusCode": 301
