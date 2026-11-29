@@ -291,7 +291,20 @@
             </div>
         </div>
     </section>
-    </main>
+    <!-- str-cluster:average:start -->
+<section class="content-section"><div class="container narrow">
+<h2>Estimate average customer use</h2>
+<p>For a single class of use, enter totals from your eligible guest stays. Where the rules require separate classes of use, use the weighted calculation described above.</p>
+<form id="str-average-stay-form">
+<p><label>Customer-use periods <input type="number" min="1" step="1" name="customer-uses" required></label></p>
+<p><label>Total days in those periods <input type="number" min="1" step="1" name="occupied-days" required></label></p>
+<p><button type="submit" class="btn btn-primary">Calculate average</button></p>
+<output id="str-average-stay-result" aria-live="polite"></output>
+</form>
+<script src="/assets/str-average-stay.js" defer></script>
+</div></section>
+<!-- str-cluster:average:end -->
+</main>
 
 <footer class="ae-site-footer">
         <link rel="stylesheet" href="/assets/footer.css?v=20261001">
