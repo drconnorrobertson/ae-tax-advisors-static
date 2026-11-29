@@ -1,0 +1,186 @@
+# advisor-cost|/pricing/|AE engagement pricing
+Compare the deliverables in an STR advisory proposal before comparing the fee. A return-preparation quote may cover past activity and filing while a planning engagement may review operating decisions before they happen. Ask each firm to specify both.
+## Compare quotes using the same facts
+Give each firm a list of your properties, entities, states, booking channels and prior returns. Ask for line items covering household projections, participation review, coordination with a cost segregation provider, federal and state filing, and follow-up. If a third party issues the engineering report, ask who pays that firm and who checks its schedule against your depreciation records.
+## Price a realistic first year and renewal
+Request one estimate for the full first-year scope and another for recurring filings and ongoing advice. Ask what triggers an additional charge, including property acquisitions, a new entity, a notice, or a prior-year correction. Get the fee and exclusions in writing before the engagement begins.
+# advisor-interview|/bios/|AE Tax Advisors team
+A useful interview tests how the advisor handles the facts of your rental. Give each firm the same scenario and ask who will review it, what they will produce, and how they handle missing evidence.
+## Questions to ask before you hire
+What would you need to evaluate our booking history? How would you compare my hours with a co-host’s? Who reviews the building basis and reconciles it to the study? Who prepares the individual, entity and state returns? Ask whether the person answering these questions will review your work.
+## What a useful answer sounds like
+If you bought in December, a careful advisor should ask for the date the house was ready and available, the listing and calendar history, any permit dependencies, and the dates assets were installed. Ask the firm to walk through a documented example and explain how it updates the plan if the evidence changes.
+# pre-closing-tax-review|https://www.irs.gov/publications/p527|IRS Publication 527
+Arrange the tax review while you can still change the operating plan or underwriting. The advisor needs the property address, proposed closing date, draft settlement figures, and a realistic picture of how the rental will operate.
+## Build the pre-closing file
+Collect the purchase contract, draft closing statement, appraisal or land-value support, renovation plan, inventory of included furnishings and expected listing date. Record who will handle bookings, cleaning and guest calls. Ask which permits, repairs or inspections could keep the house from being available.
+## Stress-test the purchase
+Model a base case and a delayed-opening case with the same debt service. Ask which deductions depend on the opening date, which depend on the owner’s activity, and which records you can collect before closing. Bring local lodging registration and marketplace collection questions into the same review.
+# advisor-handoff|/guides/str-documentation-kit/|STR documentation kit
+A midyear advisor change works best when the incoming advisor can reconstruct what was filed, what was planned and what remains open. Set a handoff date and put responsibility for upcoming deadlines in writing.
+## Request the records behind the returns
+Gather filed federal and state returns, depreciation schedules, passive and other carryforward schedules, entity elections, extension and estimated payment confirmations, and any correspondence. Export transaction detail through the cutover date. Request the cost segregation report and the reconciliation to tax basis if you have one.
+## Make the open items visible
+List each unfinished filing, payment or notice with its due date and name the person handling it. Identify platforms or property managers with outstanding year-end statements. Ask the incoming advisor to reconcile beginning basis and carryforwards to the last filed return before updating the projection.
+# 30-day-exception|https://www.irs.gov/publications/p925|IRS Publication 925
+For federal passive activity purposes, an average customer-use period of 30 days or less is one part of an exception to rental activity treatment. The other part is that the owner provides significant personal services. Evaluate material participation and the return reporting question separately.
+## Document the service actually delivered
+List who performed each service, how often guests received it, and its value relative to the amount charged. Publication 925 excludes certain services, including many services ordinarily associated with long-term rentals. An Airbnb amenity list and the length of the booking leave the service question open.
+## Compare two 18-day-average properties
+One property offers routine maintenance between stays. The other offers recurring guest-facing services during each stay. Both meet the same average-duration condition. The service file is what gives an advisor the facts needed to analyze the second condition. Keep agreements, invoices and schedules behind the service list.
+# self-employment-tax|https://www.irs.gov/publications/p527|IRS Publication 527
+Self-employment tax depends in part on the services offered to occupants. Publication 527 directs owners who provide substantial services primarily for tenant convenience toward Schedule C. Review that guidance alongside the separate passive activity rules.
+## Distinguish ordinary property services from guest services
+Prepare a list that separates heat, utilities and common-area maintenance from services such as regular in-stay cleaning or linen changes. Record which services are included in the base price and which are optional. Give the preparer both the listing description and examples of what guests actually received.
+## Review each operating model separately
+A host with a self-serve cabin and a second property with recurring guest services may need two fact reviews. Tell your preparer if a manager or related entity provides the services, and give them the contracts and billing records before the return is prepared.
+# substantially-all-test|https://www.irs.gov/publications/p925|IRS Publication 925
+One federal material participation test considers whether your participation was substantially all the participation in the activity. The other participants’ work matters even when they have no ownership interest.
+## Inventory everyone who did the work
+List the owner, spouse, property manager, co-host, cleaner, maintenance vendors and other helpers. Break out activities and document recurring work. Ask the manager for service records or a task report so your file accounts for work done away from the property.
+## Use a comparison the preparer can review
+Put each task, date, duration and record into a single summary. Flag missing data and verify whether reported hours include investor tasks. If the file shows substantial third-party involvement, have the preparer evaluate the other tests using the same evidence.
+# cash-profit-tax-loss|https://www.irs.gov/publications/p925|IRS Publication 925
+A rental can generate operating cash and show a tax loss after depreciation. Build a bridge between the two so you can tell whether the property pays for itself and what the tax deduction actually changes.
+## Simplified example
+Suppose rent is $60,000 and deductible cash expenses including interest are $45,000. Before principal payments and capital purchases, that leaves $15,000 of cash. If allowable depreciation is $22,000, the simplified tax result is a $7,000 loss. An $8,000 principal payment would bring the remaining cash to $7,000 without creating another $8,000 deduction.
+## Model when the loss can be used
+Ask your advisor to show current-year usable loss and any carryforward as separate figures. Have them document activity classification, participation, basis and applicable limitations. Use a zero immediate tax benefit in your sensitivity analysis until the projected deduction is supported.
+# insurance-hoa-expenses|https://www.irs.gov/publications/p527|IRS Publication 527
+Track insurance premiums and association bills by property and billing period. Give the preparer enough detail to distinguish ordinary operating charges from payments for a new amenity or major capital project.
+## Keep invoices and coverage dates
+File policy declarations, premium notices, HOA invoices and any assessment letter. If a policy covers a personal residence or several properties, preserve the allocation basis. Record the coverage period for premiums paid in advance and identify any reimbursement from an insurer.
+## Ask for the purpose of an assessment
+An HOA invoice with a routine monthly fee and a separate roof-replacement assessment raises different questions. Keep the board notice and project description with the payment record so the preparer can review the recurring charge and capital work separately. Record owner use if you also stay at the property.
+# 1099-k-reconciliation|https://www.irs.gov/businesses/understanding-your-form-1099-k|IRS Form 1099-K guidance
+Compare Form 1099-K to the processor’s gross payment report before comparing it to bank deposits. A 1099-K can show gross payments without reductions for refunds, fees or other adjustments. Keep those adjustments visible in your books.
+## Worked example
+The processor shows $24,000 of gross payments that match Form 1099-K. It withheld $720 of processing fees and sent $1,280 back to guests. Bank payouts total $22,000. The reconciliation is $24,000 minus $720 minus $1,280 equals $22,000. This example does not assume any lodging taxes or timing differences. In a real file reconcile those separately.
+## Prove the bridge month by month
+Export payments, refunds and fees. Match each item to the property and original booking. Tie platform statements to bank payouts using settlement IDs and explain any December payouts posted in January. Flag duplicate processor and marketplace records and any personal or misreported transactions before filing.
+# direct-booking-income|https://www.irs.gov/publications/p527|IRS Publication 527
+Include direct bookings in the same property ledger as platform stays. Keep a booking ID, channel, property and payment trail for every reservation so the same rent is counted once.
+## Record the details at booking and settlement
+Store the guest invoice, stay dates, gross rent, separately charged cleaning, lodging tax, refundable deposit, and fees. When the payment settles, link the processor transaction and bank deposit to the invoice. For cash or checks, attach the receipt and deposit detail.
+## Reconcile channel activity before filing
+If the processor pays out $950 after a $50 fee on a $1,000 guest charge, use the statement to track the gross charge and fee separately. If a refund posts later, link it to the original booking. Review platform and processor tax reports together for duplicates, then tie the combined records to the books.
+# chart-of-accounts|https://www.irs.gov/publications/p527|IRS Publication 527
+Use accounts that help your preparer identify gross receipts, expenses and balance-sheet items. A property or location tag can separate units while keeping the same account structure across the portfolio.
+## Suggested account structure
+Set up rental revenue, cleaning charges, refunds, platform fees, contracted cleaning, repairs, utilities, insurance and mortgage interest. Use separate accounts for lodging tax payable where applicable, refundable deposits, loans, buildings and furnishings. Track owner transfers outside operating income and expenses.
+## Make category errors easy to find
+For a mortgage payment, split principal from interest and reconcile escrow to the statement. Record furnishings with enough detail for the asset review. If one manager payout includes rental income, cleaning and fees, enter the components from the statement and clear the net payment against the bank deposit.
+# monthly-close|/workbooks/rental-operations/property-manager-statement-reconciliation/|Property manager reconciliation workbook
+A repeatable close lets an STR owner find problems before the booking records, people and explanations are hard to recover.
+## Close each property and booking channel
+Reconcile bank and credit cards. Match gross reservations, fees, refunds and tax withheld to the platform or manager settlement. Identify payout timing differences. Tie owner-collected lodging tax to the tax ledger, return and payment. Review unclassified transactions and the vendor list before locking the month.
+## Send a short exception report
+List any unmatched settlements, new capital assets, refunds or chargebacks, personal-use conflicts, and missing manager records. Note whether the property opened, paused or changed managers. Assign each issue to the person who can resolve it while the evidence is fresh.
+# deposits-damage-credits|https://www.irs.gov/publications/p527|IRS Publication 527
+Track refundable deposits, retained amounts and guest credits separately so your preparer can see when a guest entitlement became a payment you could keep. Publication 527 distinguishes refundable deposits from amounts applied as rent.
+## Follow the agreement and the money
+Give each deposit its own reservation ID. Record when it was collected, what the contract says, when it was returned, and why any part was retained. Preserve damage photos, invoices, booking messages and insurer or platform reimbursement statements as separate records.
+## Example of a partial return
+A guest leaves a $500 refundable deposit. The host refunds $350 and retains $150 after documenting damage under the agreement. The ledger should show receipt, refund and retention as three movements, with the repair cost recorded separately. Give the preparer the actual timing and treatment of each item.
+# cleaner-contractor-reporting|https://www.irs.gov/forms-pubs/about-form-1099-nec|IRS Form 1099-NEC guidance
+Gather vendor tax information before year-end and review filing requirements by tax year, payee and payment method. Ask your preparer how to handle classification when the way you direct or control the work changes.
+## Build the contractor file
+Keep the contract, legal payee name, Form W-9 or other relevant documentation, invoices, and payment method. Track ACH, checks and processor payments separately. Identify whether the manager hired and paid the cleaner or whether the owner paid the cleaner directly.
+## Reconcile before issuing any forms
+Compare the vendor ledger against the bank and manager statements. Confirm who is responsible for any information return, which amounts are reportable under the current rules, and whether a payment processor may report a payment. Protect taxpayer identification numbers in your handoff.
+# estimated-taxes|https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes|IRS estimated tax guidance
+Update estimated payments using a household or entity tax projection. Platform payouts alone leave out expenses, withholding, other income and whether a depreciation deduction can be used.
+## Project by quarter
+Gather year-to-date rental results, expected bookings, planned asset purchases, withholding and prior-year returns. List federal and state estimates already paid with dates and proof. Ask your preparer to test the applicable safe-harbor rules and whether uneven seasonal income changes the calculation.
+## Revisit after large events
+A strong season, sale, delayed opening or participation change can move the projection materially. Rerun the estimate when one of those events occurs, especially if the earlier plan assumed a cost segregation deduction. Keep income tax estimates separate from lodging tax remittances.
+# after-tax-underwriting|/cost-segregation-calculator/|AE cost segregation calculator
+Underwrite a short-term rental using two statements. One tracks money in and out. The other estimates taxable income and the timing of any usable deduction.
+## Build a conservative base case
+Start with occupied nights and net nightly rate, then subtract cash operating costs, debt service and a reserve for replacements. List capital purchases separately. Build a tax schedule showing estimated rental income, deductible expenses and depreciation, with an explicit assumption about how much loss can be used.
+## Illustrative comparison
+If the property produces $18,000 before taxes after debt service and reserves, keep that $18,000 as the cash baseline. Run separate scenarios with $0 and $8,000 of projected current-year tax benefit, and test a delayed opening with reduced bookings. Ask the advisor to identify the facts that would support each assumption.
+# buying-with-a-partner|https://www.irs.gov/publications/p541|IRS Publication 541
+Before funding a shared STR, make a written record of who is contributing cash, furniture, services or property, who signs for debt, and how operating decisions will be made.
+## Put economics and records on the same page
+Prepare a schedule of purchase funding, expected reserves, contributed assets, documented loans and reimbursement arrangements. Ask the advisor to distinguish tax basis from book capital and show what records must be maintained for each partner.
+## Plan for changes
+Describe how future cash calls, uneven distributions, transfers and buyouts are handled. Keep signed agreements and individual participation records as the property operates. Have your legal and tax advisors review the intended ownership and allocations before closing.
+# buying-operating-rental|https://www.irs.gov/publications/p527|IRS Publication 527
+A furnished rental acquisition can include real estate, furnishings, deposits, bookings and contracts. Identify which assets and obligations are transferring before building a new depreciation schedule.
+## List what crosses at closing
+Request an inventory with condition and ownership, the settlement statement, purchase-price allocations, management agreements and seller booking reports. Identify refundable deposits and prepayments and specify who receives the money and who owes the stay or refund.
+## Document the operating transition
+Save listing activation dates, permits, account transfers and any blackout during repairs. Give your tax advisor the asset list and total settlement consideration together. If a platform account or booking cannot transfer, record the actual reopening timeline before relying on a placed-in-service assumption.
+# direct-booking-lodging-tax|/workbooks/short-term-rentals/str-lodging-tax-remittance-ledger/|Lodging tax ledger
+Direct bookings can put collection, registration and filing duties on the operator. Start with the rental address and identify each authority imposing a separate tax, including maps or official address lookup tools where available.
+## Make a jurisdiction and channel register
+For each authority, record the account number, taxable base, rates or official lookup, exemptions, return due date and payment process. Document who collects tax for website bookings, phone reservations and marketplace stays. Verify rules for fees, refunds, monthly filings and zero returns.
+## Reconcile charges to returns
+Match guest invoices to amounts collected and paid for each tax type. Keep marketplace statements as proof of its remittances where applicable. If a stay crosses a reporting period or is later refunded, document how the authority expects the original and adjusted amounts to be reported.
+# lodging-tax-notice|/workbooks/short-term-rentals/str-lodging-tax-remittance-ledger/|Lodging tax ledger
+Start with the issuing authority, property address, account number, tax type, periods and response deadline. Save the complete notice and verify the contact instructions through the authority’s official site.
+## Rebuild the periods covered
+Collect registration confirmations, filed returns, payment receipts, booking exports, and platform statements showing taxes the platform remitted. For each period, calculate gross bookings, marketplace transactions, owner-collected tax and amounts filed. Note any mismatch in account ID or filing jurisdiction.
+## Prepare the response file
+Separate missing returns, payment posting issues and differences in taxable booking amounts. Ask the issuing office or advisor which process applies to each period and whether a correction or appeal is required. Retain the submission and acknowledgement with the month’s records.
+# state-depreciation|/multi-state-real-estate-tax-planning/|AE multi-state real estate tax planning
+Federal and state depreciation can create different deductions and adjusted basis for the same rental asset. Record the version of each jurisdiction’s rule used for that property and tax year.
+## Maintain a parallel schedule
+Keep asset description, basis, placed-in-service date, federal deduction, state adjustment, cumulative depreciation, and remaining basis by state. Include the source or workpaper behind each state adjustment. Show separately how prior additions or subtractions carry into later years.
+## Reconcile at conversion and sale
+If your federal projection includes accelerated depreciation while a state requires a different deduction, use different figures in the two cash-tax forecasts. On a sale or conversion, give the preparer both schedules and the adjustment history so the state calculation can start from the proper basis.
+# florida-tax|https://floridarevenue.com/rules/pdf/DR-15N_0725.pdf|Florida DOR transient accommodations guidance
+Florida vacation rentals can involve state sales tax, a discretionary sales surtax and county transient rental taxes. Determine the collection and filing responsibilities for the property’s address and booking channels.
+## Identify who collects each tax
+Start with the Florida Department of Revenue’s instructions for transient rentals. Use the county information to determine whether a local tax is filed with the state or directly with the county. Review platform statements tax by tax and identify what you remain responsible for on direct bookings.
+## Preserve the county and state records
+If one reservation comes through a platform and the next through your site, keep the invoices and remittance evidence for both. Confirm the treatment of fees, cancellations and longer stays with the relevant offices and retain separate proof for each filing.
+# tennessee-tax|https://www.tn.gov/revenue/taxes/local-occupancy-tax.html|Tennessee DOR local occupancy tax guidance
+For a Tennessee cabin, condo or house, review sales tax, local occupancy tax and any applicable business or entity-level obligations. Tennessee Revenue provides separate guidance for bookings handled by a marketplace and those handled directly.
+## Confirm who receives occupancy tax
+Identify the city and county, then confirm the reporting process for direct bookings with the local government. For marketplace stays, save the platform’s tax statements and check the state’s treatment of marketplace remittance. Check sales tax and occupancy tax independently.
+## Ask about business registrations
+Review the Department’s rules for business tax and licensing by jurisdiction and the potential for franchise and excise taxes based on ownership. Provide your preparer property-level receipts by channel so the analysis includes the entire operation.
+# texas-tax|https://comptroller.texas.gov/taxes/hotel/|Texas Comptroller hotel occupancy tax guidance
+Texas hotel occupancy tax can apply to short-term rentals. Start with the Comptroller’s guidance for state tax and contact the city or county about separate local registration, rates and filing.
+## Reconcile platform coverage by tax type
+Ask which tax the platform collects at your address and who remits it. If your statement shows state hotel tax, check local tax independently. Record any direct bookings in a separate ledger and review which charges form the taxable base.
+## Document a longer stay
+Save the agreement, dates and payment records. Ask the Comptroller or local authority what it requires for any applicable exemption and whether the state and local treatment differ. Keep that documentation with the booking and return.
+# arizona-tax|https://azdor.gov/business/transaction-privilege-tax/short-term-lodging|Arizona DOR short-term lodging guidance
+Arizona uses transaction privilege tax for short-term lodging. Identify the city and property location and review both Arizona Department of Revenue guidance and any applicable local licensing rules.
+## Map bookings to classifications
+Separate short-term lodging from longer residential stays and use the department’s current guidance for each. For marketplace bookings, retain the reports showing taxes collected and confirm your own licensing or filing responsibilities. For direct bookings, record the proper jurisdiction and applicable classifications.
+## Track both registration and reporting
+Keep tax account information, property registrations and local license or permit records together. For each filing period, retain gross charges, allowable deductions or adjustments, and proof of payment. Review a stay extension separately if the change could affect classification.
+# colorado-tax|https://tax.colorado.gov/sales-use-tax-topics-rooms-accommodations|Colorado DOR rooms and accommodations guidance
+A Colorado rental can have obligations to the state and to local jurisdictions. Some home-rule jurisdictions administer taxes separately, so check where the property is located before relying on a platform’s coverage.
+## Build an address-specific worksheet
+Identify the state-administered taxes and any city-administered lodging or sales tax. Record the authority and filing account for each. For resort or mountain properties, check the current local guidance for district-level charges and stay-length rules.
+## Run a marketplace and direct-booking comparison
+Save a marketplace receipt showing each tax and compare it with a direct booking invoice. Confirm the treatment of cleaning and other fees under each applicable rule. Retain the official jurisdiction lookup and return confirmations with the property ledger.
+# sale-price-allocation|https://www.irs.gov/publications/p544|IRS Publication 544
+An STR sale can include land, building, improvements and furnishings. Keep the purchase and sale records by asset to support the calculation of gain and applicable recapture.
+## Reconcile the contract to the asset schedule
+Obtain the purchase agreement, closing statement, any asset allocation agreement and the fixed-asset schedule. Include assets retired before closing and confirm that prior improvements are or are not included based on the agreement. Keep valuation evidence for material allocations.
+## Compare the tax calculation with closing cash
+A lender payoff reduces proceeds received at closing. The gain calculation starts from separate tax inputs, including allocation, selling expenses and adjusted basis. Ask your advisor to model the property and furnishings before negotiations end, especially when a prior cost segregation study assigned shorter lives to some assets.
+# convert-to-primary-home|https://www.irs.gov/publications/p523|IRS Publication 523
+Changing an STR into a primary residence can affect a later sale. Collect the ownership, occupancy, rental and depreciation history before relying on a potential home-sale exclusion.
+## Create a dated use timeline
+Record acquisition, rental availability, personal occupancy, final booking and sale dates. Keep utility bills, addresses and other residence evidence. Ask the preparer to review the ownership and use tests, periods of nonqualified use, and depreciation deductions or amounts allowable during the rental period.
+## Run the analysis before moving or listing
+A property with a long rental history and a recent move-in can have taxable components even if some gain qualifies for exclusion. Obtain separate estimates of gain and depreciation-related amounts. Preserve the original depreciation schedules through the sale.
+# irs-income-notice|https://www.irs.gov/individuals/understanding-your-cp2000-notice|IRS CP2000 notice guidance
+An IRS income mismatch can arise when information on a platform or processor report differs from the tax return. Confirm the notice type, tax year, amount at issue and deadline before choosing how to respond.
+## Reconcile the disputed amount
+Collect the tax return, Form 1099-K, platform statements and the gross-to-net reconciliation. Match each platform, taxpayer ID and property to the correct return. Identify duplicate earnings reports, erroneous forms, reimbursements, refunds and timing differences with supporting records.
+## Follow the notice instructions
+Use the response method and deadline listed on the notice and consult the preparer about any return changes. Keep the notice, response, all exhibits and proof of delivery together. Check any state implications after the federal treatment is resolved.
+# multistate-portfolio-review|/multi-state-real-estate-tax-planning/|AE multi-state tax planning
+Review each property and booking channel before reconciling a multi-state STR portfolio to the owner’s return. A single consolidated profit and loss statement gives limited visibility into location-specific filing duties.
+## Build a property-by-property register
+Record the owner entity, physical address, changes in usage, applicable filing jurisdictions and the accounts for lodging taxes. Tag income, expenses, assets and owner use by property. Reconcile platform remittances and owner remittances by jurisdiction.
+## Review the household and entities together
+Give the advisor the prior federal and state returns, state depreciation schedules, and estimated payment records. Prepare a list of nonresident and entity filings for review and identify potential resident-state credits using current state rules. Review whether any state-specific differences will affect a future sale.

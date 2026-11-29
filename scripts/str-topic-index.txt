@@ -1,0 +1,110 @@
+# Choosing an advisor
+Short-term rental tax advisor|/short-term-rental-tax-strategy/
+Best STR tax advisors and tax professionals|/compare/best-tax-advisors-short-term-rental-owners/
+Rental property tax planning for owners|/rental-property-tax-planning/
+Best real estate tax advisors for rental investors|/compare/best-tax-advisors-real-estate/
+Short-term rental tax preparation|/services/short-term-rental-tax-preparation/
+What does an STR tax advisor cost?|/short-term-rentals/advisor-cost/
+Questions to ask an Airbnb tax accountant|/short-term-rentals/advisor-interview/
+Talk to a tax advisor before closing on an STR|/short-term-rentals/pre-closing-tax-review/
+How to switch STR tax advisors midyear|/short-term-rentals/advisor-handoff/
+What to bring to an STR tax discovery call|/guides/str-documentation-kit/
+# Federal tax fundamentals
+Short-Term Rental Tax Playbook|/short-term-rentals/
+Who qualifies for the STR tax loophole?|/str-tax-loophole/
+Calculate average guest stay|/guides/str-tax-cost-segregation/average-stay-tests/
+The 30-day exception and significant personal services|/short-term-rentals/30-day-exception/
+Short-term, mid-term and long-term rental tax treatment|/str-vs-ltr-tax-treatment/
+STR rules and real estate professional status|/guides/str-tax-cost-segregation/real-estate-professional-ltr/
+Schedule C or Schedule E for Airbnb?|/guides/str-tax-cost-segregation/schedule-c-e-services/
+When hosts may owe self-employment tax|/short-term-rentals/self-employment-tax/
+Renting your home for fewer than 15 days|/blog/do-i-report-airbnb-income-if-i-rent-less-than-14-days/
+QBI considerations for rental owners|/blog/qbi-deduction-optimization-real-estate/
+# Material participation
+Material participation tests for STR owners|/guides/str-tax-cost-segregation/material-participation-tests/
+Does exactly 100 hours qualify?|/faq/str-material-participation-exactly-100-hours/
+Document the more-than-500-hours test|/workbooks/short-term-rentals/str-owner-participation-task-log/
+Document the substantially-all test|/short-term-rentals/substantially-all-test/
+Track a spouse’s time|/workbooks/short-term-rentals/str-spouse-participation-record/
+Qualify with a property manager or co-host|/blog/str-property-manager-co-host-material-participation/
+What if a cleaner works more hours than the owner?|/faq/str-cleaner-more-hours-than-owner/
+Separate owner work from investor activities|/workbooks/short-term-rentals/str-investment-review-time-separation/
+Material participation log template|/blog/material-participation-hours-tracking-template/
+Year-end evidence handoff|/workbooks/short-term-rentals/str-annual-evidence-handoff/
+# Using losses
+Can STR losses offset W-2 income?|/short-term-rental-tax-loophole-offset-w2-income/
+What happens if you fail material participation?|/blog/what-happens-if-i-fail-material-participation-on-my-str/
+Apply basis, at-risk and passive loss limits|/blog/str-loss-limitation-basis-at-risk-passive/
+Excess business loss limits for STR owners|/blog/excess-business-loss-short-term-rental/
+Grouping rental activities under Section 469|/blog/grouping-elections-real-estate-irc-469/
+When a sale may release suspended losses|/faq/rental-sale-suspended-passive-losses-full-interest/
+How an STR can have cash profit and a tax loss|/short-term-rentals/cash-profit-tax-loss/
+Case study on reviewing loss classification before accelerating depreciation|/case-studies/rental-investor-loss-classification-review/
+Can participation this year release prior suspended losses?|/blog/owner-faq-does-meeting-material-participation-release-every-prior-suspended-loss/
+Review losses across properties with different rental models|/guides/str-tax-cost-segregation/loss-limits-state-tax/
+# Depreciation and cost segregation
+Cost segregation for Airbnb and STRs|/cost-segregation-airbnb/
+Current bonus depreciation considerations|/guides/str-tax-cost-segregation/bonus-depreciation-current-rules/
+The 27.5-year versus 39-year recovery-period question|/blog/str-39-year-recovery-period-nonresidential/
+Allocating between land and depreciable improvements|/guides/str-tax-cost-segregation/cost-segregation-components/
+Depreciating furniture and fixtures in a furnished rental|/blog/how-to-depreciate-furnished-rentals/
+Depreciation of pools, landscaping and other outdoor improvements|/blog/15-year-land-improvements-depreciation/
+Best cost segregation providers for STR owners|/compare/best-cost-segregation-companies-short-term-rentals/
+Study cost, documents and how to choose a provider|/guides/str-tax-cost-segregation/study-cost-documents-provider/
+Cost segregation on an STR you already own|/guides/str-tax-cost-segregation/old-str-lookback/
+Form 3115 versus amending a return|/guides/str-tax-cost-segregation/amendments-method-errors/
+# Deductions and personal use
+Airbnb tax deductions checklist|/airbnb-tax-deductions/
+Repairs, improvements and replacements|/guides/str-tax-cost-segregation/repairs-improvements-replacements/
+Tracking startup and pre-opening costs|/workbooks/short-term-rentals/str-startup-readiness-timeline/
+Platform refunds and cancellations|/workbooks/short-term-rentals/str-cancellation-refund-ledger/
+Cleaning fees and turnover expenses|/workbooks/short-term-rentals/str-cleaning-fee-reconciliation/
+Track mileage between rental properties|/blog/rental-property-mileage-between-properties/
+Mortgage interest and refinance proceeds|/blog/interest-tracing-rules-real-estate-investors/
+Insurance and HOA expenses|/short-term-rentals/insurance-hoa-expenses/
+Personal use of a vacation home|/guides/str-tax-cost-segregation/personal-use-vacation-home/
+Document maintenance days and family stays|/blog/str-personal-use-maintenance-days-tax/
+# Filing and bookkeeping
+Airbnb and Vrbo tax reporting guide|/airbnb-tax-guide/
+Airbnb 1099-K reconciliation with worked example|/short-term-rentals/1099-k-reconciliation/
+Report direct bookings alongside platform revenue|/short-term-rentals/direct-booking-income/
+Reconcile property manager statements|/workbooks/rental-operations/property-manager-statement-reconciliation/
+Set up an STR chart of accounts|/short-term-rentals/chart-of-accounts/
+Monthly close checklist for STR portfolios|/short-term-rentals/monthly-close/
+Security deposits, damage payments and guest credits|/short-term-rentals/deposits-damage-credits/
+Contractor reporting for cleaners and maintenance vendors|/short-term-rentals/cleaner-contractor-reporting/
+Estimated taxes for profitable hosts|/short-term-rentals/estimated-taxes/
+Reconcile platform income for your tax preparer|/workbooks/short-term-rentals/str-platform-income-reconciliation/
+# Buying, launching and structuring
+Pre-closing rental due diligence expense log|/workbooks/rental-acquisition/rental-buyer-due-diligence-expense-log/
+Model first-year after-tax cash flow|/short-term-rentals/after-tax-underwriting/
+When an STR is placed in service|/blog/str-placed-in-service-year-end-timeline/
+Convert a long-term rental to an STR|/guides/str-tax-cost-segregation/ltr-str-conversions/
+Convert a second home to an STR|/guides/str-tax-cost-segregation/former-home-rental-basis/
+Airbnb LLC versus S corporation|/blog/should-i-put-my-airbnb-in-an-llc-or-s-corp/
+Buy an STR with a partner and track contributions|/short-term-rentals/buying-with-a-partner/
+Separate property ownership and operations|/blog/how-tax-moves-how-does-separating-property-ownership-from-operations-work/
+Rental arbitrage operator case study|/case-studies/airbnb-arbitrage-operator-business-expense-optimization/
+Buy a furnished, operating short-term rental|/short-term-rentals/buying-operating-rental/
+# State and lodging taxes
+Airbnb lodging taxes and platform collection|/blog/rental-property-airbnb-occupancy-taxes/
+Direct-booking occupancy tax registration|/short-term-rentals/direct-booking-lodging-tax/
+Lodging-tax notices and missed filings|/short-term-rentals/lodging-tax-notice/
+State income tax for out-of-state property owners|/multi-state-real-estate-tax-planning/
+Track state and federal depreciation differences|/short-term-rentals/state-depreciation/
+Florida vacation rental taxes|/short-term-rentals/florida-tax/
+Tennessee short-term rental taxes|/short-term-rentals/tennessee-tax/
+Texas hotel occupancy taxes for STRs|/short-term-rentals/texas-tax/
+Arizona transaction privilege tax for STRs|/short-term-rentals/arizona-tax/
+Colorado short-term rental taxes|/short-term-rentals/colorado-tax/
+# Selling and correcting returns
+Rental sale tax calculator|/rental-property-sale-tax-calculator/
+Depreciation recapture on an STR sale|/blog/str-depreciation-recapture-selling-short-term-rental/
+Can you 1031 exchange an STR?|/blog/can-i-do-a-1031-exchange-on-a-short-term-rental/
+Exchange a vacation rental with personal use|/blog/1031-exchange-rental-into-vacation-home/
+Allocate an STR sale price between real estate and furnishings|/short-term-rentals/sale-price-allocation/
+Convert an STR to a primary residence before sale|/short-term-rentals/convert-to-primary-home/
+Correct a short-term rental return|/blog/str-amended-returns/
+Respond to an IRS notice about STR income|/short-term-rentals/irs-income-notice/
+Rental conversion, cost segregation and filing case study|/case-studies/rental-conversion-study-and-return-planning/
+How to review tax reporting across a multi-state STR portfolio|/short-term-rentals/multistate-portfolio-review/
