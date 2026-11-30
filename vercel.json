@@ -473,6 +473,16 @@
       "permanent": true
     },
     {
+      "source": "/laura-zoom",
+      "destination": "https://us06web.zoom.us/j/6492206012?pwd=lkJlRNGpNIToHjXK7KDpe9WKn5jyVi.1",
+      "permanent": false
+    },
+    {
+      "source": "/laura-zoom/",
+      "destination": "https://us06web.zoom.us/j/6492206012?pwd=lkJlRNGpNIToHjXK7KDpe9WKn5jyVi.1",
+      "permanent": false
+    },
+    {
       "source": "/connor-zoom",
       "destination": "https://us02web.zoom.us/j/7175755575",
       "permanent": true
