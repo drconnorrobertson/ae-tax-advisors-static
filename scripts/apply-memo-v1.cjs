@@ -45,6 +45,12 @@ function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){
  // Executive identities in AE copy and metadata become firm attribution.
  sub(new RegExp(namePattern,'g'),'AE Tax Advisors','Firm attribution');
  sub(/\bChristina\b(?=[^<>]*(?:<|$))/g,'AE Tax Advisors','Firm attribution');
+ // Firm attribution must not inherit an individual's credential or leadership role.
+ sub(/AE Tax Advisors, CPA, leads the AE Tax Advisors advisory team\./g,'AE Tax Advisors publishes this guide through its advisory team.','Editorial attribution');
+ if(rel.startsWith('compare/')){
+ sub(/This independent comparison uses/g,'This commercial comparison, published by AE Tax Advisors, uses','Comparison disclosure');
+ sub(/AE Tax Advisors is responsible for this independent comparison/g,'AE Tax Advisors publishes this commercial comparison and also offers competing services','Comparison disclosure');
+ }
  if(s!==fs.readFileSync(file,'utf8'))fs.writeFileSync(file,s);
  }}
 walk(root);
