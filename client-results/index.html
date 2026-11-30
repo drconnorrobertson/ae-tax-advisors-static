@@ -175,6 +175,15 @@
             margin-bottom: 4px;
         }
 
+        .results-grid > .result-card:first-child :is(h3, p, li) {
+            color: var(--white);
+        }
+
+        .results-grid > .result-card:first-child .result-label,
+        .results-grid > .result-card:first-child .result-strategy li::before {
+            color: #DDC788;
+        }
+
         .result-strategy li::before {
             content: "\2713";
             position: absolute;
