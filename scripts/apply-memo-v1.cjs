@@ -34,17 +34,31 @@ function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){
  sub(/<main\b[^>]*>[\s\S]*?<\/main>/,()=>'<main><section class="content-section"><div class="container narrow"><h1>The AE Tax Advisors team</h1><p>'+credentials+'</p><p>Our team brings over 45 years of combined experience.</p><p>'+audit+'</p><p><a href="/discovery/">Book your free 30-minute discovery call</a></p></div></section></main>','Firm-only team page');
  sub(/<script\b([^>]*type=["']application\/ld\+json["'][^>]*)>([\s\S]*?)<\/script>/gi,(tag,attrs,body)=>{const data=JSON.parse(body);function clean(v){if(Array.isArray(v))return v.filter(x=>x?.['@type']!=='FAQPage').map(clean);if(v&&typeof v==='object'){if(v['@type']==='FAQPage')return null;return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,clean(x)]));}return v;}const next=clean(data);return next?'<script'+attrs+'>'+JSON.stringify(next)+'</script>':'';},'Remove retired team FAQ schema');
  }
- if(rel==='about/index.html')sub(/<h2>Leadership<\/h2>\s*<p>[\s\S]*?<\/p>/,'<h2>Our Team</h2><p>'+credentials+'</p>','Firm-only team copy');
+ if(rel==='about/index.html'&&!s.includes('id="christina-nortman"'))sub(/<h2>Leadership<\/h2>\s*<p>[\s\S]*?<\/p>/,'<h2>Our Team</h2><p>'+credentials+'</p>','Firm-only team copy');
  if(rel==='faq/index.html'&&!s.includes('Is audit defense included?')){
  sub(/<\/main>/,m=>'<section class="content-section"><div class="container narrow"><h2>Is audit defense included?</h2><p>Yes. Audit defense is included with every engagement at no additional cost.</p></div></section>'+m,'Audit FAQ');
  sub(/<\/head>/,m=>'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:[{'@type':'Question',name:'Is audit defense included?',acceptedAnswer:{'@type':'Answer',text:'Yes. Audit defense is included with every engagement at no additional cost.'}}]})+'</script>'+m,'Audit FAQ schema');
  }
  sub(/<script\b([^>]*type=["']application\/ld\+json["'][^>]*)>([\s\S]*?)<\/script>/gi,(tag,attrs,body)=>{const data=JSON.parse(body);let changed=false;function visit(v){if(Array.isArray(v))v.forEach(visit);else if(v&&typeof v==='object'){if(v['@type']==='Answer'&&typeof v.text==='string'&&names.some(n=>v.text.includes(n))){v.text='AE Tax Advisors provides coordinated tax advisory and client support through its team.';changed=true;}Object.values(v).forEach(visit);}}visit(data);return changed?'<script'+attrs+'>'+JSON.stringify(data)+'</script>':tag;},'Firm-only FAQ attribution');
+ // Preserve the approved profile and its explicit references on planning tools.
+ const profilePage=rel==='about/index.html';
+ const planningTool=/^calculators\/(?:cap-rate|break-even|cash-flow|client-profitability)-calculator\/index\.html$/.test(rel);
+ const preserved=[];
+ if(profilePage||planningTool){
+  s=s.replace(/<p\b[^>]*>[\s\S]*?<\/p>|<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/gi,block=>{
+   const personalProfile=profilePage&&block.startsWith('<p id="christina-nortman">');
+   const profileLink=planningTool&&block.startsWith('<p>Published by AE Tax Advisors. <a href="/about/#christina-nortman">');
+   const profileSchema=block.startsWith('<script')&&block.includes('https://www.aetaxadvisors.com/about/#christina-nortman')&&block.includes('"@type": "Person"')&&block.includes('"name": "Christina Nortman"');
+   if(!personalProfile&&!profileLink&&!profileSchema)return block;
+   return '\u0000PROFILE'+(preserved.push(block)-1)+'\u0000';
+  });
+ }
  sub(new RegExp('<p\\b[^>]*>(?:(?!<\\/p>)[\\s\\S])*?(?:'+namePattern+')(?:(?!<\\/p>)[\\s\\S])*?<\\/p>','g'),'<p>AE Tax Advisors provides coordinated tax advisory and client support through its team.</p>','Firm-only narrative');
  sub(/<div class="faq-answer-inner">([\s\S]*?)<\/div>/g,(tag,body)=>names.some(n=>body.includes(n))?'<div class="faq-answer-inner">AE Tax Advisors provides coordinated tax advisory and client support through its team.</div>':tag,'Firm-only FAQ answer');
  // Executive identities in AE copy and metadata become firm attribution.
  sub(new RegExp(namePattern,'g'),'AE Tax Advisors','Firm attribution');
  sub(/\bChristina\b(?=[^<>]*(?:<|$))/g,'AE Tax Advisors','Firm attribution');
+ s=s.replace(/\u0000PROFILE(\d+)\u0000/g,(_,i)=>preserved[Number(i)]);
  // Firm attribution must not inherit an individual's credential or leadership role.
  sub(/AE Tax Advisors, CPA, leads the AE Tax Advisors advisory team\./g,'AE Tax Advisors publishes this guide through its advisory team.','Editorial attribution');
  if(rel.startsWith('compare/')){
