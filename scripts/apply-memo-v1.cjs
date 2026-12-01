@@ -29,7 +29,7 @@ function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){
  // Use callbacks for capture insertion rather than literal replacement tokens.
  if(!s.includes('id="audit-defense-service"'))sub(/<h2>Tax Planning Services<\/h2>/,m=>m+'<p id="audit-defense-service">'+audit+'</p>','Services');
  }
- if(['about/index.html','bios/index.html','services/index.html'].includes(rel)&&!s.includes('id="engagement-assurance"'))sub(/<\/main>/,m=>'<section class="content-section" id="engagement-assurance"><div class="container narrow"><h2>Experience and engagement support</h2><p>'+credentials+'</p><p>'+audit+'</p></div></section>'+m,'Engagement assurance');
+ if(['about/index.html','services/index.html'].includes(rel)&&!s.includes('id="engagement-assurance"'))sub(/<\/main>/,m=>'<section class="content-section" id="engagement-assurance"><div class="container narrow"><h2>Experience and engagement support</h2><p>'+credentials+'</p><p>'+audit+'</p></div></section>'+m,'Engagement assurance');
  if(rel==='about/index.html'&&!s.includes('id="christina-nortman"'))sub(/<h2>Leadership<\/h2>\s*<p>[\s\S]*?<\/p>/,'<h2>Our Team</h2><p>'+credentials+'</p>','Firm-only team copy');
  if(rel==='faq/index.html'&&!s.includes('Is audit defense included?')){
  sub(/<\/main>/,m=>'<section class="content-section"><div class="container narrow"><h2>Is audit defense included?</h2><p>Yes. Audit defense is included with every engagement at no additional cost.</p></div></section>'+m,'Audit FAQ');
