@@ -50,7 +50,7 @@ function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){
   });
  }
  // Appointment pages identify the advisor assigned to the booking calendar.
- const advisorBookingPage=/^(?:christina|cyril)-(?:7|30)-day-call\/index\.html$/.test(rel);
+ const advisorBookingPage=/^(?:christina|cyril)-(?:7-day-call|30-minute-1-on-1)\/index\.html$/.test(rel);
  if(rel!=='bios/index.html'&&!advisorBookingPage){
   sub(new RegExp('<p\\b[^>]*>(?:(?!<\\/p>)[\\s\\S])*?(?:'+namePattern+')(?:(?!<\\/p>)[\\s\\S])*?<\\/p>','g'),'<p>AE Tax Advisors provides coordinated tax advisory and client support through its team.</p>','Firm-only narrative');
   sub(/<div class="faq-answer-inner">([\s\S]*?)<\/div>/g,(tag,body)=>names.some(n=>body.includes(n))?'<div class="faq-answer-inner">AE Tax Advisors provides coordinated tax advisory and client support through its team.</div>':tag,'Firm-only FAQ answer');
