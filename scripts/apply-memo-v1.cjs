@@ -30,10 +30,6 @@ function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){
  if(!s.includes('id="audit-defense-service"'))sub(/<h2>Tax Planning Services<\/h2>/,m=>m+'<p id="audit-defense-service">'+audit+'</p>','Services');
  }
  if(['about/index.html','bios/index.html','services/index.html'].includes(rel)&&!s.includes('id="engagement-assurance"'))sub(/<\/main>/,m=>'<section class="content-section" id="engagement-assurance"><div class="container narrow"><h2>Experience and engagement support</h2><p>'+credentials+'</p><p>'+audit+'</p></div></section>'+m,'Engagement assurance');
- if(rel==='bios/index.html'){
- sub(/<main\b[^>]*>[\s\S]*?<\/main>/,()=>'<main><section class="content-section"><div class="container narrow"><h1>The AE Tax Advisors team</h1><p>'+credentials+'</p><p>Our team brings over 45 years of combined experience.</p><p>'+audit+'</p><p><a href="/discovery/">Book your free 30-minute discovery call</a></p></div></section></main>','Firm-only team page');
- sub(/<script\b([^>]*type=["']application\/ld\+json["'][^>]*)>([\s\S]*?)<\/script>/gi,(tag,attrs,body)=>{const data=JSON.parse(body);function clean(v){if(Array.isArray(v))return v.filter(x=>x?.['@type']!=='FAQPage').map(clean);if(v&&typeof v==='object'){if(v['@type']==='FAQPage')return null;return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,clean(x)]));}return v;}const next=clean(data);return next?'<script'+attrs+'>'+JSON.stringify(next)+'</script>':'';},'Remove retired team FAQ schema');
- }
  if(rel==='about/index.html'&&!s.includes('id="christina-nortman"'))sub(/<h2>Leadership<\/h2>\s*<p>[\s\S]*?<\/p>/,'<h2>Our Team</h2><p>'+credentials+'</p>','Firm-only team copy');
  if(rel==='faq/index.html'&&!s.includes('Is audit defense included?')){
  sub(/<\/main>/,m=>'<section class="content-section"><div class="container narrow"><h2>Is audit defense included?</h2><p>Yes. Audit defense is included with every engagement at no additional cost.</p></div></section>'+m,'Audit FAQ');
@@ -53,11 +49,14 @@ function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){
    return '\u0000PROFILE'+(preserved.push(block)-1)+'\u0000';
   });
  }
- sub(new RegExp('<p\\b[^>]*>(?:(?!<\\/p>)[\\s\\S])*?(?:'+namePattern+')(?:(?!<\\/p>)[\\s\\S])*?<\\/p>','g'),'<p>AE Tax Advisors provides coordinated tax advisory and client support through its team.</p>','Firm-only narrative');
- sub(/<div class="faq-answer-inner">([\s\S]*?)<\/div>/g,(tag,body)=>names.some(n=>body.includes(n))?'<div class="faq-answer-inner">AE Tax Advisors provides coordinated tax advisory and client support through its team.</div>':tag,'Firm-only FAQ answer');
- // Executive identities in AE copy and metadata become firm attribution.
- sub(new RegExp(namePattern,'g'),'AE Tax Advisors','Firm attribution');
- sub(/\bChristina\b(?=[^<>]*(?:<|$))/g,'AE Tax Advisors','Firm attribution');
+ // Keep names and biographies on the dedicated team directory.
+ if(rel!=='bios/index.html'){
+  sub(new RegExp('<p\\b[^>]*>(?:(?!<\\/p>)[\\s\\S])*?(?:'+namePattern+')(?:(?!<\\/p>)[\\s\\S])*?<\\/p>','g'),'<p>AE Tax Advisors provides coordinated tax advisory and client support through its team.</p>','Firm-only narrative');
+  sub(/<div class="faq-answer-inner">([\s\S]*?)<\/div>/g,(tag,body)=>names.some(n=>body.includes(n))?'<div class="faq-answer-inner">AE Tax Advisors provides coordinated tax advisory and client support through its team.</div>':tag,'Firm-only FAQ answer');
+  // Executive identities in AE copy and metadata become firm attribution.
+  sub(new RegExp(namePattern,'g'),'AE Tax Advisors','Firm attribution');
+  sub(/\bChristina\b(?=[^<>]*(?:<|$))/g,'AE Tax Advisors','Firm attribution');
+ }
  s=s.replace(/\u0000PROFILE(\d+)\u0000/g,(_,i)=>preserved[Number(i)]);
  // Firm attribution must not inherit an individual's credential or leadership role.
  sub(/AE Tax Advisors, CPA, leads the AE Tax Advisors advisory team\./g,'AE Tax Advisors publishes this guide through its advisory team.','Editorial attribution');
