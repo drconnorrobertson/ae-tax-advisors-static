@@ -35,5 +35,6 @@ for (const command of [
   "node scripts/check-sitewide-polish.cjs public",
   "python3 scripts/test-macrs-reference.py public",
   "python3 scripts/check-table-cells.py public",
+  "python3 scripts/repair-source-links.py public",
   "node scripts/check-sitewide-links.cjs public"
 ]) execSync(command, {cwd:root,stdio:'inherit'});

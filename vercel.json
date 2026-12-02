@@ -1711,6 +1711,31 @@
       "source": "/blog/cost-segregation-study-cost/",
       "destination": "/blog/how-much-does-a-cost-segregation-study-cost/",
       "statusCode": 301
+    },
+    {
+      "source": "/blog/1031-exchange-planning-timing-rules-mistakes/",
+      "destination": "/blog/1031-exchange-planning-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/1031-exchange-planning-timing-rules-mistakes",
+      "destination": "/blog/1031-exchange-planning-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/executives-corporate-professionals",
+      "destination": "/individual-tax-planning-high-earners/",
+      "permanent": true
+    },
+    {
+      "source": "/executives-corporate-professionals/",
+      "destination": "/individual-tax-planning-high-earners/",
+      "permanent": true
+    },
+    {
+      "source": "/c-corporation-strategy-guide.pdf",
+      "destination": "/c-corporation-strategy/",
+      "permanent": true
     }
   ],
   "headers": [
