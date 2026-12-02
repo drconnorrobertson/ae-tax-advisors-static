@@ -57,7 +57,8 @@
     "/deferred-compensation-planning-high-income-executives/": "/guides/nonqualified-deferred-compensation/",
     "/tax-planning-for-high-net-worth-individuals-with-deferred-compensation-packages/": "/guides/nonqualified-deferred-compensation/",
     "/tech-executive-deferred-compensation/": "/guides/nonqualified-deferred-compensation/",
-    "/business-owner-deferred-compensation/": "/guides/nonqualified-deferred-compensation/"
+    "/business-owner-deferred-compensation/": "/guides/nonqualified-deferred-compensation/",
+    "/blog/1031-exchange-planning-timing-rules-mistakes/": "/blog/1031-exchange-planning-timing/"
   },
   "reason": "Overlapping service-intent pages and generic numbered rental variants; retain substantive distinct guides."
 }
