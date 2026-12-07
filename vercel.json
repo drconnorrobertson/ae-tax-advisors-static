@@ -472,6 +472,16 @@
       "destination": "/retired-comparison/",
       "permanent": true
     },
+      {
+        "source": "/cyril-zoom",
+        "destination": "https://us05web.zoom.us/j/5981230759?pwd=nb6QpRaB7rdsEZGbzdN4IGzPrf7YSZ.1",
+        "permanent": false
+      },
+      {
+        "source": "/cyril-zoom/",
+        "destination": "https://us05web.zoom.us/j/5981230759?pwd=nb6QpRaB7rdsEZGbzdN4IGzPrf7YSZ.1",
+        "permanent": false
+      },
     {
       "source": "/laura-zoom",
       "destination": "https://us06web.zoom.us/j/6492206012?pwd=lkJlRNGpNIToHjXK7KDpe9WKn5jyVi.1",
