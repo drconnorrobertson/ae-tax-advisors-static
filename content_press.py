@@ -8,6 +8,15 @@ this list, so adding a mention is a one-line change plus a rebuild.
 
 PRESS = [
 {
+ "title": "AE Tax Advisors: The Case for Year-Round Tax Strategy",
+ "outlet": "International Business Times Singapore",
+ "url": "https://www.ibtimes.sg/ae-tax-advisors-case-year-round-tax-strategy-97574",
+ "date": "2026-12-16",
+ "topic": "Tax Advisory",
+ "summary": "International Business Times Singapore profiles AE Tax Advisors’ year-round planning for business owners and real estate investors, including its three-year return review.",
+ "verification": "Headline and publication date verified on the publisher page."
+},
+{
  "title": "AE Tax Advisors on the Money Problem Nobody Warns Creatives About",
  "outlet": "1883 Magazine",
  "url": "https://1883magazine.com/ae-tax-advisors-on-the-money-problem-nobody-warns-creatives-about/",
