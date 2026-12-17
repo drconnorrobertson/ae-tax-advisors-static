@@ -31,6 +31,11 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
     gap: 20px;
 }
 
+.masthead-shell { background: rgba(251, 250, 247, .96); border-bottom: 1px solid rgba(7, 23, 30, .12); }
+.masthead-shell .masthead { width: min(1172px, calc(100% - 48px)); min-height: 88px; }
+.masthead-logo { display: block; }
+.masthead-logo img { display: block; height: 46px; width: auto; object-fit: contain; }
+
 .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font: 700 1.25rem/1 var(--serif); }
 .brand img { display: block; }
 .header-action { padding: 10px 0; font-weight: 700; }
@@ -100,6 +105,21 @@ h3 { font-size: clamp(1.65rem, 2.7vw, 2.25rem); letter-spacing: -.025em; }
     .booking { padding: 12px 8px; }
     .booking .booking-desktop { display: none; }
     .booking .booking-mobile { display: block; }
+}
+
+@media (max-width: 768px) {
+    .masthead-shell .masthead { min-height: 70px; }
+    .masthead-logo img { height: 39px; }
+}
+
+@media (max-width: 480px) {
+    .masthead-shell .masthead { width: calc(100% - 32px); }
+    .masthead-logo img { height: 38px; }
+}
+
+@media (max-width: 380px) {
+    .masthead-shell .masthead { width: calc(100% - 28px); }
+    .masthead-logo img { height: 34px; }
 }
 
 @media (max-width: 420px) {
