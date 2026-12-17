@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/high-w2.css?v=2">
+    <link rel="stylesheet" href="/assets/high-w2.css?v=3">
 </head>
 <body>
     <header class="wrap masthead">
@@ -34,13 +34,23 @@
                     <a class="button hero-action" href="#book">Check eligibility and book <span aria-hidden="true">→</span></a>
                 </div>
                 <section class="booking" aria-labelledby="book">
-                    <h2 id="book" tabindex="-1">Check eligibility and book</h2>
+                    <h2 id="book" tabindex="-1"><span class="booking-desktop">Check eligibility and book</span><span class="booking-mobile">Pick a time for your free call</span></h2>
                     <p class="booking-intro">For W-2 households with <strong>$500k+ in annual income</strong> and <strong>$200k+ in total tax liability</strong> last tax year.</p>
-                    <iframe src="https://api.leadconnectorhq.com/widget/form/sFec6QoIoGQqAbIf59iD"
-                            title="High W-2 discovery call eligibility form"
-                            id="sFec6QoIoGQqAbIf59iD"
-                            style="height: 900px;"
-                            loading="eager"></iframe>
+                    <div class="booking-desktop">
+                        <iframe src="https://api.leadconnectorhq.com/widget/form/sFec6QoIoGQqAbIf59iD"
+                                title="High W-2 discovery call eligibility form"
+                                id="sFec6QoIoGQqAbIf59iD"
+                                style="height: 900px;"
+                                loading="eager"></iframe>
+                    </div>
+                    <div class="booking-mobile">
+                        <iframe src="https://api.leadconnectorhq.com/widget/booking/131X2duYkFYM2JJjtWYx"
+                                title="High W-2 discovery call calendar"
+                                id="131X2duYkFYM2JJjtWYx"
+                                style="height: 950px;"
+                                loading="eager"></iframe>
+                        <p class="booking-note"><a href="https://api.leadconnectorhq.com/widget/booking/131X2duYkFYM2JJjtWYx">Open the booking calendar directly</a></p>
+                    </div>
                     <p class="booking-note">Keep tax returns and other sensitive information out of booking notes. Read our <a href="/privacy-policy/">privacy policy</a>.</p>
                     <p class="booking-fallback">Need help with screening or booking? Call <a href="tel:+16316145762">(631) 614-5762</a>.</p>
                 </section>
@@ -73,7 +83,7 @@
                 <li>Which of the two strategies may be worth a closer look</li>
                 <li>What timing, costs and trade-offs could affect your decision</li>
             </ul>
-            <a class="button brief-action" href="#book">Check eligibility and book <span aria-hidden="true">→</span></a>
+            <a class="button brief-action" href="#book">Book your free call <span aria-hidden="true">→</span></a>
         </aside>
     </main>
     <footer class="wrap footer">

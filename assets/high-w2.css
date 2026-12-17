@@ -86,6 +86,7 @@ h3 { font-size: clamp(1.65rem, 2.7vw, 2.25rem); letter-spacing: -.025em; }
 .booking h2 { font-size: clamp(1.5rem, 2.65vw, 2.25rem); scroll-margin-top: 16px; text-wrap: initial; }
 .booking-intro { margin: 6px 0 4px; color: var(--muted); font-size: .875rem; line-height: 1.45; }
 .booking iframe { display: block; width: 100%; border: 0; }
+.booking .booking-mobile { display: none; }
 .booking-note, .booking-fallback { margin-top: 8px; color: var(--muted); font-size: .8125rem; }
 .footer { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: space-between; padding-block: 23px; font-size: .875rem; }
 
@@ -95,9 +96,10 @@ h3 { font-size: clamp(1.65rem, 2.7vw, 2.25rem); letter-spacing: -.025em; }
     .hero:has(.booking) { padding-block: 20px; }
     .hero-grid { gap: 16px; }
     .hero-grid h1 { font-size: clamp(1.9rem, 6vw, 2.65rem); text-wrap: initial; }
-    .hero-grid .hero-copy { margin: 8px 0 0; line-height: 1.45; }
-    .hero-action { display: none; }
+    .hero-grid .hero-copy, .hero-action { display: none; }
     .booking { padding: 12px 8px; }
+    .booking .booking-desktop { display: none; }
+    .booking .booking-mobile { display: block; }
 }
 
 @media (max-width: 420px) {
