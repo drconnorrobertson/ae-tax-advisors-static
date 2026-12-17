@@ -36,15 +36,17 @@
                     <a class="button" href="#book">Book my free discovery call <span aria-hidden="true">→</span></a>
                     <p class="call-note">30 minutes with a tax advisor</p>
                 </div>
-                <aside class="brief" aria-labelledby="brief-title">
-                    <p class="eyebrow">Your discovery call</p>
-                    <h2 id="brief-title">What could apply to you?</h2>
-                    <ul>
-                        <li>Where your salary, bonuses or vested equity leave room for planning</li>
-                        <li>Which of the two strategies may be worth a closer look</li>
-                        <li>What timing, costs and trade-offs could affect your decision</li>
-                    </ul>
-                </aside>
+                <section class="booking" aria-labelledby="book">
+                    <h2 id="book" tabindex="-1">Book your free discovery call</h2>
+                    <p class="booking-intro">Answer two screening questions to see if you qualify for a 30-minute call.</p>
+                    <iframe src="https://api.leadconnectorhq.com/widget/form/sFec6QoIoGQqAbIf59iD"
+                            title="High W2 Screening"
+                            id="sFec6QoIoGQqAbIf59iD"
+                            style="height: 900px;"
+                            loading="eager"></iframe>
+                    <p class="booking-note">Keep tax returns and other sensitive information out of booking notes. Read our <a href="/privacy-policy/">privacy policy</a>.</p>
+                    <p class="booking-fallback">Need help with screening or booking? Call <a href="tel:+16316145762">(631) 614-5762</a>.</p>
+                </section>
             </div>
         </section>
 
@@ -66,24 +68,15 @@
             <p class="strategy-note">Eligibility and outcomes vary. <a href="https://www.irs.gov/publications/p925">IRS rules limit the use of passive losses and credits</a>.</p>
         </section>
 
-        <section class="booking" aria-labelledby="book">
-            <div class="wrap booking-grid">
-                <div>
-                    <p class="eyebrow">Complimentary discovery call</p>
-                    <h2 id="book" tabindex="-1">Find out what’s worth pursuing.</h2>
-                    <p>Answer two screening questions to see if you qualify. On the call, we’ll talk through your income, upcoming decisions and whether either strategy deserves a closer review. This call is for W-2 households that meet both income and tax thresholds above. An overview of your situation is enough to get started.</p>
-                    <p class="booking-fallback">Need help with screening or booking? Call <a href="tel:+16316145762">(631) 614-5762</a>.</p>
-                </div>
-                <div class="calendar">
-                    <iframe src="https://api.leadconnectorhq.com/widget/form/sFec6QoIoGQqAbIf59iD"
-                            title="High W2 Screening"
-                            id="sFec6QoIoGQqAbIf59iD"
-                            style="height: 900px;"
-                            loading="eager"></iframe>
-                    <p>Keep tax returns and other sensitive information out of booking notes. Read our <a href="/privacy-policy/">privacy policy</a>.</p>
-                </div>
-            </div>
-        </section>
+        <aside class="wrap brief" aria-labelledby="brief-title">
+            <p class="eyebrow">Your discovery call</p>
+            <h2 id="brief-title">What could apply to you?</h2>
+            <ul>
+                <li>Where your salary, bonuses or vested equity leave room for planning</li>
+                <li>Which of the two strategies may be worth a closer look</li>
+                <li>What timing, costs and trade-offs could affect your decision</li>
+            </ul>
+        </aside>
     </main>
     <footer class="wrap footer">
         <a href="/">AE Tax Advisors</a>
