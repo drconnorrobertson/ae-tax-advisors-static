@@ -2,7 +2,6 @@
     --navy: #1b2a4a;
     --ink: #111d33;
     --muted: #47556a;
-    --gold: #e9c678;
     --paper: #f6f4ee;
     --line: #d8d5cb;
     --serif: "Playfair Display", Georgia, serif;
@@ -18,7 +17,7 @@ body {
 }
 
 .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
-h1, h2, h3 { margin: 0; font-family: var(--serif); line-height: 1.12; font-weight: 600; }
+h1, h2 { margin: 0; font-family: var(--serif); line-height: 1.12; font-weight: 600; }
 p, ul { margin: 0; }
 a { color: inherit; text-underline-offset: .22em; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
@@ -36,75 +35,34 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
 .masthead-logo { display: block; }
 .masthead-logo img { display: block; height: 46px; width: auto; object-fit: contain; }
 
-.brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font: 700 1.25rem/1 var(--serif); }
-.brand img { display: block; }
 .header-action { padding: 10px 0; font-weight: 700; }
 
-.hero {
-    padding: clamp(52px, 8vw, 108px) 0;
-    color: #fff;
-    background: radial-gradient(ellipse at 90% 5%, #304668 0, transparent 62%), var(--ink);
-}
-
-.hero:has(.booking) { padding-block: clamp(24px, 3vw, 48px); }
-.hero-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 5vw, 64px); align-items: start; }
-.eyebrow { color: #73561f; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.hero .eyebrow { color: var(--gold); }
-h1 { margin-top: 18px; font-size: clamp(2.65rem, 5.5vw, 4.75rem); letter-spacing: -.045em; text-wrap: balance; }
-.hero-grid h1 { margin-top: 0; font-size: clamp(2.5rem, 5vw, 4.25rem); }
-h2 { font-size: clamp(2rem, 4vw, 3.3rem); letter-spacing: -.035em; text-wrap: balance; }
-h3 { font-size: clamp(1.65rem, 2.7vw, 2.25rem); letter-spacing: -.025em; }
-.hero-copy { margin: 24px 0 30px; max-width: 53ch; color: #e1e7f1; font-size: clamp(1rem, 1.75vw, 1.16rem); }
-
-.button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-    padding: 14px 22px;
-    border-radius: 6px;
-    background: var(--gold);
-    color: var(--ink);
-    font-weight: 700;
-    text-decoration: none;
-}
-
-.button:hover { background: #f9dc9d; }
-.button:focus-visible { outline-color: #fff; }
-.brief { margin-bottom: 32px; padding: clamp(24px, 4vw, 42px); border: 1px solid #71819a; border-top: 3px solid var(--gold); background: var(--paper); }
-.brief h2 { margin: 12px 0 18px; font-size: clamp(1.8rem, 3.3vw, 2.65rem); }
-.brief ul { list-style: none; padding: 0; color: var(--muted); }
-.brief li { padding: 13px 0; border-top: 1px solid #687a92; }
-.brief li:last-child { padding-bottom: 0; }
-.brief-action { margin-top: 20px; }
-.brief-action:focus-visible { outline-color: var(--ink); }
-
-.strategies { padding-block: clamp(52px, 8vw, 96px); }
-.section-copy { max-width: 65ch; margin: 14px 0 28px; color: var(--muted); }
-.strategy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-.strategy-grid article { padding: clamp(24px, 4vw, 38px); background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
-.strategy-grid h3 { margin: 11px 0 13px; }
-.strategy-grid article > p:last-child, .strategy-note { color: var(--muted); }
-.strategy-note { margin-top: 16px; font-size: .875rem; }
+.hero { padding-block: clamp(28px, 4vw, 56px); background: var(--paper); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+h1 { font-size: clamp(2.2rem, 4.5vw, 3.75rem); letter-spacing: -.04em; }
+h2 { font-size: clamp(1.5rem, 2.65vw, 2.125rem); letter-spacing: -.025em; }
+.hero-copy { margin-top: 14px; max-width: 48ch; color: var(--muted); }
 
 .booking { padding: clamp(12px, 2vw, 24px); background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; }
-.booking h2 { font-size: clamp(1.5rem, 2.65vw, 2.25rem); scroll-margin-top: 16px; text-wrap: initial; }
-.booking-intro { margin: 6px 0 4px; color: var(--muted); font-size: .875rem; line-height: 1.45; }
+.booking h2 { scroll-margin-top: 16px; }
+.booking-intro, .booking-note { margin-top: 4px; color: var(--muted); font-size: .875rem; }
 .booking iframe { display: block; width: 100%; border: 0; }
-.booking .booking-mobile { display: none; }
-.booking-note, .booking-fallback { margin-top: 8px; color: var(--muted); font-size: .8125rem; }
-.footer { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: space-between; padding-block: 23px; font-size: .875rem; }
+
+.details { max-width: 760px; padding-block: clamp(28px, 4vw, 56px); }
+.confirmation { padding-block: 0; }
+.details p + p { margin-top: 12px; }
+.details h2 + p, .details h2 + ul { margin-top: 14px; }
+.details ul { padding-inline-start: 1.3em; }
+.details li + li { margin-top: 6px; }
+.footer { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: space-between; padding-block: 23px; border-top: 1px solid var(--line); font-size: .875rem; }
 
 @media (max-width: 760px) {
-    .hero-grid, .strategy-grid { grid-template-columns: minmax(0, 1fr); }
-    .masthead { min-height: 56px; gap: 12px; }
-    .hero:has(.booking) { padding-block: 20px; }
-    .hero-grid { gap: 16px; }
-    .hero-grid h1 { font-size: clamp(1.9rem, 6vw, 2.65rem); text-wrap: initial; }
-    .hero-grid .hero-copy, .hero-action { display: none; }
+    .masthead { gap: 12px; }
+    .hero { padding-block: 20px; }
+    .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    h1 { font-size: clamp(1.875rem, 6vw, 2.65rem); }
+    .hero-copy { margin-top: 8px; line-height: 1.45; }
     .booking { padding: 12px 8px; }
-    .booking .booking-desktop { display: none; }
-    .booking .booking-mobile { display: block; }
 }
 
 @media (max-width: 768px) {
@@ -124,7 +82,5 @@ h3 { font-size: clamp(1.65rem, 2.7vw, 2.25rem); letter-spacing: -.025em; }
 
 @media (max-width: 420px) {
     .wrap { width: calc(100% - 32px); }
-    .brand { font-size: 1.05rem; }
     .header-action { font-size: .875rem; }
-    .button { width: 100%; padding-inline: 12px; }
 }
