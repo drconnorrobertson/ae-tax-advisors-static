@@ -1,0 +1,119 @@
+:root {
+    --navy: #142237;
+    --ink: #17263d;
+    --muted: #4b5665;
+    --stone: #f6f3eb;
+    --paper: #fbfaf7;
+    --line: #ded9cd;
+    --gold: #bc9b5f;
+    --light-gold: #efd59e;
+    --serif: "Playfair Display", Georgia, serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1rem/1.65 Inter, system-ui, sans-serif; }
+.wrap { width: min(1172px, calc(100% - 48px)); margin-inline: auto; }
+h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 600; line-height: 1.1; text-wrap: balance; }
+h1 { max-width: 17ch; font-size: clamp(2.65rem, 4.95vw, 5rem); letter-spacing: -.047em; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.6rem); letter-spacing: -.031em; }
+h3 { font-size: 1.32rem; letter-spacing: -.012em; }
+p, ul, dl, dd { margin: 0; }
+a { color: inherit; text-underline-offset: .23em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.masthead-shell { background: var(--paper); border-bottom: 1px solid rgba(7, 23, 30, .12); }
+.masthead { width: min(1172px, calc(100% - 48px)); min-height: 88px; margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.masthead-logo img { display: block; width: auto; height: 46px; }
+.header-action { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; font-size: .9rem; font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--gold); }
+.header-action:hover { border-color: currentColor; }
+.eyebrow { color: var(--light-gold); font-size: .72rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 12px; }
+
+.hero, .confirmation-hero { background-color: var(--navy); color: #fff; }
+.hero { padding-block: clamp(32px, 4.6vw, 66px); }
+.w2-campaign .hero { background-image: linear-gradient(90deg, rgba(13, 24, 40, .96), rgba(13, 24, 40, .9) 42%, rgba(13, 24, 40, .52)), url("/assets/advisory-w2-office.jpg"); background-position: center; background-size: cover; }
+.rd-campaign .hero { background-image: linear-gradient(90deg, rgba(15, 26, 40, .97), rgba(15, 26, 40, .92) 46%, rgba(15, 26, 40, .59)), url("/assets/advisory-rd-studio.jpg"); background-position: center; background-size: cover; }
+.hero-copy { color: #e0e5eb; margin-top: 14px; max-width: 47ch; font-size: clamp(.95rem, 1.4vw, 1.13rem); }
+.hero-grid, .hero-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.23fr); gap: clamp(22px, 4.6vw, 66px); align-items: start; }
+.hero-grid { grid-template-rows: auto 1fr; grid-template-areas: "intro booking" "consultation booking"; row-gap: 24px; }
+.hero-layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; }
+.intro { grid-area: intro; }
+.consultation { grid-area: consultation; padding-top: 20px; border-top: 1px solid rgba(239, 213, 158, .44); }
+.consultation h2 { font-size: clamp(1.35rem, 2vw, 1.75rem); }
+.consultation p { margin-top: 8px; color: #e0e5eb; max-width: 52ch; }
+.text-link { display: inline-block; margin-top: 13px; font-weight: 700; }
+.hero .text-link { color: var(--light-gold); }
+
+.booking, .example { border: 1px solid var(--line); border-top: 3px solid var(--gold); background: var(--paper); color: var(--ink); border-radius: 6px; box-shadow: 0 18px 45px rgba(5, 15, 27, .23); }
+.booking { grid-area: booking; }
+.booking-heading { padding: 14px 18px 5px; }
+.booking-heading h2 { scroll-margin-top: 14px; font-size: clamp(1.45rem, 2.45vw, 2rem); text-wrap: initial; }
+.booking-heading p, .booking-note { color: var(--muted); font-size: .85rem; }
+.booking iframe { display: block; border: 0; width: 100%; background: #fff; }
+.booking-note { padding: 9px 18px 13px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; padding: 12px 18px; border-radius: 4px; background: var(--light-gold); color: var(--ink); font-weight: 700; text-decoration: none; }
+.button:hover { background: #f7e3b9; }
+.hero .button { margin-top: 21px; }
+.hero .button:focus-visible { outline-color: #fff; }
+.call-note { color: #e0e5eb; margin-top: 9px; font-size: .86rem; }
+
+.example { padding: clamp(19px, 3vw, 35px); }
+.example .eyebrow { color: #725522; }
+.example h2 { font-size: clamp(1.55rem, 2.8vw, 2.3rem); margin-bottom: 11px; text-wrap: initial; }
+.example > p:not(.eyebrow), .figures dt { color: var(--muted); }
+.figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-block: 18px 12px; }
+.figures > div { display: flex; flex-direction: column-reverse; justify-content: start; border-top: 1px solid var(--gold); padding-top: 7px; }
+.figures dd { font: 600 clamp(1.7rem, 3.3vw, 2.65rem)/1.19 var(--serif); }
+.figures dt, .example-note { font-size: .83rem; }
+
+.topics, .section, .next-steps { padding-block: clamp(31px, 5.25vw, 70px); }
+.topic-grid, .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+.topic-grid article, .project-grid article, .appointment-help { padding: clamp(16px, 2.3vw, 28px); border: 1px solid var(--line); border-top: 2px solid var(--gold); border-radius: 5px; background: #fff; }
+.topic-grid p, .project-grid p, .section-intro, .prep > p, .appointment-help p { margin-top: 9px; color: var(--muted); }
+.topics > .button { margin-top: 22px; }
+.section-intro { max-width: 65ch; }
+.rules { background: var(--stone); border-block: 1px solid var(--line); }
+.rules-layout, .next, .next-steps { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 54px); align-items: start; }
+.criteria { list-style: none; padding: 0; }
+.criteria li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.criteria li:first-child { padding-top: 0; }
+.next { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+
+.confirmation-hero { padding-block: clamp(33px, 5.7vw, 80px); background-image: linear-gradient(90deg, rgba(13, 24, 40, .98) 4%, rgba(13, 24, 40, .91) 44%, rgba(13, 24, 40, .34)), url("/assets/advisory-w2-office.jpg"); background-position: center; background-size: cover; }
+.confirmation h1 { max-width: 19ch; }
+.confirmation-mark { display: grid; place-items: center; width: 38px; height: 38px; margin-bottom: 15px; border: 1px solid var(--gold); border-radius: 50%; color: var(--light-gold); font-weight: 700; }
+.next-steps { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+.prep-list { padding-inline-start: 1.2em; margin-top: 14px; }
+.prep-list li + li { margin-top: 8px; }
+.prep .privacy-note { margin-top: 15px; font-size: .87rem; }
+.appointment-help { background: var(--stone); }
+.appointment-help h2 { font-size: 1.45rem; }
+.footer { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; padding-block: 20px; border-top: 1px solid var(--line); font-size: .84rem; }
+.footer p { margin: 0; }
+
+@media (max-width: 768px) {
+    .masthead { min-height: 70px; }
+    .masthead-logo img { height: 39px; }
+    .hero { padding-block: 20px 24px; }
+    .hero-grid, .hero-layout, .topic-grid, .project-grid, .rules-layout, .next, .next-steps { grid-template-columns: minmax(0, 1fr); }
+    .hero-grid { grid-template-rows: auto; grid-template-areas: "intro" "booking" "consultation"; gap: 15px; }
+    .hero-layout { gap: 22px; }
+    .w2-campaign .hero { background-image: none; }
+    .w2-campaign h1 { font-size: clamp(2rem, 6.7vw, 3.5rem); text-wrap: initial; }
+    .w2-campaign .hero-copy { margin-top: 7px; line-height: 1.45; }
+    .w2-campaign .eyebrow { margin-bottom: 5px; }
+    .booking-heading { padding: 9px 12px 4px; }
+    .booking-note { padding: 7px 12px 12px; }
+    .consultation { padding-top: 13px; }
+    .next .button { justify-self: start; }
+    .confirmation-hero { background-image: none; }
+}
+
+@media (max-width: 480px) {
+    .wrap, .masthead { width: calc(100% - 32px); }
+    .masthead-logo img { height: 38px; }
+}
+
+@media (max-width: 380px) {
+    .masthead { width: calc(100% - 28px); }
+    .masthead-logo img { height: 34px; }
+}
