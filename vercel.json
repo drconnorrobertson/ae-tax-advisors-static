@@ -483,6 +483,16 @@
         "permanent": false
       },
     {
+      "source": "/joel-zoom",
+      "destination": "https://us05web.zoom.us/j/3289935661?pwd=6t0ADwjZBaj9ezQiukk5BEaNsFk8bm.1",
+      "permanent": false
+    },
+    {
+      "source": "/joel-zoom/",
+      "destination": "https://us05web.zoom.us/j/3289935661?pwd=6t0ADwjZBaj9ezQiukk5BEaNsFk8bm.1",
+      "permanent": false
+    },
+    {
       "source": "/laura-zoom",
       "destination": "https://us06web.zoom.us/j/6492206012?pwd=lkJlRNGpNIToHjXK7KDpe9WKn5jyVi.1",
       "permanent": false
