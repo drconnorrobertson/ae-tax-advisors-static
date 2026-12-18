@@ -111,3 +111,87 @@ body:has(.opt-in-dialog[open]) { overflow: hidden; }
     .confirmation-page { padding: 26px 12px 30px; }
     .confirmation-card { padding: 18px; }
 }
+
+/* Brand system for the three dedicated offer funnels. */
+body.ae-offer {
+    --ink: #0a1c32;
+    --blue: #213d56;
+    --blue-dark: #0a1c32;
+    --muted: #4b5c68;
+    --gold: #c4a462;
+    --cream: #f6f3ec;
+}
+.ae-offer .brand-header { min-height: 86px; padding: 10px 18px; }
+.ae-offer .brand-header img { width: 76px; height: 76px; }
+.audience-band { background: var(--blue-dark); font-size: clamp(15px, 1.8vw, 21px); padding-block: 11px; }
+.opt-in-hero, .booking-hero, .confirmation-page {
+    background: radial-gradient(ellipse at 23% 20%, #fff 0%, #f6f3ec 58%, #e8edf0 100%);
+}
+.opt-in-hero { padding: 34px 24px 55px; }
+.hero-content h1 { max-width: 920px; font-weight: 700; font-size: clamp(34px,4.2vw,54px); }
+.hero-content h1 span { color: var(--blue); }
+.hero-rule { background: var(--gold); width: 100px; height: 3px; margin: 24px auto; }
+.hero-subtitle { max-width: 800px; color: var(--muted); }
+.primary-cta {
+    color: white; background: var(--blue-dark); border: 1px solid var(--blue-dark);
+    border-bottom: 4px solid var(--gold); border-radius: 9px; box-shadow: 0 10px 25px #0a1c3224;
+    min-height: 94px; min-width: min(460px, 100%);
+}
+.primary-cta:hover { background: var(--blue); }
+.cta-assurance { font-size: 15px; color: var(--muted); margin: 15px auto 0; }
+.funnel-progress { display: flex; justify-content: center; gap: 14px; margin: 0 0 21px; font-size: 14px; font-weight: 500; color: var(--muted); }
+.funnel-progress span { padding: 0 10px 5px; border-bottom: 2px solid #d6dfe2; }
+.funnel-progress .progress-current { font-weight: 700; color: var(--ink); border-color: var(--gold); }
+.trust { padding: 30px 24px; }
+.stats strong { color: var(--ink); }
+.stats span { font-size: 17px; }
+.review { background: #f6f3ec; padding: 34px 24px; }
+.review-cards article { border-top: 3px solid var(--gold); border-radius: 8px; box-shadow: 0 5px 19px #0a1c3208; }
+.case-preview { padding: 40px 24px; background: #fff; }
+.case-inner { max-width: 950px; margin: auto; display: grid; grid-template-columns: .85fr 1.15fr; align-items: stretch; overflow: hidden; border: 1px solid #dce1e3; border-radius: 10px; }
+.case-picture img { width: 100%; height: 100%; min-height: 270px; object-fit: cover; display: block; }
+.case-copy { padding: 30px; background: #fff; }
+.case-label { font-size: 14px; font-weight: 600; color: var(--blue); margin: 0 0 8px; }
+.case-copy h2 { font-size: clamp(25px,3vw,32px); font-weight: 650; line-height: 1.2; margin: 0 0 16px; }
+.case-copy > p:not(.case-label):not(.fine-print) { margin: 0; color: var(--muted); font-size: 17px; }
+.booking-hero { padding: 18px 24px 36px; }
+.booking-hero h1 { font-size: clamp(34px,4.4vw,55px); margin-bottom: 12px; }
+.booking-kicker { font-size: clamp(19px,2.2vw,26px); margin-bottom: 5px; color: var(--blue); }
+.booking-subtitle { margin-bottom: 17px; font-size: clamp(17px,2vw,22px); color: var(--muted); }
+.booking-benefits { margin-bottom: 23px; gap: 9px; }
+.booking-benefits > div { font-size: 16px; padding: 9px 10px; box-shadow: none; border: 1px solid #dce1e3; }
+.calendar-frame { border-top: 3px solid var(--gold); box-shadow: 0 10px 30px #0a1c3211; }
+.confirmation-page { padding-top: 25px; }
+.confirmation-hero { margin-bottom: 21px; }
+.confirmed-mark { display: inline-grid; place-items: center; border-radius: 50%; background: var(--blue); color: white; width: 30px; height: 30px; font-size: 19px; margin-right: 4px; vertical-align: middle; }
+.confirmation-video { border-top: 4px solid var(--gold); padding: 22px; }
+.video-intro { margin: -7px 0 17px; font-size: 16px; color: var(--muted); }
+.prep-checklist { list-style: none; counter-reset: prep; padding: 0; margin: 0 0 17px; }
+.prep-checklist li { counter-increment: prep; display: flex; gap: 12px; align-items: start; padding: 10px 0; border-bottom: 1px solid #e5e7e9; }
+.prep-checklist li::before { content: counter(prep); display: grid; place-items: center; flex: 0 0 28px; height: 28px; color: white; background: var(--blue); border-radius: 50%; font-size: 15px; font-weight: 600; }
+.prep-checklist li:last-child { border: 0; }
+@media (max-width: 640px) {
+    .ae-offer .brand-header { min-height: 68px; padding: 7px; }
+    .ae-offer .brand-header img { width: 57px; height: 57px; }
+    .opt-in-hero { padding: 22px 17px 34px; }
+    .funnel-progress { font-size: 12px; gap: 7px; margin-bottom: 15px; }
+    .hero-content h1 { font-size: clamp(31px,8.5vw,41px); }
+    .hero-subtitle { font-size: 19px; }
+    .primary-cta { width: 100%; min-height: 82px; }
+    .cta-assurance { font-size: 13px; }
+    .booking-hero { padding: 13px 12px 25px; }
+    .booking-kicker { font-size: 17px; }
+    .booking-hero h1 { font-size: clamp(29px,8vw,37px); margin-bottom: 10px; }
+    .booking-subtitle { font-size: 16px; margin-bottom: 10px; }
+    .booking-benefits { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px; margin-bottom: 10px; }
+    .booking-benefits > div { font-size: 12px; line-height: 1.25; padding: 7px 4px; }
+    .booking-benefits span { display: block; font-size: 14px; }
+    .calendar-frame iframe { min-height: 720px; }
+    .case-inner { grid-template-columns: 1fr; }
+    .case-picture img { min-height: 0; height: 190px; }
+    .case-copy { padding: 20px; }
+    .case-preview { padding: 24px 14px; }
+    .confirmation-page { padding: 21px 12px 30px; }
+    .confirmation-card { padding: 16px; }
+    .confirmation-hero { margin-bottom: 18px; }
+}
