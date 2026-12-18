@@ -71,3 +71,43 @@ body:has(.opt-in-dialog[open]) { overflow: hidden; }
     .review-cards article { padding: 19px; }
     .calendar-frame iframe { min-height: 820px; }
 }
+
+/* Appointment confirmation uses the same palette and visual hierarchy. */
+.confirmation-page {
+    background: radial-gradient(ellipse at 22% 20%, #fff 0%, #f0f4f6 36%, #e7eef2 100%);
+    padding: 32px 24px 42px;
+}
+.confirmation-hero { margin-bottom: 30px; }
+.confirmation-hero .hero-subtitle { margin-bottom: 0; }
+.confirmation-card {
+    width: min(100%, 830px);
+    margin: 22px auto 0;
+    padding: 28px;
+    background: white;
+    border: 1px solid #d9dfe2;
+    border-radius: 11px;
+    box-shadow: 0 8px 24px #2437470b;
+}
+.confirmation-card h2 {
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.25;
+    margin: 0 0 16px;
+    color: var(--blue-dark);
+}
+.confirmation-video { text-align: center; }
+.confirmation-video video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #1c1d1d;
+    border-radius: 7px;
+}
+.confirmation-prep ul { padding-left: 24px; margin: 0 0 16px; }
+.confirmation-prep li { padding: 5px 0; }
+.confirmation-prep li::marker { color: var(--blue); }
+.confirmation-prep p { color: var(--muted); font-size: 16px; margin: 0; }
+.confirmation-help { text-align: center; margin-top: 22px; }
+@media (max-width: 640px) {
+    .confirmation-page { padding: 26px 12px 30px; }
+    .confirmation-card { padding: 18px; }
+}
