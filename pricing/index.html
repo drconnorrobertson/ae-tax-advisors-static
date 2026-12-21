@@ -81,7 +81,7 @@
         "name": "Owner and Investor Personal Returns (Married Filing Jointly)",
         "price": "1000",
         "priceCurrency": "USD",
-        "description": "Personal return preparation for business owners and real estate investors, covering Schedule E rental reporting, multi-entity K-1 integration, passive activity loss tracking, and QBI coordination."
+        "description": "Personal return preparation for business owners and real estate investors, with Schedule E rental reporting subject to the mandatory separate $250 base fee per rental property per year, multi-entity K-1 integration, passive activity loss tracking, and QBI coordination."
       },
       {
         "@type": "Offer",
@@ -104,8 +104,8 @@
         "name": "Schedule E",
         "price": "250",
         "priceCurrency": "USD",
-        "unitText": "per rental property",
-        "description": "Schedule E preparation per rental property, including rental income and expense reporting, per-property depreciation tracking, passive activity loss carryforward tracking, and coordination with cost segregation results."
+        "unitText": "base fee per rental property, per year",
+        "description": "Mandatory $250 base fee per rental property per year for all clients, including advisory clients, covering rental income and expense reporting, per-property depreciation tracking, passive activity loss carryforward tracking, and coordination with cost segregation results."
       },
       {
         "@type": "Offer",
@@ -2157,6 +2157,8 @@
             <input id="business-returns" name="business" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <label for="personal-returns">Household returns alongside advisory (starting at $1,000 each)</label>
             <input id="personal-returns" name="personal" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="schedule-e-properties">Schedule E rental properties ($250 base fee per property per year, including advisory clients)</label>
+            <input id="schedule-e-properties" name="scheduleE" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <label for="amended-years">Business return amendments (business-year count × $2,500)</label>
             <input id="amended-years" name="amended" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <button class="btn-cta" type="submit">Calculate preliminary budget</button>
@@ -2179,7 +2181,7 @@
                 event.preventDefault();
                 if (!form.reportValidity()) return;
                 const advisory = Number(form.elements.advisory.value);
-                const total = advisory + 1500 * Number(form.elements.business.value) + 1000 * Number(personal.value) + 2500 * Number(form.elements.amended.value);
+                const total = advisory + 1500 * Number(form.elements.business.value) + 1000 * Number(personal.value) + 2500 * Number(form.elements.amended.value) + 250 * Number(form.elements.scheduleE.value);
                 result.textContent = 'Preliminary budget: ' + money.format(total) + (advisory ? ' (advisory payment installments: ' + money.format(advisory / 2) + ' each).' : '.') + ' Additional scoped fees may apply.';
             });
             syncScope();
@@ -2267,7 +2269,7 @@
                 <div class="pricing-amount">$1,000<span>+</span></div>
                 <div class="pricing-qualifier">Married Filing Jointly, filed alongside an advisory engagement</div>
                 <ul class="pricing-features">
-                    <li>Schedule E rental reporting and depreciation schedules</li>
+                    <li>Schedule E rental reporting and depreciation schedules (separate mandatory $250 base fee per rental property per year)</li>
                     <li>K-1 integration across every entity you own</li>
                     <li>Passive activity loss and basis limitation tracking</li>
                     <li>Capital gains, QBI, and NIIT coordination</li>
@@ -2316,7 +2318,7 @@
             <div class="pricing-card fade-in-section">
                 <h3>Schedule E</h3>
                 <div class="pricing-amount">$250 <span>/ rental property</span></div>
-                <div class="pricing-qualifier">Priced per property, per year</div>
+                <div class="pricing-qualifier">Mandatory $250 base fee per property, per year for every client, including advisory clients</div>
                 <ul class="pricing-features">
                     <li>Rental income and expense reporting</li>
                     <li>Depreciation schedule tracking by property</li>
