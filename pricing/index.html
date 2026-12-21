@@ -109,6 +109,30 @@
       },
       {
         "@type": "Offer",
+        "name": "New Schedule E Property Add-On",
+        "price": "250",
+        "priceCurrency": "USD",
+        "unitText": "per new property",
+        "description": "Add-on for each new rental property added to a Schedule E, including depreciation schedule setup and closing statement review."
+      },
+      {
+        "@type": "Offer",
+        "name": "Disposed Property Add-On",
+        "price": "250",
+        "priceCurrency": "USD",
+        "unitText": "per disposed property",
+        "description": "Add-on for each property sold or disposed of, including gain or loss and depreciation recapture reporting."
+      },
+      {
+        "@type": "Offer",
+        "name": "Partner Addition or Removal Add-On",
+        "price": "250",
+        "priceCurrency": "USD",
+        "unitText": "per partner",
+        "description": "Add-on for each partner added to or removed from a partnership return."
+      },
+      {
+        "@type": "Offer",
         "name": "Payroll Setup",
         "price": "500",
         "priceCurrency": "USD",
@@ -274,7 +298,9 @@
             max-width: 600px;
             margin: 0 auto 32px;
         }
+        .pricing-grid-3 { grid-template-columns: repeat(3, 1fr); }
         @media (max-width: 800px) {
+            .pricing-grid.pricing-grid-3 { grid-template-columns: 1fr; }
             .pricing-grid {
                 grid-template-columns: 1fr;
                 gap: 24px;
@@ -1245,7 +1271,7 @@
   "description": "Review AE Tax Advisors costs for advisory, cost segregation, returns and amendments. Compare included services, separate fees and written engagement scope.",
   "url": "https://www.aetaxadvisors.com/pricing/",
   "datePublished": "2026-01-06",
-  "dateModified": "2026-11-08",
+  "dateModified": "2026-12-21",
   "inLanguage": "en-US",
   "author": {
     "@type": "Organization",
@@ -1943,7 +1969,7 @@
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://www.aetaxadvisors.com/pricing/",
-    "dateModified": "2026-11-08"
+    "dateModified": "2026-12-21"
   },
   "isAccessibleForFree": true,
   "isPartOf": {
@@ -2311,6 +2337,50 @@
                     <li>Federal and state registration guidance</li>
                     <li>Quarterly filing schedule established</li>
                     <li>W-2 reporting set up for year end</li>
+                </ul>
+                <a href="/discovery/" class="btn-cta">Book a Consultation</a>
+            </div>
+        </div>
+
+        <div class="pricing-section-title" style="margin-top: 64px;">
+            <h2>A La Carte Add-Ons</h2>
+            <p>Changes to your partnerships or real estate portfolio from year to year are priced as simple add-ons.</p>
+        </div>
+
+        <div class="pricing-grid pricing-grid-3">
+            <!-- New Schedule E property -->
+            <div class="pricing-card fade-in-section">
+                <h3>New Schedule E Property</h3>
+                <div class="pricing-amount">$250 <span>/ new property</span></div>
+                <div class="pricing-qualifier">Each property added to your Schedule E</div>
+                <ul class="pricing-features">
+                    <li>New rental property set up on your Schedule E</li>
+                    <li>Depreciation schedule started for the property</li>
+                    <li>Closing statement review and basis allocation</li>
+                </ul>
+                <a href="/discovery/" class="btn-cta">Book a Consultation</a>
+            </div>
+            <!-- Disposed property -->
+            <div class="pricing-card fade-in-section">
+                <h3>Disposed Property</h3>
+                <div class="pricing-amount">$250 <span>/ disposed property</span></div>
+                <div class="pricing-qualifier">Each property sold or otherwise disposed of</div>
+                <ul class="pricing-features">
+                    <li>Sale or disposition reported on your return</li>
+                    <li>Gain or loss and depreciation recapture calculated</li>
+                    <li>Final depreciation and carryforward items updated</li>
+                </ul>
+                <a href="/discovery/" class="btn-cta">Book a Consultation</a>
+            </div>
+            <!-- Partner changes -->
+            <div class="pricing-card fade-in-section">
+                <h3>Partner Additions or Removals</h3>
+                <div class="pricing-amount">$250 <span>/ partner</span></div>
+                <div class="pricing-qualifier">Each partner added or removed</div>
+                <ul class="pricing-features">
+                    <li>Partner added to or removed from the partnership return</li>
+                    <li>K-1 and ownership changes reflected</li>
+                    <li>Capital account and basis updates</li>
                 </ul>
                 <a href="/discovery/" class="btn-cta">Book a Consultation</a>
             </div>
