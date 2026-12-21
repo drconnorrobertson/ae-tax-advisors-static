@@ -2179,6 +2179,18 @@
             <input id="inbound-k1s" name="inboundK1" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <label for="outbound-k1s">Outbound K-1s issued ($100 each)</label>
             <input id="outbound-k1s" name="outboundK1" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="schedule-c-returns">Schedule C preparations ($500 base each)</label>
+            <input id="schedule-c-returns" name="scheduleC" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="schedule-c-properties">Schedule C properties ($250 each)</label>
+            <input id="schedule-c-properties" name="scheduleCProperties" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="new-schedule-e-properties">New Schedule E property add-ons ($250 each, in addition to the annual base fee)</label>
+            <input id="new-schedule-e-properties" name="newScheduleE" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="disposed-properties">Disposed property add-ons ($250 each)</label>
+            <input id="disposed-properties" name="disposedProperties" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="partner-changes">Partner additions or removals ($250 each)</label>
+            <input id="partner-changes" name="partnerChanges" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="payroll-setups">Payroll setups ($500 each)</label>
+            <input id="payroll-setups" name="payrollSetups" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <label for="amended-years">Business return amendments (business-year count × $2,500)</label>
             <input id="amended-years" name="amended" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <button class="btn-cta" type="submit">Calculate preliminary budget</button>
@@ -2201,7 +2213,11 @@
                 event.preventDefault();
                 if (!form.reportValidity()) return;
                 const advisory = Number(form.elements.advisory.value);
-                const total = advisory + 1500 * Number(form.elements.business.value) + 1000 * Number(personal.value) + 2500 * Number(form.elements.amended.value) + 250 * Number(form.elements.scheduleE.value) + 100 * (Number(form.elements.inboundK1.value) + Number(form.elements.outboundK1.value));
+                const returnFees = 1500 * Number(form.elements.business.value) + 1000 * Number(personal.value) + 2500 * Number(form.elements.amended.value);
+                const scheduleFees = 500 * Number(form.elements.scheduleC.value) + 250 * (Number(form.elements.scheduleCProperties.value) + Number(form.elements.scheduleE.value));
+                const k1Fees = 100 * (Number(form.elements.inboundK1.value) + Number(form.elements.outboundK1.value));
+                const addOnFees = 250 * (Number(form.elements.newScheduleE.value) + Number(form.elements.disposedProperties.value) + Number(form.elements.partnerChanges.value)) + 500 * Number(form.elements.payrollSetups.value);
+                const total = advisory + returnFees + scheduleFees + k1Fees + addOnFees;
                 result.textContent = 'Preliminary budget: ' + money.format(total) + (advisory ? ' (advisory payment installments: ' + money.format(advisory / 2) + ' each).' : '.') + ' Additional scoped fees may apply.';
             });
             syncScope();
