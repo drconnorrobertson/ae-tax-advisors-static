@@ -29,3 +29,6 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 if (!process.argv.includes('--source')) {
   execSync('node scripts/check-nth-degree.cjs && node scripts/check-sitewide-links.cjs public', {cwd:repo,stdio:'inherit'});
 }
+
+// Install the shared Meta base pixel after all public pages have been generated.
+if (!process.argv.includes('--source')) require('./install-meta-pixel.cjs')(root);
