@@ -24,3 +24,8 @@ for(const link of config.links){
 }
 fs.writeFileSync(file,s);console.log('SEO focus applied: '+file);
 require('./improve-depreciation-paths.cjs').apply(root);
+
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync('python3', ['scripts/auto-internal-links.py', root, 'www.aetaxadvisors.com'], {cwd:repo,stdio:'inherit'});
+if (!process.argv.includes('--source')) {
+  execSync('node scripts/check-nth-degree.cjs && node scripts/check-sitewide-links.cjs public', {cwd:repo,stdio:'inherit'});
+}
