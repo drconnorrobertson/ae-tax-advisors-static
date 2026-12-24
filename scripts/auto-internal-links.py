@@ -92,7 +92,10 @@ def inventory(root, domain):
             continue
         path = unquote(urlsplit(url).path).lstrip('/')
         file = root / path
-        candidates = [file / 'index.html', file, root / (path + '.html')]
+        candidates = [file / 'index.html', file]
+        # Vercel serves some slash-terminated canonical URLs from flat HTML files.
+        if config.get('cleanUrls') and path.rstrip('/'):
+            candidates.append(root / (path.rstrip('/') + '.html'))
         file = next((p for p in candidates if p.is_file() and p.suffix == '.html'), None)
         if file is None:
             continue
