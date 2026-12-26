@@ -32,3 +32,6 @@ if (!process.argv.includes('--source')) {
 
 // Install the shared Meta base pixel after all public pages have been generated.
 if (!process.argv.includes('--source')) require('./install-meta-pixel.cjs')(root);
+
+// Verify fee arithmetic in the final generated guide.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-fee-calculator.cjs'),root], {cwd:repo,stdio:'inherit'});
