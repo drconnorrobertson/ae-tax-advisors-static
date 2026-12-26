@@ -753,7 +753,13 @@
     .team-member:nth-child(11) { animation-delay: 0.58s; }
     .team-member:nth-child(12) { animation-delay: 0.61s; }
     .team-member:nth-child(n+13){ animation-delay: 0.64s; }
-    .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 48px auto 0; max-width: 1180px; padding: 0 20px; align-items: stretch; }
+    .team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: 48px auto 0; max-width: 1180px; padding: 0 20px; align-items: stretch; }
+    .team-jump-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; max-width: 1180px; margin: 24px auto 0; padding: 0 20px; }
+    .team-jump-links a { color: #1B2A4A; border: 1px solid #D9DDE5; border-radius: 20px; padding: 7px 13px; text-decoration: none; font-size: 14px; }
+    .team-jump-links a:hover, .team-jump-links a:focus-visible { border-color: #8D6B22; text-decoration: underline; }
+    .board-heading, .team-section-anchor { scroll-margin-top: 110px; }
+    .team-section-anchor { display: block; }
+    .team-member-initials { display: grid; place-items: center; color: #fff; font-size: 38px; font-family: var(--font-heading, 'Playfair Display', serif); }
     .team-member { display: flex; flex-direction: column; align-items: center; text-align: center; height: 100%; min-height: 480px; overflow: visible; background: #ffffff; border: 1px solid rgba(27,42,74,0.07); border-radius: 16px; padding: 40px 28px 34px; box-shadow: 0 2px 8px rgba(27,42,74,0.04), 0 8px 24px rgba(27,42,74,0.03); transition: box-shadow 0.35s cubic-bezier(0.4,0,0.2,1), transform 0.35s cubic-bezier(0.4,0,0.2,1), border-color 0.35s ease; }
     .team-member:hover { box-shadow: 0 8px 20px rgba(27,42,74,0.08), 0 20px 44px rgba(27,42,74,0.10); border-color: rgba(197,165,90,0.5); transform: translateY(-5px); }
     .team-member-image { width: 180px; height: 180px; flex: 0 0 180px; border-radius: 50%; overflow: hidden; margin-bottom: 22px; background: #1B2A4A; box-shadow: 0 0 0 3px rgba(197,165,90,0.25), 0 0 0 7px rgba(197,165,90,0.08), 0 4px 16px rgba(27,42,74,0.10); transition: box-shadow 0.35s ease; }
@@ -772,42 +778,10 @@
     .page-header h1 { position: relative; padding-bottom: 18px; }
     .page-header h1::after { content: ''; display: block; width: 80px; height: 3px; background: #C5A55A; margin: 18px auto 0; border-radius: 2px; }
     .page-header p { max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.75; font-size: 17px; color: rgba(255,255,255,0.88); }
-    @media (max-width: 1024px) { .team-grid { grid-template-columns: repeat(2, 1fr); gap: 26px; } }
-    @media (max-width: 640px) { .team-grid { grid-template-columns: 1fr; gap: 22px; max-width: 460px; padding: 0 16px; } .team-member { padding: 32px 22px 28px; } .team-member-image { width: 160px; height: 160px; flex-basis: 160px; } .team-member h2 { font-size: 19px; } .team-member-title { min-height: 0; margin-bottom: 14px; } .team-member p { font-size: 16px; } .board-heading { font-size: 26px; } .page-header h1::after { width: 60px; } }
+    @media (min-width: 641px) and (max-width: 1024px) { .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 26px; } }
+    @media (max-width: 640px) { .team-grid { grid-template-columns: 1fr; gap: 22px; max-width: 460px; margin-top: 24px; padding: 0 16px; } .team-member { min-height: 0; padding: 32px 22px 28px; } .team-member-image { width: 160px; height: 160px; flex-basis: 160px; } .team-member h2 { font-size: 19px; } .team-member-title { min-height: 0; margin-bottom: 14px; } .team-member p { font-size: 16px; } .board-heading { font-size: 26px; } .page-header h1::after { width: 60px; } }
 </style>
     <link rel="alternate" hreflang="en" href="https://www.aetaxadvisors.com/bios/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What should I do if I receive an IRS notice?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Read it carefully for the specific issue and the response deadline, and do not ignore it. Many notices are automated matching notices that can be resolved with documentation. Responding within the stated window preserves your appeal rights and prevents automatic assessment."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What triggers an IRS examination?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Common triggers include large deductions relative to reported income, S-Corp officer compensation that appears low, real estate professional status claims, and information return mismatches. Selection is also partly random through the National Research Program."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long can the IRS go back?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Generally three years from the filing date. That extends to six years where more than 25% of gross income was omitted, and there is no limit for a false or fraudulent return or a failure to file. Employment tax and certain international matters have their own rules."
-      }
-    }
-  ]
-}
-</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1617,6 +1591,26 @@
 }
 </script>
     <script defer src="/assets/site-ux.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.aetaxadvisors.com/bios/#christina-nortman",
+  "url": "https://www.aetaxadvisors.com/bios/#christina-nortman",
+  "name": "Christina Nortman",
+  "honorificSuffix": "CPA",
+  "jobTitle": "Managing Partner, Northeast Region",
+  "worksFor": {
+    "@id": "https://www.aetaxadvisors.com/#organization"
+  },
+  "image": "https://www.aetaxadvisors.com/assets/images/team/christina-nortman.jpg",
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "name": "Certified Public Accountant",
+    "credentialCategory": "Professional certification"
+  }
+}
+</script>
 </head>
 <body>
         <header>
@@ -1692,66 +1686,34 @@
             <p>Our advisors, tax professionals, and operations team work together to support business owners, real estate investors, and high-income professionals.</p>
         </div>
     </section>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-<section class="content-section fade-in-section" aria-labelledby="leadership-heading">
+
+    <nav class="team-jump-links" aria-label="Team sections">
+            <a href="#tax-heading">Tax Advisory &amp; Compliance</a>
+            <a href="#cost-segregation-heading">Cost Segregation</a>
+            <a href="#client-experience-heading">Client Experience</a>
+            <a href="#operations-heading">Operations &amp; Technology</a>
+            <a href="#enrollment-heading">Business Development &amp; Marketing</a>
+            <a href="#board-of-advisors">Board of Advisors</a>
+            <a href="#accounting-heading">Return Preparation &amp; Accounting</a>
+            <a href="#channel-partners-heading">Channel Partners</a>
+    </nav>
+
+    <section class="content-section fade-in-section" aria-labelledby="tax-heading">
         <div class="container">
-            <h2 class="board-heading" id="leadership-heading">Leadership</h2>
+            <h2 class="board-heading" id="tax-heading">Tax Advisory &amp; Compliance</h2>
             <div class="team-grid">
                 <div class="team-member">
                     <div class="team-member-image">
                         <img src="/assets/images/team/christina-nortman.jpg" alt="Christina Nortman, CPA" onerror="this.onerror=null;this.src='/assets/images/team/christina-nortman.svg'" loading="lazy" decoding="async">
                     </div>
                     <div class="team-member-content">
-                        <h2>Christina Nortman, CPA</h2>
+                        <h2 id="christina-nortman">Christina Nortman, CPA</h2>
                         <div class="team-member-title">Managing Partner, Northeast Region</div>
                         <p>Christina leads the firm's Northeast practice from Maryland, bringing Big Four discipline from PwC and CohnReznick to owner-operated businesses. She works with high-income business owners and real estate investors who have outgrown reactive tax preparation and want the strategy designed before the year closes.</p>
                         <p style="margin-top: 12px;"><strong>Background:</strong> Bachelor's and Master of Science in Accounting, University of Baltimore.</p>
                     </div>
                 </div>
 
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/laura-bucko-studio.jpg" alt="Laura Bucko" width="800" height="800" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Laura Bucko</h2>
-                        <div class="team-member-title">Chief Operating Officer</div>
-                        <p>Laura leads the operations that turn AE Tax Advisors' tax strategies into a consistent client experience. Her background in tax advisory leadership and real estate development gives her a practical understanding of the businesses and properties many clients are building. She focuses on clear processes, strong team coordination, and dependable follow-through from onboarding to delivery.</p>
-                        <p><strong>Focus:</strong> Firm operations, client experience, and team coordination.</p>
-                    </div>
-                </div>
-<div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/alicia-orellana.jpg" alt="Alicia Orellana" onerror="this.onerror=null;this.src='/assets/images/team/alicia-orellana.svg'" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Alicia Orellana</h2>
-                        <div class="team-member-title">Director of Operations</div>
-                        <p>Alicia owns client onboarding, coordinating document collection, scheduling, and communication from first contact through implementation. She also works with the advisory team to research and refine the less conventional planning approaches that unusual situations call for.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Client onboarding, engagement coordination, and alternative strategy research.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="content-section fade-in-section" aria-labelledby="tax-heading">
-        <div class="container">
-            <h2 class="board-heading" id="tax-heading">Tax</h2>
-            <div class="team-grid">
                 <div class="team-member">
                     <div class="team-member-image">
                         <img src="/assets/images/team/mark-simonsen.jpg" alt="Mark Simonsen, CPA" onerror="this.onerror=null;this.src='/assets/images/team/mark-simonsen.svg'" loading="lazy" decoding="async">
@@ -1761,18 +1723,6 @@
                         <div class="team-member-title">Managing Partner, Northwest Region</div>
                         <p>Mark founded the firm's Mountain West practice and works from Montana with deep roots in the local business community. He builds advanced tax strategy for business owners, real estate investors, and entrepreneurs whose situations have outgrown a standard compliance relationship.</p>
                         <p style="margin-top: 12px;"><strong>Specialty:</strong> Advanced tax strategy and entity structuring for business owners and real estate investors.</p>
-                    </div>
-                </div>
-
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/adam-west.jpg" alt="Adam West, EA" onerror="this.onerror=null;this.src='/assets/images/team/adam-west.svg'" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Adam West, EA</h2>
-                        <div class="team-member-title">Resolution and Compliance, Southeast Region</div>
-                        <p>Adam leads the Southeast practice from Macon, Georgia, where he is also a partner at Gonser, West &amp; Associates. As an Enrolled Agent he handles tax compliance and IRS representation, pairing local accessibility with national-caliber planning.</p>
-                        <p style="margin-top: 12px;"><strong>Services:</strong> Accounting, consulting, tax compliance, and IRS representation.</p>
                     </div>
                 </div>
 
@@ -1788,180 +1738,55 @@
                     </div>
                 </div>
 
-                <div class="team-member">
+                <div class="team-member" id="cyril-punay">
                     <div class="team-member-image">
-                        <img src="/assets/images/team/prashna-joshi-studio.png" alt="Prashna Joshi, CPA, EA" width="1254" height="1254" loading="lazy" decoding="async">
+                        <img src="/assets/images/team/cyril-punay-studio.jpg" alt="Cyril Punay, EA" loading="lazy" decoding="async" width="1000" height="1000">
                     </div>
                     <div class="team-member-content">
-                        <h2>Prashna Joshi, CPA, EA</h2>
-                        <div class="team-member-title">Tax Preparation &amp; Compliance</div>
-                        <p>Prashna is a Certified Public Accountant and Enrolled Agent supporting AE Tax Advisors’ tax preparation and compliance work. She helps clients organize financial information, understand filing requirements, and navigate the details of their returns. Her approach emphasizes accuracy, clear communication, and dependable follow-through throughout the tax preparation process.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Tax return preparation, tax compliance, and client support.</p>
-                    </div>
-                </div>
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/jagdish-patel-studio.jpg" alt="Jagdish Patel, CPA, CA" width="800" height="800" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Jagdish Patel, CPA, CA</h2>
-                        <div class="team-member-title">Return Preparation &amp; Accounting</div>
-                        <p>Jagdish is part of AE Tax Advisors’ tax team, providing accounting and bookkeeping expertise for business owners and real estate clients. He holds CPA and Chartered Accountant credentials and brings experience with QuickBooks, Xero, and financial reporting.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Accounting, bookkeeping, and return preparation support.</p>
-                    </div>
-                </div>
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/vipul-chaudhary-studio.jpg" alt="Vipul Chaudhary, EA" width="800" height="800" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Vipul Chaudhary, EA</h2>
-                        <div class="team-member-title">Tax Return Preparation &amp; Bookkeeping</div>
-                        <p>Vipul supports AE Tax Advisors with U.S. tax return preparation, accounting, and bookkeeping. An Enrolled Agent with a background in accountancy, he works with businesses in e-commerce, retail, and wholesale trading and is certified in QuickBooks and Xero.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> U.S. tax return preparation, bookkeeping, and tax compliance.</p>
+                        <h2>Cyril Punay, EA</h2>
+                        <div class="team-member-title">Tax Advisor</div>
+                        <p>Cyril is an Enrolled Agent and tax advisor at AE Tax Advisors. He works with new clients during onboarding to review progress and coordinate next steps.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="content-section fade-in-section" aria-labelledby="accounting-heading">
+    <section class="content-section fade-in-section" aria-labelledby="cost-segregation-heading">
         <div class="container">
-            <h2 class="board-heading" id="accounting-heading">Accounting</h2>
-            <p style="text-align: center; color: #555; font-size: 16px; max-width: 700px; margin: 0 auto 40px;">Our accounting team supports clients with accounting, bookkeeping, and financial reporting.</p>
+            <h2 class="board-heading" id="cost-segregation-heading">Cost Segregation</h2>
             <div class="team-grid">
-
-
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/haresh-purohit-studio.jpg" alt="Haresh Purohit" width="800" height="800" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Haresh Purohit</h2>
-                        <div class="team-member-title">Accounting &amp; Bookkeeping</div>
-                        <p>Haresh supports AE Tax Advisors with accounting, bookkeeping, and financial reporting. He holds bachelor's and master's degrees in accountancy and has experience serving real estate, e-commerce, and nonprofit organizations using QuickBooks, Xero, Zoho, and Bill.com.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Accounting, financial records, and reporting.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="content-section fade-in-section" aria-labelledby="operations-heading">
-        <div class="container">
-            <h2 class="board-heading" id="operations-heading">Operations</h2>
-            <div class="team-grid">
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/jacques-snyman.jpg" alt="Jacques Snyman" onerror="this.onerror=null;this.src='/assets/images/team/jacques-snyman.svg'" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Jacques Snyman</h2>
-                        <div class="team-member-title">Cost Segregation &amp; Tax Analysis</div>
-                        <p>Jacques leads cost segregation studies and tax analysis for the firm's real estate clients. He coordinates each study from property intake and engineering analysis through the final report, keeping the work organized and the findings clear for clients and their tax advisors.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Cost segregation, depreciation analysis, and real estate tax optimization.</p>
-                    </div>
-                </div>
-
                 <div class="team-member" id="jose-andrade">
                     <div class="team-member-image">
-                        <img src="/assets/images/team/jose-andrade-studio.jpg" alt="José Miguel Andrade Lozano, Cost Segregation Analyst at AE Tax Advisors" loading="lazy" decoding="async" width="1000" height="1000">
+                        <img src="/assets/images/team/jose-andrade-studio.jpg" alt="José Miguel Andrade Lozano, Head of Cost Segregation at AE Tax Advisors" loading="lazy" decoding="async" width="1000" height="1000">
                     </div>
                     <div class="team-member-content">
                         <h2>José Miguel Andrade Lozano</h2>
                         <div class="team-member-title">Cost Segregation Analyst</div>
-                        <p>José supports AE Tax Advisors' cost segregation work for real estate investors. He helps review property information, organize supporting documentation, and analyze building components for appropriate depreciation classification. His work supports clear, well-documented studies that clients and their tax professionals can use in the tax reporting process.</p>
+                        <p>José analyzes properties for cost segregation studies at AE Tax Advisors. His work includes reviewing property documentation and classifying building components for depreciation.</p>
                         <p style="margin-top: 12px;"><strong>Focus:</strong> Cost segregation analysis, property documentation, and depreciation classification.</p>
                     </div>
                 </div>
 
                 <div class="team-member">
                     <div class="team-member-image">
-                        <img src="/assets/images/team/yash-ravee-studio.jpg" alt="Yash Ravee" loading="lazy" decoding="async">
+                        <img src="/assets/images/team/jacques-snyman.jpg" alt="Jacques Snyman" onerror="this.onerror=null;this.src='/assets/images/team/jacques-snyman.svg'" loading="lazy" decoding="async">
                     </div>
                     <div class="team-member-content">
-                        <h2>Yash Ravee</h2>
-                        <div class="team-member-title">Tax Research Analyst</div>
-                        <p>Yash supports the advisory team with in-depth tax research, return analysis, and strategy development. He digs into the details of each client's tax situation to identify optimization opportunities and ensure every recommendation is backed by current IRC guidance.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Tax research, return analysis, and strategy support.</p>
+                        <h2>Jacques Snyman</h2>
+                        <div class="team-member-title">Cost Segregation &amp; Channel Partnerships</div>
+                        <p>Jacques coordinates cost segregation studies for the firm's real estate clients and supports channel partnerships at AE Tax Advisors. He helps manage studies from property intake and engineering analysis through the final report.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> Cost segregation and channel partnerships.</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
 
-
-
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/ashik-zaman-studio.jpg" alt="Ashik Zaman" onerror="this.onerror=null;this.src='/assets/images/team/ashik-zaman.jpg'" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Ashik Zaman</h2>
-                        <div class="team-member-title">Head of Development &amp; Technology</div>
-                        <p>Ashik builds and maintains the technical infrastructure behind the firm's planning, compliance, and client portal systems. His work keeps client documents secure and the advisory team's tooling fast enough to model strategy while a client is still on the call.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Platform development, technology infrastructure, and data security.</p>
-                    </div>
-                </div>
-
-                
-
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/james-rosales.jpg" alt="James Rollan Rosales" onerror="this.onerror=null;this.src='/assets/images/team/james-rosales.svg'" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>James Rollan Rosales</h2>
-                        <div class="team-member-title">Executive Assistant</div>
-                        <p>James supports AE Tax Advisors' leadership team with scheduling, administrative coordination, and the details that keep day-to-day work moving. His organization helps advisors stay focused on clients and timely delivery.</p>
-                    </div>
-                </div>
-
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/jem-alcantara.jpg" alt="Jem Elizshel Alcantara" onerror="this.onerror=null;this.src='/assets/images/team/jem-alcantara.svg'" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Jem Elizshel Alcantara</h2>
-                        <div class="team-member-title">Operations Support</div>
-                        <p>Jem supports AE Tax's daily operations by managing document intake, administrative tracking, and internal coordination. He keeps the back-office running so the advisory team can focus on delivering results for clients.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Document management, administrative coordination, and operational support.</p>
-                    </div>
-
-                                </div>
-
-                <div class="team-member" id="jane-diosanta">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/jane-diosanta-studio.jpg" alt="Jane Diosanta" loading="lazy" decoding="async" width="1000" height="1000">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Jane Diosanta</h2>
-                        <div class="team-member-title">Executive Administrative Assistant</div>
-                        <p>Jane supports AE Tax Advisors through executive administrative assistance, helping keep day-to-day coordination, communication, and organization moving smoothly. Her role supports the team in staying focused on clients and delivering a consistent, professional service experience.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Executive administrative support, team coordination, and organization.</p>
-                    </div>
-                </div>
-
-                <div class="team-member" id="cleo-socorro-dee">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/cleo-socorro-dee-studio.jpg" alt="Cleo Socorro-Dee, Client Success at AE Tax Advisors" loading="lazy" decoding="async" width="1000" height="1000">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Cleo Socorro-Dee</h2>
-                        <div class="team-member-title">Client Success</div>
-                        <p>Cleo supports client success at AE Tax Advisors, helping clients stay informed, organized, and connected throughout their engagement. She works with clients and the advisory team to coordinate next steps, keep communication clear, and provide a responsive, professional experience from onboarding through ongoing support.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Client communication, engagement coordination, and ongoing support.</p>
-                    </div>
-                </div>
-
-                <div class="team-member" id="natasha-tyandela">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/natasha-tyandela-studio.jpg" alt="Natasha Tyandela" loading="lazy" decoding="async" width="1000" height="1000">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Natasha Tyandela</h2>
-                        <div class="team-member-title">Team Support</div>
-                        <p>Natasha is part of the AE Tax Advisors support team, contributing to the firm's commitment to organized service, clear communication, and a professional client experience.</p>
-                    </div>
-                </div>
-
+    <section class="content-section fade-in-section" aria-labelledby="client-experience-heading">
+        <div class="container">
+            <h2 class="board-heading" id="client-experience-heading">Client Experience</h2>
+            <div class="team-grid">
                 <div class="team-member">
                     <div class="team-member-image">
                         <img src="/assets/images/team/lee-anne-naidoo.jpg" alt="Lee-Anne Naidoo" onerror="this.onerror=null;this.src='/assets/images/team/lee-anne-naidoo.svg'" loading="lazy" decoding="async">
@@ -1976,6 +1801,96 @@
 
                 <div class="team-member">
                     <div class="team-member-image">
+                        <img src="/assets/images/team/theo-optimized.jpg" alt="Theo Mwangi" width="720" height="720" onerror="this.onerror=null;this.src='/assets/images/team/theo.svg';" loading="lazy" decoding="async">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Theo Mwangi</h2>
+                        <div class="team-member-title">Client Relationship Manager</div>
+                        <p>Theo builds and maintains strong relationships with AE Tax clients throughout their engagement. He serves as a dedicated point of contact, ensuring client needs are communicated to the advisory team and that every deliverable meets expectations.</p>
+                        <p style="margin-top: 12px"><strong>Focus:</strong> Client relationships, account management, and engagement oversight.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section fade-in-section" aria-labelledby="operations-heading">
+        <div class="container">
+            <span class="team-section-anchor" id="technology-heading" aria-hidden="true"></span>
+            <h2 class="board-heading" id="operations-heading">Operations &amp; Technology</h2>
+            <div class="team-grid">
+                <div class="team-member" id="joel-koomson">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/joel-koomson-portrait.jpg" alt="Joel Koomson" width="800" height="800" loading="lazy" decoding="async">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Joel Koomson</h2>
+                        <div class="team-member-title">Director of Operations</div>
+                        <p>Joel oversees day-to-day operations at AE Tax Advisors and coordinates internal workflows that support the firm's work with clients.</p>
+                    </div>
+                </div>
+
+                <div class="team-member" id="john-koomson">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/john-koomson-portrait.jpg" alt="John Koomson" width="800" height="800" loading="lazy" decoding="async">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>John Koomson</h2>
+                        <div class="team-member-title">Director of Technology</div>
+                        <p>John oversees technology at AE Tax Advisors, focusing on the internal systems that support the firm's work with clients.</p>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/jem-alcantara.jpg" alt="Jem Elizshel Alcantara" onerror="this.onerror=null;this.src='/assets/images/team/jem-alcantara.svg'" loading="lazy" decoding="async">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Jem Elizshel Alcantara</h2>
+                        <div class="team-member-title">Operations Support</div>
+                        <p>Jem supports AE Tax's daily operations by managing document intake, administrative tracking, and internal coordination. He keeps the back-office running so the advisory team can focus on delivering results for clients.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> Document management, administrative coordination, and operational support.</p>
+                    </div>
+                </div>
+
+                <div class="team-member" id="jane-diosanta">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/jane-diosanta-studio-v2.jpg" alt="Jane Diosanta" loading="lazy" decoding="async" width="1000" height="1000">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Jane Diosanta</h2>
+                        <div class="team-member-title">Executive Administrative Assistant</div>
+                        <p>Jane supports AE Tax Advisors through executive administrative assistance, helping keep day-to-day coordination, communication, and organization moving smoothly. Her role supports the team in staying focused on clients and delivering a consistent, professional service experience.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> Executive administrative support, team coordination, and organization.</p>
+                    </div>
+                </div>
+
+                <div class="team-member" id="cleo-socorro-dee">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/cleo-socorro-dee-studio-v2.jpg" alt="Cleo Socorro-Dee, Administrative Assistant at AE Tax Advisors" loading="lazy" decoding="async" width="1000" height="1000">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Cleo Socorro-Dee</h2>
+                        <div class="team-member-title">Administrative Assistant</div>
+                        <p>Cleo provides administrative support at AE Tax Advisors, helping organize engagement details, coordinate communication, and keep next steps on track.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> Client communication, engagement coordination, and ongoing support.</p>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/ashik-zaman-studio.jpg" alt="Ashik Zaman" onerror="this.onerror=null;this.src='/assets/images/team/ashik-zaman.jpg'" loading="lazy" decoding="async">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Ashik Zaman</h2>
+                        <div class="team-member-title">Head of Development &amp; Technology</div>
+                        <p>Ashik builds and maintains the technical infrastructure behind the firm's planning, compliance, and client portal systems. His work keeps client documents secure and the advisory team's tooling fast enough to model strategy while a client is still on the call.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> Platform development, technology infrastructure, and data security.</p>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-member-image">
                         <img src="/assets/images/team/jared-newman.jpg" alt="Jared Newman" onerror="this.onerror=null;this.src='/assets/images/team/jared-newman.svg'" loading="lazy" decoding="async">
                     </div>
                     <div class="team-member-content">
@@ -1985,17 +1900,33 @@
                         <p style="margin-top: 12px;"><strong>Focus:</strong> Technical integrations, automation, and systems architecture.</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
 
-
+    <section class="content-section fade-in-section" aria-labelledby="enrollment-heading">
+        <div class="container">
+            <span class="team-section-anchor" id="marketing-department-heading" aria-hidden="true"></span>
+            <h2 class="board-heading" id="enrollment-heading">Business Development &amp; Marketing</h2>
+            <div class="team-grid">
                 <div class="team-member">
                     <div class="team-member-image">
-                        <img src="/assets/images/team/theo-optimized.jpg" alt="Theo Mwangi" width="720" height="720" onerror="this.onerror=null;this.src='/assets/images/team/theo.svg';" loading="lazy" decoding="async">
+                        <img src="/assets/images/team/jesse-gibson-studio.jpg" alt="Jesse Gibson" loading="lazy" decoding="async">
                     </div>
                     <div class="team-member-content">
-                        <h2>Theo Mwangi</h2>
-                        <div class="team-member-title">Client Relationship Manager</div>
-                        <p>Theo builds and maintains strong relationships with AE Tax clients throughout their engagement. He serves as a dedicated point of contact, ensuring client needs are communicated to the advisory team and that every deliverable meets expectations.</p>
-                        <p style="margin-top: 12px"><strong>Focus:</strong> Client relationships, account management, and engagement oversight.</p>
+                        <h2>Jesse Gibson</h2>
+                        <div class="team-member-title">Chief Revenue Officer</div>
+                        <p>Jesse leads revenue strategy and client acquisition across AE Tax Advisors and its partner brands. Drawing on more than a decade of experience in professional services, he builds the partnerships and processes that connect prospective clients with the right advisory team. He works to make expectations clear from the first conversation through the signed engagement.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> Revenue strategy, client acquisition, and business development.</p>
+                    </div>
+                </div>
+
+                <div class="team-member" id="laura-bucko">
+                    <div class="team-member-image team-member-initials" aria-hidden="true">LB</div>
+                    <div class="team-member-content">
+                        <h2>Laura Bucko</h2>
+                        <div class="team-member-title">Director of Business Development, Tax Strategies</div>
+                        <p>Laura helps business owners and real estate investors explore AE Tax Advisors’ cost segregation, investment tax credit (ITC), and EQS offerings.</p>
                     </div>
                 </div>
 
@@ -2011,26 +1942,6 @@
                     </div>
                 </div>
 
-
-                <div class="team-member">
-                    <div class="team-member-image">
-                        <img src="/assets/images/team/jesse-gibson-studio.jpg" alt="Jesse Gibson" loading="lazy" decoding="async">
-                    </div>
-                    <div class="team-member-content">
-                        <h2>Jesse Gibson</h2>
-                        <div class="team-member-title">Chief Revenue Officer</div>
-                        <p>Jesse leads revenue strategy and client acquisition across AE Tax Advisors and its partner brands. Drawing on more than a decade of experience in professional services, he builds the partnerships and processes that connect prospective clients with the right advisory team. He works to make expectations clear from the first conversation through the signed engagement.</p>
-                        <p style="margin-top: 12px;"><strong>Focus:</strong> Revenue strategy, client acquisition, and business development.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="content-section fade-in-section" aria-labelledby="marketing-department-heading">
-        <div class="container">
-            <h2 class="board-heading" id="marketing-department-heading">Marketing Department</h2>
-            <div class="team-grid">
                 <div class="team-member">
                     <div class="team-member-image">
                         <img src="/assets/images/team/avatar-tripathi-studio.jpg" alt="Avatar Tripathi" onerror="this.onerror=null;this.src='/assets/images/team/avatar-tripathi.jpg'" loading="lazy" decoding="async">
@@ -2042,6 +1953,7 @@
                         <p style="margin-top: 12px;"><strong>Focus:</strong> Content strategy, digital marketing, and community engagement.</p>
                     </div>
                 </div>
+
                 <div class="team-member">
                     <div class="team-member-image">
                         <img src="/assets/images/team/jeff-optimized.jpg" alt="Jeff Miller" width="576" height="720" loading="lazy" decoding="async">
@@ -2117,6 +2029,52 @@
         </div>
     </section>
 
+
+    <section class="content-section fade-in-section" aria-labelledby="accounting-heading">
+        <div class="container">
+            <h2 class="board-heading" id="accounting-heading">Return Preparation &amp; Accounting</h2>
+            <p style="text-align: center; color: #555; font-size: 16px; max-width: 700px; margin: 0 auto 40px;">Our accounting team supports clients with accounting, bookkeeping, and financial reporting.</p>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/jagdish-patel-studio.jpg" alt="Jagdish Patel, CPA, CA" width="800" height="800" loading="lazy" decoding="async">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Jagdish Patel, CPA, CA</h2>
+                        <div class="team-member-title">Return Preparation &amp; Accounting</div>
+                        <p>Jagdish is part of AE Tax Advisors’ tax team, providing accounting and bookkeeping expertise for business owners and real estate clients. He holds CPA and Chartered Accountant credentials and brings experience with QuickBooks, Xero, and financial reporting.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> Accounting, bookkeeping, and return preparation support.</p>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/vipul-chaudhary-studio.jpg" alt="Vipul Chaudhary, EA" width="800" height="800" loading="lazy" decoding="async">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Vipul Chaudhary, EA</h2>
+                        <div class="team-member-title">Tax Return Preparation &amp; Bookkeeping</div>
+                        <p>Vipul supports AE Tax Advisors with U.S. tax return preparation, accounting, and bookkeeping. An Enrolled Agent with a background in accountancy, he works with businesses in e-commerce, retail, and wholesale trading and is certified in QuickBooks and Xero.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> U.S. tax return preparation, bookkeeping, and tax compliance.</p>
+                    </div>
+                </div>
+
+
+
+                <div class="team-member">
+                    <div class="team-member-image">
+                        <img src="/assets/images/team/haresh-purohit-studio.jpg" alt="Haresh Purohit" width="800" height="800" loading="lazy" decoding="async">
+                    </div>
+                    <div class="team-member-content">
+                        <h2>Haresh Purohit</h2>
+                        <div class="team-member-title">Accounting &amp; Bookkeeping</div>
+                        <p>Haresh supports AE Tax Advisors with accounting, bookkeeping, and financial reporting. He holds bachelor's and master's degrees in accountancy and has experience serving real estate, e-commerce, and nonprofit organizations using QuickBooks, Xero, Zoho, and Bill.com.</p>
+                        <p style="margin-top: 12px;"><strong>Focus:</strong> Accounting, financial records, and reporting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <section class="content-section fade-in-section" aria-labelledby="channel-partners-heading">
         <div class="container">
@@ -2205,37 +2163,6 @@
             <div class="center-cta" style="margin-top: 20px;">
                 <a href="/discovery/" class="btn-cta">Work With Our Team</a>
             </div>
-        </div>
-    </section>
-    
-    <section class="content-section fade-in-section" id="faq">
-        <div class="container narrow">
-            <h2>Frequently Asked Questions</h2>
-                
-                <div class="faq-item">
-                    <h3>What should I do if I receive an IRS notice?</h3>
-                    <p>Read it carefully for the specific issue and the response deadline, and do not ignore it. Many notices are automated matching notices that can be resolved with documentation. Responding within the stated window preserves your appeal rights and prevents automatic assessment.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>What triggers an IRS examination?</h3>
-                    <p>Common triggers include large deductions relative to reported income, S-Corp officer compensation that appears low, real estate professional status claims, and information return mismatches. Selection is also partly random through the National Research Program.</p>
-                </div>
-                <div class="faq-item">
-                    <h3>How long can the IRS go back?</h3>
-                    <p>Generally three years from the filing date. That extends to six years where more than 25% of gross income was omitted, and there is no limit for a false or fraudulent return or a failure to file. Employment tax and certain international matters have their own rules.</p>
-                </div>
-        </div>
-    </section>
-
-    <section class="content-section fade-in-section">
-        <div class="container narrow">
-            <h2>Related Reading</h2>
-            <ul class="related-links">
-                    
-                    <li><a href="/audit-defense-compliance/">Audit Defense and Compliance</a></li>
-                    <li><a href="/form-3115-cost-segregation-lookback/">Form 3115 Cost Segregation Lookback</a></li>
-                    <li><a href="/case-studies/">Case Studies: Real Tax Planning Results</a></li>
-            </ul>
         </div>
     </section>
     </main>

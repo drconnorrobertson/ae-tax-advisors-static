@@ -34,7 +34,7 @@
       // business-owner answer; prefill only when its query mapping is verified.
       if (!route?.bookingUrl) return showPending();
       const url = new URL(route.bookingUrl);
-      if (url.protocol !== 'https:' || !['api.leadconnectorhq.com','link.msgsndr.com','tax.aetaxadvisors.com'].includes(url.hostname)) return showPending();
+      if (url.protocol !== 'https:' || !['api.leadconnectorhq.com','link.msgsndr.com'].includes(url.hostname)) return showPending();
       attribution.forEach((value,key) => url.searchParams.set(key,value));
       if (route.answerQueryKey) url.searchParams.set(route.answerQueryKey,answer === 'yes' ? 'Yes' : 'No');
       const iframe = document.createElement('iframe');

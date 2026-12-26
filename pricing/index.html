@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AE Tax Advisors Cost, Fees &amp; Service Pricing</title>
-    <meta name="description" content="Review AE Tax Advisors costs for advisory, cost segregation, returns and amendments. Compare included services, separate fees and written engagement scope.">
+    <meta name="description" content="Review AE Tax Advisors pricing for advisory, bookkeeping, R&D tax credits, cost segregation, returns and amendments. Compare base fees and engagement scope.">
     <link rel="canonical" href="https://www.aetaxadvisors.com/pricing/">
     <meta property="og:title" content="AE Tax Advisors Cost, Fees &amp; Service Pricing">
-    <meta property="og:description" content="Review AE Tax Advisors costs for advisory, cost segregation, returns and amendments. Compare included services, separate fees and written engagement scope.">
+    <meta property="og:description" content="Review AE Tax Advisors pricing for advisory, bookkeeping, R&D tax credits, cost segregation, returns and amendments. Compare base fees and engagement scope.">
     <meta property="og:url" content="https://www.aetaxadvisors.com/pricing/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="AE Tax Advisors">
     <meta property="og:image" content="https://www.aetaxadvisors.com/assets/ae-tax-logo.png">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="AE Tax Advisors Cost, Fees &amp; Service Pricing">
-    <meta name="twitter:description" content="Review AE Tax Advisors costs for advisory, cost segregation, returns and amendments. Compare included services, separate fees and written engagement scope.">
+    <meta name="twitter:description" content="Review AE Tax Advisors pricing for advisory, bookkeeping, R&D tax credits, cost segregation, returns and amendments. Compare base fees and engagement scope.">
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -81,7 +81,7 @@
         "name": "Owner and Investor Personal Returns (Married Filing Jointly)",
         "price": "1000",
         "priceCurrency": "USD",
-        "description": "Personal return preparation for business owners and real estate investors, covering Schedule E rental reporting, multi-entity K-1 integration, passive activity loss tracking, and QBI coordination."
+        "description": "Personal return preparation for business owners and real estate investors, with Schedule E rental reporting subject to the mandatory separate $250 base fee per rental property per year, multi-entity K-1 integration ($100 per inbound K-1), passive activity loss tracking, and QBI coordination."
       },
       {
         "@type": "Offer",
@@ -90,6 +90,40 @@
         "priceCurrency": "USD",
         "unitText": "per square foot, $2,000 minimum",
         "description": "IRS-compliant engineering-based cost segregation study that reclassifies building components into accelerated depreciation categories (5, 7, and 15-year MACRS property). Includes Form 3115 catch-up calculation and complete audit-ready report."
+      },
+      {
+        "@type": "Offer",
+        "name": "R&D Tax Credits",
+        "priceCurrency": "USD",
+        "description": "R&D tax credit services with a base fee of $10,000 per tax year.",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": "10000",
+          "priceCurrency": "USD",
+          "unitText": "per tax year"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Bookkeeping Cleanup",
+        "description": "Starting at $150 per month of records, with 12 months handled at a time.",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": "150",
+          "priceCurrency": "USD",
+          "unitText": "per month of records"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Monthly Bookkeeping",
+        "description": "Ongoing monthly bookkeeping starting at $400 per month.",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "minPrice": "400",
+          "priceCurrency": "USD",
+          "unitText": "per month"
+        }
       },
       {
         "@type": "Offer",
@@ -104,8 +138,48 @@
         "name": "Schedule E",
         "price": "250",
         "priceCurrency": "USD",
-        "unitText": "per rental property",
-        "description": "Schedule E preparation per rental property, including rental income and expense reporting, per-property depreciation tracking, passive activity loss carryforward tracking, and coordination with cost segregation results."
+        "unitText": "base fee per rental property, per year",
+        "description": "Mandatory $250 base fee per rental property per year for all clients, including advisory clients, covering rental income and expense reporting, per-property depreciation tracking, passive activity loss carryforward tracking, and coordination with cost segregation results."
+      },
+      {
+        "@type": "Offer",
+        "name": "New Schedule E Property Add-On",
+        "price": "250",
+        "priceCurrency": "USD",
+        "unitText": "per new property",
+        "description": "Add-on for each new rental property added to a Schedule E, including depreciation schedule setup and closing statement review."
+      },
+      {
+        "@type": "Offer",
+        "name": "Disposed Property Add-On",
+        "price": "250",
+        "priceCurrency": "USD",
+        "unitText": "per disposed property",
+        "description": "Add-on for each property sold or disposed of, including gain or loss and depreciation recapture reporting."
+      },
+      {
+        "@type": "Offer",
+        "name": "Partner Addition or Removal Add-On",
+        "price": "250",
+        "priceCurrency": "USD",
+        "unitText": "per partner",
+        "description": "Add-on for each partner added to or removed from a partnership return."
+      },
+      {
+        "@type": "Offer",
+        "name": "Inbound K-1",
+        "price": "100",
+        "priceCurrency": "USD",
+        "unitText": "per K-1 received",
+        "description": "Processing each inbound Schedule K-1 received for a return."
+      },
+      {
+        "@type": "Offer",
+        "name": "Outbound K-1",
+        "price": "100",
+        "priceCurrency": "USD",
+        "unitText": "per K-1 issued",
+        "description": "Preparing and issuing each outbound Schedule K-1."
       },
       {
         "@type": "Offer",
@@ -262,6 +336,7 @@
             color: var(--white);
         }
         .pricing-cta-section h2 {
+            color: var(--white);
             font-family: var(--font-heading);
             font-size: 36px;
             font-weight: 800;
@@ -273,7 +348,9 @@
             max-width: 600px;
             margin: 0 auto 32px;
         }
+        .pricing-grid-3 { grid-template-columns: repeat(3, 1fr); }
         @media (max-width: 800px) {
+            .pricing-grid.pricing-grid-3 { grid-template-columns: 1fr; }
             .pricing-grid {
                 grid-template-columns: 1fr;
                 gap: 24px;
@@ -1204,14 +1281,14 @@
       "name": "Individual Tax Return",
       "price": "1000",
       "priceCurrency": "USD",
-      "description": "Married filing jointly starting price; varies by complexity. Schedule C, E, and K-1 integration.",
+      "description": "Married filing jointly starting price; varies by complexity. Schedule C, E, and K-1 integration. Separate Schedule E and K-1 fees apply, including $100 per inbound K-1.",
       "availability": "https://schema.org/InStock",
       "priceSpecification": {
         "@type": "PriceSpecification",
         "price": "1000",
         "priceCurrency": "USD",
         "valueAddedTaxIncluded": false,
-        "description": "Married filing jointly starting price; varies by complexity. Schedule C, E, and K-1 integration."
+        "description": "Married filing jointly starting price; varies by complexity. Schedule C, E, and K-1 integration. Separate Schedule E and K-1 fees apply, including $100 per inbound K-1."
       },
       "seller": {
         "@id": "https://www.aetaxadvisors.com/#organization"
@@ -1241,10 +1318,10 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "AE Tax Advisors Cost, Fees & Service Pricing",
-  "description": "Review AE Tax Advisors costs for advisory, cost segregation, returns and amendments. Compare included services, separate fees and written engagement scope.",
+  "description": "Review AE Tax Advisors pricing for advisory, bookkeeping, R&D tax credits, cost segregation, returns and amendments. Compare base fees and engagement scope.",
   "url": "https://www.aetaxadvisors.com/pricing/",
   "datePublished": "2026-01-06",
-  "dateModified": "2026-11-08",
+  "dateModified": "2026-12-21",
   "inLanguage": "en-US",
   "author": {
     "@type": "Organization",
@@ -1942,7 +2019,7 @@
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://www.aetaxadvisors.com/pricing/",
-    "dateModified": "2026-11-08"
+    "dateModified": "2026-12-21"
   },
   "isAccessibleForFree": true,
   "isPartOf": {
@@ -2114,6 +2191,81 @@
     
     
     
+    <section class="pricing-section" aria-labelledby="project-estimate-title" id="project-estimate">
+        <div class="pricing-section-title">
+            <h2 id="project-estimate-title">Estimate Your Complete Tax Engagement Cost</h2>
+            <p>Build a preliminary budget using our published advisory and starting preparation fees. Confirm complexity, additional work and final pricing in your written scope.</p>
+        </div>
+        <form id="project-cost-form" style="max-width:720px;margin:0 auto;padding:24px;border:1px solid #cbd5e1;border-radius:12px">
+            <label for="advisory-fee">Advisory engagement</label>
+            <select id="advisory-fee" name="advisory" style="width:100%;padding:10px;margin:6px 0 18px">
+                <option value="7800">Strategic advisory — $7,800</option>
+                <option value="9800">Complex advisory — $9,800</option>
+                <option value="0">Preparation or correction only</option>
+            </select>
+            <label for="business-returns">Business returns (starting at $1,500 each)</label>
+            <input id="business-returns" name="business" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="personal-returns">Household returns alongside advisory (starting at $1,000 each)</label>
+            <input id="personal-returns" name="personal" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="schedule-e-properties">Schedule E rental properties ($250 base fee per property per year, including advisory clients)</label>
+            <input id="schedule-e-properties" name="scheduleE" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="inbound-k1s">Inbound K-1s received ($100 each)</label>
+            <input id="inbound-k1s" name="inboundK1" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="outbound-k1s">Outbound K-1s issued ($100 each)</label>
+            <input id="outbound-k1s" name="outboundK1" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="schedule-c-returns">Schedule C preparations ($500 base each)</label>
+            <input id="schedule-c-returns" name="scheduleC" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="schedule-c-properties">Schedule C properties ($250 each)</label>
+            <input id="schedule-c-properties" name="scheduleCProperties" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="new-schedule-e-properties">New Schedule E property add-ons ($250 each, in addition to the annual base fee)</label>
+            <input id="new-schedule-e-properties" name="newScheduleE" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="disposed-properties">Disposed property add-ons ($250 each)</label>
+            <input id="disposed-properties" name="disposedProperties" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="partner-changes">Partner additions or removals ($250 each)</label>
+            <input id="partner-changes" name="partnerChanges" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="payroll-setups">Payroll setups ($500 each)</label>
+            <input id="payroll-setups" name="payrollSetups" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="bookkeeping-cleanup">Bookkeeping cleanup (12-month blocks, starting at $1,800 each)</label>
+            <input id="bookkeeping-cleanup" name="bookkeepingCleanup" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="bookkeeping-months">Monthly bookkeeping (starting at $400 per month)</label>
+            <input id="bookkeeping-months" name="bookkeepingMonths" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="rd-credit-years">R&amp;D tax credit services ($10,000 base per tax year)</label>
+            <input id="rd-credit-years" name="rdCreditYears" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <label for="amended-years">Business return amendments (business-year count × $2,500)</label>
+            <input id="amended-years" name="amended" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <button class="btn-cta" type="submit">Calculate preliminary budget</button>
+            <p id="project-cost-result" role="status" aria-live="polite" style="font-weight:700;margin:18px 0">Select services to estimate your project.</p>
+            <p>Cost segregation, additional schedules, state filings and other specialized work may require separate pricing. For studies, use the <a href="https://www.stratumcostsegregation.com/pricing/">Stratum study fee estimator</a>. Starting preparation fees can increase with complexity.</p>
+            <p><a href="/discovery/">Discuss your project and confirm the fee</a></p>
+        </form>
+        <script>
+        (() => {
+            const form = document.getElementById('project-cost-form');
+            const result = document.getElementById('project-cost-result');
+            const money = new Intl.NumberFormat('en-US', {style:'currency',currency:'USD',maximumFractionDigits:0});
+            const personal = form.elements.personal;
+            function syncScope() {
+                personal.disabled = Number(form.elements.advisory.value) === 0;
+                if (personal.disabled) personal.value = 0;
+            }
+            form.elements.advisory.addEventListener('change', syncScope);
+            form.addEventListener('submit', event => {
+                event.preventDefault();
+                if (!form.reportValidity()) return;
+                const advisory = Number(form.elements.advisory.value);
+                const returnFees = 1500 * Number(form.elements.business.value) + 1000 * Number(personal.value) + 2500 * Number(form.elements.amended.value);
+                const scheduleFees = 500 * Number(form.elements.scheduleC.value) + 250 * (Number(form.elements.scheduleCProperties.value) + Number(form.elements.scheduleE.value));
+                const k1Fees = 100 * (Number(form.elements.inboundK1.value) + Number(form.elements.outboundK1.value));
+                const addOnFees = 250 * (Number(form.elements.newScheduleE.value) + Number(form.elements.disposedProperties.value) + Number(form.elements.partnerChanges.value)) + 500 * Number(form.elements.payrollSetups.value);
+                const rdCreditFees = 10000 * Number(form.elements.rdCreditYears.value);
+                const bookkeepingFees = 1800 * Number(form.elements.bookkeepingCleanup.value) + 400 * Number(form.elements.bookkeepingMonths.value);
+                const total = advisory + returnFees + scheduleFees + k1Fees + addOnFees + rdCreditFees + bookkeepingFees;
+                result.textContent = 'Preliminary budget: ' + money.format(total) + (advisory ? ' (advisory payment installments: ' + money.format(advisory / 2) + ' each).' : '.') + ' Additional scoped fees may apply.';
+            });
+            syncScope();
+        })();
+        </script>
+    </section>
     <section class="pricing-section" id="service-pricing">
         <div class="pricing-section-title">
             <h2>Our Services</h2>
@@ -2182,6 +2334,7 @@
                 <ul class="pricing-features">
                     <li>S-Corp, C-Corp, and Partnership returns</li>
                     <li>Full compliance and strategic filing</li>
+                    <li>Outbound K-1 preparation and issuance ($100 per K-1)</li>
                     <li>Multi-state filing available</li>
                     <li>Quarterly estimated tax planning</li>
                     <li>Confirm advisory availability and scope in your written agreement</li>
@@ -2195,8 +2348,8 @@
                 <div class="pricing-amount">$1,000<span>+</span></div>
                 <div class="pricing-qualifier">Married Filing Jointly, filed alongside an advisory engagement</div>
                 <ul class="pricing-features">
-                    <li>Schedule E rental reporting and depreciation schedules</li>
-                    <li>K-1 integration across every entity you own</li>
+                    <li>Schedule E rental reporting and depreciation schedules (separate mandatory $250 base fee per rental property per year)</li>
+                    <li>K-1 integration across every entity you own ($100 per inbound K-1)</li>
                     <li>Passive activity loss and basis limitation tracking</li>
                     <li>Capital gains, QBI, and NIIT coordination</li>
                     <li>Multi-state filing for out-of-state properties</li>
@@ -2208,10 +2361,10 @@
 
         <div class="pricing-section-title" style="margin-top: 64px;">
             <h2>Specialized Services</h2>
-            <p>Standalone cost segregation studies for property owners and real estate investors.</p>
+            <p>Standalone cost segregation studies, R&amp;D tax credits, bookkeeping, Schedule C and Schedule E preparation, and payroll setup.</p>
         </div>
 
-        <div class="pricing-grid" style="grid-template-columns: 1fr; max-width: 600px;">
+        <div class="pricing-grid">
             <div class="pricing-card featured fade-in-section">
                 <h3>Cost Segregation Study</h3>
                 <div class="pricing-amount">$1<span>/sq ft</span></div>
@@ -2225,6 +2378,27 @@
                     <li>Works for residential rentals, STRs, commercial, and mixed-use properties</li>
                 </ul>
                 <a href="/discovery/" class="btn-cta">Discuss Your Cost Segregation Project</a>
+            </div>
+            <!-- R&D Tax Credits -->
+            <div class="pricing-card fade-in-section">
+                <h3>R&amp;D Tax Credits</h3>
+                <div class="pricing-amount">$10,000 <span>/ year</span></div>
+                <div class="pricing-qualifier">Base fee per tax year</div>
+                <a href="/discovery/" class="btn-cta">Discuss Your R&amp;D Tax Credit Project</a>
+            </div>
+            <!-- Bookkeeping Cleanup -->
+            <div class="pricing-card fade-in-section">
+                <h3>Bookkeeping Cleanup</h3>
+                <div class="pricing-amount">$150+ <span>/ month</span></div>
+                <div class="pricing-qualifier">12 months of records at a time, starting at $1,800 per 12-month cleanup</div>
+                <a href="/discovery/" class="btn-cta">Discuss Your Bookkeeping Cleanup</a>
+            </div>
+            <!-- Monthly Bookkeeping -->
+            <div class="pricing-card fade-in-section">
+                <h3>Monthly Bookkeeping</h3>
+                <div class="pricing-amount">$400+ <span>/ month</span></div>
+                <div class="pricing-qualifier">Starting monthly fee for ongoing bookkeeping</div>
+                <a href="/discovery/" class="btn-cta">Book a Bookkeeping Consultation</a>
             </div>
             <!-- Schedule C -->
             <div class="pricing-card fade-in-section">
@@ -2244,7 +2418,7 @@
             <div class="pricing-card fade-in-section">
                 <h3>Schedule E</h3>
                 <div class="pricing-amount">$250 <span>/ rental property</span></div>
-                <div class="pricing-qualifier">Priced per property, per year</div>
+                <div class="pricing-qualifier">Mandatory $250 base fee per property, per year for every client, including advisory clients</div>
                 <ul class="pricing-features">
                     <li>Rental income and expense reporting</li>
                     <li>Depreciation schedule tracking by property</li>
@@ -2265,6 +2439,63 @@
                     <li>Federal and state registration guidance</li>
                     <li>Quarterly filing schedule established</li>
                     <li>W-2 reporting set up for year end</li>
+                </ul>
+                <a href="/discovery/" class="btn-cta">Book a Consultation</a>
+            </div>
+        </div>
+
+        <div class="pricing-section-title" style="margin-top: 64px;">
+            <h2>A La Carte Add-Ons</h2>
+            <p>K-1 processing and changes to your partnerships or real estate portfolio are priced as simple add-ons.</p>
+        </div>
+
+        <div class="pricing-grid pricing-grid-3">
+            <!-- K-1 fees -->
+            <div class="pricing-card fade-in-section">
+                <h3>Inbound K-1</h3>
+                <div class="pricing-amount">$100 <span>/ K-1</span></div>
+                <div class="pricing-qualifier">Each K-1 received and processed for your return</div>
+                <a href="/discovery/" class="btn-cta">Book a Consultation</a>
+            </div>
+            <div class="pricing-card fade-in-section">
+                <h3>Outbound K-1</h3>
+                <div class="pricing-amount">$100 <span>/ K-1</span></div>
+                <div class="pricing-qualifier">Each K-1 prepared and issued to an owner or beneficiary</div>
+                <a href="/discovery/" class="btn-cta">Book a Consultation</a>
+            </div>
+            <!-- New Schedule E property -->
+            <div class="pricing-card fade-in-section">
+                <h3>New Schedule E Property</h3>
+                <div class="pricing-amount">$250 <span>/ new property</span></div>
+                <div class="pricing-qualifier">Each property added to your Schedule E</div>
+                <ul class="pricing-features">
+                    <li>New rental property set up on your Schedule E</li>
+                    <li>Depreciation schedule started for the property</li>
+                    <li>Closing statement review and basis allocation</li>
+                </ul>
+                <a href="/discovery/" class="btn-cta">Book a Consultation</a>
+            </div>
+            <!-- Disposed property -->
+            <div class="pricing-card fade-in-section">
+                <h3>Disposed Property</h3>
+                <div class="pricing-amount">$250 <span>/ disposed property</span></div>
+                <div class="pricing-qualifier">Each property sold or otherwise disposed of</div>
+                <ul class="pricing-features">
+                    <li>Sale or disposition reported on your return</li>
+                    <li>Gain or loss and depreciation recapture calculated</li>
+                    <li>Final depreciation and carryforward items updated</li>
+                </ul>
+                <a href="/discovery/" class="btn-cta">Book a Consultation</a>
+            </div>
+            <!-- Partner changes -->
+            <div class="pricing-card fade-in-section">
+                <h3>Partner Additions or Removals</h3>
+                <div class="pricing-amount">$250 <span>/ partner</span></div>
+                <div class="pricing-qualifier">Each partner added or removed</div>
+                <ul class="pricing-features">
+                    <li>Partner added to or removed from the partnership return</li>
+                    <li>K-1 and ownership changes reflected</li>
+                    <li>Capital account and basis updates</li>
                 </ul>
                 <a href="/discovery/" class="btn-cta">Book a Consultation</a>
             </div>
@@ -2317,7 +2548,7 @@
     <!-- buyer-evidence-ae-cost -->
     <section class="content-section fade-in-section">
         <div class="container narrow">
-            <h2>Choose the Right Scope for Your Situation</h2><div class="ae-table-scroll" style="overflow-x:auto"><table><caption>Confirm these boundaries in your written advisory agreement</caption><thead><tr><th scope="col">Workstream</th><th scope="col">What to confirm</th></tr></thead><tbody><tr><th scope="row">Planning deliverables</th><td>Returns and records reviewed, written recommendations, assumptions and implementation assignments.</td></tr><tr><th scope="row">Implementation</th><td>Who files elections, prepares documents, coordinates vendors and confirms completion; identify separately billed work.</td></tr><tr><th scope="row">Ongoing support</th><td>Start and end dates, meeting schedule, communication channels and whether later planning needs a new engagement.</td></tr><tr><th scope="row">Audit defense</th><td>Covered tax years, issues and notices; responsible professional, exclusions and any additional representation charges.</td></tr><tr><th scope="row">Full project cost</th><td>Advisory plus required return preparation, amendments, studies and independent professional fees.</td></tr></tbody></table></div><p>Use the <a href="/compare/tax-advisor-fit-assessment/">tax advisor fit assessment</a> to organize your needs, then <a href="/contact/">discuss the scope with AE</a>. The signed agreement determines the services and period covered.</p>
+            <h2>Choose the Right Scope for Your Situation</h2><p>When comparing a proposal, use the <a href="/compare/tax-advisor-buying-guide/">tax advisor buying guide</a> to check the assigned team, complete fees, follow-up scope and evidence of delivery. Its worked selection scenario separates a focused transaction review from annual return preparation.</p><div class="ae-table-scroll" style="overflow-x:auto"><table><caption>Confirm these boundaries in your written advisory agreement</caption><thead><tr><th scope="col">Workstream</th><th scope="col">What to confirm</th></tr></thead><tbody><tr><th scope="row">Planning deliverables</th><td>Returns and records reviewed, written recommendations, assumptions and implementation assignments.</td></tr><tr><th scope="row">Implementation</th><td>Who files elections, prepares documents, coordinates vendors and confirms completion; identify separately billed work.</td></tr><tr><th scope="row">Ongoing support</th><td>Start and end dates, meeting schedule, communication channels and whether later planning needs a new engagement.</td></tr><tr><th scope="row">Audit defense</th><td>Covered tax years, issues and notices; responsible professional, exclusions and any additional representation charges.</td></tr><tr><th scope="row">Full project cost</th><td>Advisory plus required return preparation, amendments, studies and independent professional fees.</td></tr></tbody></table></div><p>Use the <a href="/compare/tax-advisor-fit-assessment/">tax advisor fit assessment</a> to organize your needs, then <a href="/contact/">discuss the scope with AE</a>. The signed agreement determines the services and period covered.</p>
 <p>If you are comparing AE Tax Advisors cost with another firm, begin with the written scope. The standard $7,800 advisory engagement is paid in two $3,900 installments 30 days apart, with no required annual planning renewal. Returns, amendments, cost segregation and additional services are separately scoped and priced; the engagement is not unlimited lifetime planning.</p>
         </div>
     </section>    <section class="content-section fade-in-section">

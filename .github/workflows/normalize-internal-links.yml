@@ -8,6 +8,10 @@ on:
       - 'scripts/normalize-internal-links.cjs'
       - 'scripts/check-sitemaps.cjs'
       - 'scripts/build-profile-references.py'
+      - 'scripts/build-business-tax-questions.py'
+      - 'scripts/seo-expansion-20261028.py'
+      - 'site_template.py'
+      - 'content/business-tax-questions/**'
       - 'content/public-profile-references.json'
       - 'sitemap*.xml'
       - '.github/workflows/normalize-internal-links.yml'
@@ -32,6 +36,9 @@ jobs:
       # The sitemap indexes include build-generated profile references.
       - name: Generate profile reference pages and sitemap
         run: python3 scripts/build-profile-references.py
+      # Validate the authored business-answer sitemap after rendering its destinations.
+      - name: Generate business tax answer pages and sitemap for validation
+        run: python3 scripts/build-business-tax-questions.py .
       - name: Normalize permanent redirect links
         run: node scripts/normalize-internal-links.cjs --write
       - name: Verify no stale links remain
@@ -42,7 +49,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- '*.html'
+          # Generated validation pages remain build output; stage tracked source only.
+          git add -u -- '*.html'
           if git diff --cached --quiet; then
             echo 'All internal links already point to final destinations.'
             exit 0

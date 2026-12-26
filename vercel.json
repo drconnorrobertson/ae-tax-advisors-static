@@ -3,6 +3,36 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/s-corp-election-timing-late-relief",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/s-corp-election-timing-late-relief/",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/s-corp-election-timing-deadlines-late-relief-and-how-to-fix-mistakes",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/s-corp-election-timing-deadlines-late-relief-and-how-to-fix-mistakes/",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/year-end-tax-planning-checklist-20-moves-to-review-before-december-31",
+      "destination": "/year-end-tax-planning-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/year-end-tax-planning-checklist-20-moves-to-review-before-december-31/",
+      "destination": "/year-end-tax-planning-checklist/",
+      "permanent": true
+    },
+    {
       "source": "/advanced-income-entity-planning",
       "destination": "/services/entity-structuring/",
       "permanent": true
@@ -471,6 +501,46 @@
       "source": "/compare/1800-accountant-vs-nth-degree-cpas",
       "destination": "/retired-comparison/",
       "permanent": true
+    },
+      {
+        "source": "/cyril-zoom",
+        "destination": "https://us05web.zoom.us/j/5981230759?pwd=nb6QpRaB7rdsEZGbzdN4IGzPrf7YSZ.1",
+        "permanent": false
+      },
+      {
+        "source": "/cyril-zoom/",
+        "destination": "https://us05web.zoom.us/j/5981230759?pwd=nb6QpRaB7rdsEZGbzdN4IGzPrf7YSZ.1",
+        "permanent": false
+      },
+    {
+      "source": "/john-zoom",
+      "destination": "https://us05web.zoom.us/j/6040338885?pwd=6B1kasFKnVjh35ISZIbkYv4doceavJ.1",
+      "permanent": false
+    },
+    {
+      "source": "/john-zoom/",
+      "destination": "https://us05web.zoom.us/j/6040338885?pwd=6B1kasFKnVjh35ISZIbkYv4doceavJ.1",
+      "permanent": false
+    },
+    {
+      "source": "/joel-zoom",
+      "destination": "https://us05web.zoom.us/j/3289935661?pwd=6t0ADwjZBaj9ezQiukk5BEaNsFk8bm.1",
+      "permanent": false
+    },
+    {
+      "source": "/joel-zoom/",
+      "destination": "https://us05web.zoom.us/j/3289935661?pwd=6t0ADwjZBaj9ezQiukk5BEaNsFk8bm.1",
+      "permanent": false
+    },
+    {
+      "source": "/laura-zoom",
+      "destination": "https://us06web.zoom.us/j/6492206012?pwd=lkJlRNGpNIToHjXK7KDpe9WKn5jyVi.1",
+      "permanent": false
+    },
+    {
+      "source": "/laura-zoom/",
+      "destination": "https://us06web.zoom.us/j/6492206012?pwd=lkJlRNGpNIToHjXK7KDpe9WKn5jyVi.1",
+      "permanent": false
     },
     {
       "source": "/connor-zoom",
@@ -1701,6 +1771,31 @@
       "source": "/blog/cost-segregation-study-cost/",
       "destination": "/blog/how-much-does-a-cost-segregation-study-cost/",
       "statusCode": 301
+    },
+    {
+      "source": "/blog/1031-exchange-planning-timing-rules-mistakes/",
+      "destination": "/blog/1031-exchange-planning-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/1031-exchange-planning-timing-rules-mistakes",
+      "destination": "/blog/1031-exchange-planning-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/executives-corporate-professionals",
+      "destination": "/individual-tax-planning-high-earners/",
+      "permanent": true
+    },
+    {
+      "source": "/executives-corporate-professionals/",
+      "destination": "/individual-tax-planning-high-earners/",
+      "permanent": true
+    },
+    {
+      "source": "/c-corporation-strategy-guide.pdf",
+      "destination": "/c-corporation-strategy/",
+      "permanent": true
     }
   ],
   "headers": [
