@@ -21,16 +21,9 @@
     "date": "2026-09-22"
   },
   {
-    "url": "/blog/1031-exchange-planning-timing-rules-mistakes/",
-    "title": "1031 Exchange Planning: Timing, Rules, and Common Mistakes",
-    "description": "A 1031 exchange, named after IRC Sec. 1031, allows a real estate investor to defer capital gains tax when selling an investment property, provided.",
-    "category": "1031 Exchanges",
-    "date": "2026-08-12"
-  },
-  {
     "url": "/blog/1031-exchange-planning-timing/",
-    "title": "1031 Exchange Planning: Timelines, Rules, and Strategies That Actually Work",
-    "description": "Build a 1031 exchange timeline around the 45-day identification period, earlier closing deadline, qualified intermediary, and reverse-exchange safe harbor.",
+    "title": "1031 Exchange Planning Before You Sell: Intermediaries, Boot and Financing",
+    "description": "Plan a 1031 exchange before selling. Compare replacement property and financing, choose a qualified intermediary, and account for boot and closing risks.",
     "category": "1031 Exchanges",
     "date": "2026-07-17"
   },
@@ -1792,6 +1785,13 @@
     "date": "2026-08-11"
   },
   {
+    "url": "/blog/cost-segregation-assets-placed-in-service-and-sold-same-year/",
+    "title": "Check for Same-Year Asset Sales Before Applying a Cost Segregation Study",
+    "description": "Flag assets placed in service and sold in the same tax year before transferring a cost segregation study to your depreciation schedule.",
+    "category": "Cost Segregation",
+    "date": "2026-12-14"
+  },
+  {
     "url": "/blog/cost-segregation-assisted-living-senior-housing/",
     "title": "Senior Housing Cost Segregation: Building Use, Equipment and Basis",
     "description": "Review senior-housing use, dwelling income, care equipment, asset ownership and deduction limits before accepting a study projection.",
@@ -1818,6 +1818,13 @@
     "description": "Review cost Segregation for Beach Rental Properties. Practical decisions, records and examples. Book a call with AE Tax Advisors.",
     "category": "Cost Segregation",
     "date": "2026-09-26"
+  },
+  {
+    "url": "/blog/cost-segregation-bonus-election-multiple-properties/",
+    "title": "Coordinate Bonus Depreciation Elections Across Rental Properties",
+    "description": "Map qualifying assets by tax owner, recovery class and service year before considering a bonus depreciation election for a rental portfolio.",
+    "category": "Cost Segregation",
+    "date": "2026-12-19"
   },
   {
     "url": "/blog/cost-segregation-breweries-and-distilleries/",
@@ -1862,11 +1869,25 @@
     "date": "2026-03-03"
   },
   {
+    "url": "/blog/cost-segregation-condo-assessment-depreciation/",
+    "title": "How to Reconcile a Condo Assessment With a Cost Segregation Study",
+    "description": "Separate maintenance and improvement charges on a rental condo statement and match the owner’s share to the depreciation schedule.",
+    "category": "Cost Segregation",
+    "date": "2026-12-26"
+  },
+  {
     "url": "/blog/cost-segregation-condos-townhomes/",
     "title": "Cost Segregation for Condos and Townhomes",
     "description": "Review cost Segregation for Condos and Townhomes. Practical decisions, records and examples. Book a call with AE Tax Advisors.",
     "category": "Cost Segregation",
     "date": "2026-09-26"
+  },
+  {
+    "url": "/blog/cost-segregation-cooperative-apartment-stock/",
+    "title": "Before Ordering Cost Segregation for a Co-op Rental, Check What You Own",
+    "description": "Review cooperative shares, building records and separately purchased equipment with your preparer before commissioning a study.",
+    "category": "Cost Segregation",
+    "date": "2026-12-25"
   },
   {
     "url": "/blog/cost-segregation-daycare-and-childcare-centers/",
@@ -1890,11 +1911,25 @@
     "date": "2026-08-10"
   },
   {
+    "url": "/blog/cost-segregation-depreciation-during-rental-turnover/",
+    "title": "Review Cost Segregation Depreciation During Rental Turnover",
+    "description": "Distinguish existing rental assets temporarily idle during turnover from new replacements entering service.",
+    "category": "Cost Segregation",
+    "date": "2026-12-18"
+  },
+  {
     "url": "/blog/cost-segregation-duplex-triplex-fourplex/",
     "title": "Cost Segregation for Duplexes, Triplexes, and Fourplexes",
     "description": "Review cost Segregation for Duplexes, Triplexes, and Fourplexes. Practical decisions, records and examples. Book a call with AE Tax Advisors.",
     "category": "Cost Segregation",
     "date": "2026-09-26"
+  },
+  {
+    "url": "/blog/cost-segregation-financed-rental-equipment-basis/",
+    "title": "Reconcile Financed Rental Equipment Before Depreciating It",
+    "description": "Use purchase invoices, loan disbursements and installation bills to reconcile the rental equipment basis alongside a cost segregation study.",
+    "category": "Cost Segregation",
+    "date": "2026-12-17"
   },
   {
     "url": "/blog/cost-segregation-fitness-centers-gyms/",
@@ -1909,6 +1944,20 @@
     "description": "Learn how cost segregation works for Airbnb and short-term rentals, including basis, 27.5 vs. 39-year recovery, material participation, bonus depreciation, and loss limits.",
     "category": "Short-Term Rentals",
     "date": "2026-08-03"
+  },
+  {
+    "url": "/blog/cost-segregation-form-4562-current-and-prior-assets/",
+    "title": "Reconcile Current and Prior Assets on Form 4562 After Cost Segregation",
+    "description": "Group study assets by original service year and reconcile current-year depreciation to the correct parts of Form 4562.",
+    "category": "Cost Segregation",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "/blog/cost-segregation-freight-installation-basis/",
+    "title": "Reconcile Freight and Installation Charges Before Depreciating Rental Equipment",
+    "description": "Review delivery and installation costs alongside separately purchased rental equipment in the fixed asset ledger.",
+    "category": "Cost Segregation",
+    "date": "2026-12-23"
   },
   {
     "url": "/blog/cost-segregation-gas-stations-convenience-stores/",
@@ -1944,6 +1993,13 @@
     "description": "What changes in cost segregation studies on 100+ unit apartment properties: sampling methodology, structured parking, and partial disposition elections.",
     "category": "Cost Segregation",
     "date": "2026-08-09"
+  },
+  {
+    "url": "/blog/cost-segregation-later-building-additions/",
+    "title": "Keep Later Building Additions Separate in Your Cost Segregation Depreciation Schedule",
+    "description": "Track rental additions by cost and service date before applying a cost segregation study to the tax return.",
+    "category": "Cost Segregation",
+    "date": "2026-12-22"
   },
   {
     "url": "/blog/cost-segregation-manufacturing-facilities/",
@@ -2044,6 +2100,13 @@
     "date": "2026-08-10"
   },
   {
+    "url": "/blog/cost-segregation-owner-occupied-duplex-basis/",
+    "title": "How to Set the Study Scope for an Owner-Occupied Duplex",
+    "description": "Separate rental-only, personal-only and shared costs before using a cost segregation study to prepare a duplex depreciation schedule.",
+    "category": "Cost Segregation",
+    "date": "2026-12-11"
+  },
+  {
     "url": "/blog/cost-segregation-owner-occupied-practice-buildings/",
     "title": "Cost Segregation for Medical and Dental Practice Buildings",
     "description": "A practice-owner checklist for self-rental losses, ownership mismatches, shared tenant space and cost-seg implementation.",
@@ -2077,6 +2140,13 @@
     "description": "Prioritize cost segregation across your rental portfolio using records, usable deductions, hold periods and total implementation costs.",
     "category": "Tax Strategy",
     "date": "2026-10-07"
+  },
+  {
+    "url": "/blog/cost-segregation-quarterly-asset-basis-schedule/",
+    "title": "Build a Quarterly Asset Schedule Before Filing a Cost Segregation Study",
+    "description": "Give your preparer the placed-in-service dates and asset basis needed to review the MACRS mid-quarter convention across the full tax year.",
+    "category": "Cost Segregation",
+    "date": "2026-12-10"
   },
   {
     "url": "/blog/cost-segregation-quote-checklist/",
@@ -2128,11 +2198,25 @@
     "date": "2026-08-10"
   },
   {
+    "url": "/blog/cost-segregation-section-481a-prior-and-current-depreciation/",
+    "title": "Reconcile a Section 481(a) Adjustment Separately From Current-Year Depreciation",
+    "description": "Build a two-column review of prior-year depreciation and the current-year amount when an eligible cost segregation method change uses Form 3115.",
+    "category": "Cost Segregation",
+    "date": "2026-12-16"
+  },
+  {
     "url": "/blog/cost-segregation-self-storage-facilities/",
     "title": "Self-Storage Cost Segregation: Buildings, Site Work and Equipment",
     "description": "Evaluate self-storage components, ownership, land allocation and study support without assuming a standard reclassification percentage.",
     "category": "Cost Segregation",
     "date": "2026-08-09"
+  },
+  {
+    "url": "/blog/cost-segregation-seller-property-tax-prorations/",
+    "title": "Check Seller Property Taxes in the Cost Segregation Basis Reconciliation",
+    "description": "Trace property tax prorations and seller liabilities on a rental closing statement before determining the study’s acquisition basis.",
+    "category": "Cost Segregation",
+    "date": "2026-12-20"
   },
   {
     "url": "/blog/cost-segregation-sfr-buy-and-hold-rentals/",
@@ -2154,6 +2238,13 @@
     "description": "One SFR rarely justifies a study. Ten do. How portfolio pricing, grouping elections, and per-property reclassification of 18 to 24 percent work together.",
     "category": "Cost Segregation",
     "date": "2026-08-10"
+  },
+  {
+    "url": "/blog/cost-segregation-shared-equipment-business-use/",
+    "title": "Review Shared Rental Equipment Before Applying Cost Segregation Depreciation",
+    "description": "Document rental and personal equipment use and give your preparer the supported business-use percentage for each asset.",
+    "category": "Cost Segregation",
+    "date": "2026-12-21"
   },
   {
     "url": "/blog/cost-segregation-single-family-rental-portfolios/",
@@ -2210,6 +2301,20 @@
     "description": "No state income tax means the federal deduction is the whole story, but franchise tax, property tax, and residency planning still matter for investors.",
     "category": "Cost Segregation",
     "date": "2026-08-11"
+  },
+  {
+    "url": "/blog/cost-segregation-two-year-passive-loss-projection/",
+    "title": "Modeling Cost Segregation With Passive Losses Over Two Years",
+    "description": "Track current-year deductions and suspended passive losses separately when comparing a study with your existing depreciation schedule.",
+    "category": "Cost Segregation",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "/blog/cost-segregation-vacation-home-exchange-days/",
+    "title": "How a Vacation Home Swap Affects Your Cost Segregation Review",
+    "description": "Track reciprocal stays on a vacation rental calendar before projecting the depreciation deduction from a cost segregation study.",
+    "category": "Cost Segregation",
+    "date": "2026-12-24"
   },
   {
     "url": "/blog/cost-segregation-vacation-rental-cabins/",
@@ -4886,6 +4991,13 @@
     "date": "2026-10-28"
   },
   {
+    "url": "/blog/new-york-cost-segregation-sale-it-398/",
+    "title": "What to Bring to a New York Sale Review After Cost Segregation",
+    "description": "Reconcile federal and New York depreciation by disposed asset before your preparer reviews the IT-398 disposition adjustment.",
+    "category": "Cost Segregation",
+    "date": "2026-12-12"
+  },
+  {
     "url": "/blog/non-compete-allocation-tax-treatment/",
     "title": "Non-Compete Allocation: Seller Tax and Buyer Amortization",
     "description": "Separate covenant payments, goodwill, consulting fees and asset-sale reporting before agreeing to a business-sale allocation.",
@@ -6480,6 +6592,13 @@
     "description": "A Form 1099-K can exceed bank deposits and taxable sales. Build a reconciliation for fees, refunds, sales tax, transfers, and duplicate forms.",
     "category": "Tax Compliance",
     "date": "2026-09-22"
+  },
+  {
+    "url": "/blog/reconcile-cost-segregation-to-depreciation-ledger/",
+    "title": "How to Reconcile a Cost Segregation Study to Your Depreciation Ledger",
+    "description": "Compare study allocations with existing asset records so your preparer can spot duplicate basis, missing improvements and service-date discrepancies.",
+    "category": "Cost Segregation",
+    "date": "2026-12-08"
   },
   {
     "url": "/blog/redeemable-preferred-stock-book-liability-tax/",

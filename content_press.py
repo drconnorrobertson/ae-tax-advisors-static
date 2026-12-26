@@ -8,6 +8,15 @@ this list, so adding a mention is a one-line change plus a rebuild.
 
 PRESS = [
 {
+ "title": "AE Tax Advisors: The Case for Year-Round Tax Strategy",
+ "outlet": "International Business Times Singapore",
+ "url": "https://www.ibtimes.sg/ae-tax-advisors-case-year-round-tax-strategy-97574",
+ "date": "2026-12-16",
+ "topic": "Tax Advisory",
+ "summary": "International Business Times Singapore profiles AE Tax Advisors’ year-round planning for business owners and real estate investors, including its three-year return review.",
+ "verification": "Headline and publication date verified on the publisher page."
+},
+{
  "title": "AE Tax Advisors on the Money Problem Nobody Warns Creatives About",
  "outlet": "1883 Magazine",
  "url": "https://1883magazine.com/ae-tax-advisors-on-the-money-problem-nobody-warns-creatives-about/",
@@ -33,15 +42,6 @@ PRESS = [
  "topic": "Real Estate Tax",
  "summary": "Company press release published on The National Law Review announcing a prior-year return review for real estate owners with five or more properties.",
  "verification": "Publisher URL supplied by the website owner on October 6, 2026; headline confirmed by the open publisher tab title. Publication date not independently verified."
-},
-{
- "title": "AE Tax Advisors Appoints Laura Bucko as Chief Operating Officer",
- "outlet": "Yahoo Finance",
- "url": "https://finance.yahoo.com/small-business/articles/ae-tax-advisors-appoints-laura-185300459.html",
- "date": "2026-10-05",
- "topic": "Company News",
- "summary": "Company press release distributed by TMX Newsfile and published on Yahoo Finance announcing Laura Bucko’s appointment to lead operations, client delivery and internal systems.",
- "verification": "Headline, date and announcement verified against the publisher search result on October 6, 2026.",
 },
 {
  "title": "AE Tax Advisors and Christina Nortman Bring Year-Round Tax Planning to Business Owners and Real Estate Investors",

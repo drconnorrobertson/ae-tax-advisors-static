@@ -814,8 +814,8 @@ CLUSTER = Cluster(
             adopted=True,
         ),
         Spoke(
-            slug="s-corp-election-timing-late-relief",
-            label="When to elect S-Corp status",
+            slug="blog/late-s-corp-election-form-2553-strategies",
+            label="Missed the S-Corp election deadline? Review Form 2553 relief",
             adopted=True,
         ),
         AUDIT_TRIGGERS,

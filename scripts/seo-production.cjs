@@ -24,3 +24,14 @@ for(const link of config.links){
 }
 fs.writeFileSync(file,s);console.log('SEO focus applied: '+file);
 require('./improve-depreciation-paths.cjs').apply(root);
+
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync('python3', ['scripts/auto-internal-links.py', root, 'www.aetaxadvisors.com'], {cwd:repo,stdio:'inherit'});
+if (!process.argv.includes('--source')) {
+  execSync('node scripts/check-nth-degree.cjs && node scripts/check-sitewide-links.cjs public', {cwd:repo,stdio:'inherit'});
+}
+
+// Install the shared Meta base pixel after all public pages have been generated.
+if (!process.argv.includes('--source')) require('./install-meta-pixel.cjs')(root);
+
+// Verify fee arithmetic in the final generated guide.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-fee-calculator.cjs'),root], {cwd:repo,stdio:'inherit'});
