@@ -2,6 +2,9 @@
   "repo": "ae-main",
   "host": "www.aetaxadvisors.com",
   "redirects": {
+    "/s-corp-election-timing-late-relief/": "/blog/late-s-corp-election-form-2553-strategies/",
+    "/s-corp-election-timing-deadlines-late-relief-and-how-to-fix-mistakes/": "/blog/late-s-corp-election-form-2553-strategies/",
+    "/year-end-tax-planning-checklist-20-moves-to-review-before-december-31/": "/year-end-tax-planning-checklist/",
     "/advanced-tax-planning-services/": "/services/tax-planning/",
     "/business-owner-tax-planning/": "/business-owner-small-business-tax/",
     "/long-term-rental-tax-planning-and-preparation/": "/rental-property-tax-planning/",

@@ -3,6 +3,36 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/s-corp-election-timing-late-relief",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/s-corp-election-timing-late-relief/",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/s-corp-election-timing-deadlines-late-relief-and-how-to-fix-mistakes",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/s-corp-election-timing-deadlines-late-relief-and-how-to-fix-mistakes/",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/year-end-tax-planning-checklist-20-moves-to-review-before-december-31",
+      "destination": "/year-end-tax-planning-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/year-end-tax-planning-checklist-20-moves-to-review-before-december-31/",
+      "destination": "/year-end-tax-planning-checklist/",
+      "permanent": true
+    },
+    {
       "source": "/advanced-income-entity-planning",
       "destination": "/services/entity-structuring/",
       "permanent": true
