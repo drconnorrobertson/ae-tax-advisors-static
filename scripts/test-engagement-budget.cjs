@@ -1,0 +1,14 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const h=fs.readFileSync(process.argv[2],'utf8'),code=h.match(/<script>\s*\(\(\) => \{\s*const form = document.getElementById\('project-cost-form'\);[\s\S]*?<\/script>/)[0].replace(/^<script>|<\/script>$/g,'');
+const fields=['business','personal','amended','scheduleC','scheduleCProperties','scheduleE','inboundK1','outboundK1','newScheduleE','disposedProperties','partnerChanges','payrollSetups','rdCreditYears','bookkeepingCleanup','bookkeepingMonths'];
+const events={},elements={advisory:{value:'7800',addEventListener:(e,f)=>events.advisory=f}};
+fields.forEach(k=>elements[k]={value:'0'});const result={textContent:''};let valid=true;
+const form={elements,addEventListener:(e,f)=>events[e]=f,reportValidity:()=>valid};
+vm.runInNewContext(code,{document:{getElementById:id=>id==='project-cost-form'?form:result},Intl,Number});
+const submit=()=>events.submit({preventDefault(){}});
+submit();assert.match(result.textContent,/\$7,800/);
+elements.business.value='2';elements.personal.value='1';elements.scheduleE.value='2';events.input();assert.match(result.textContent,/Calculate again/);submit();assert.match(result.textContent,/\$12,300/);
+elements.advisory.value='0';events.advisory();events.change();assert.equal(elements.personal.disabled,true);assert.equal(elements.personal.value,0);assert.match(result.textContent,/Calculate again/);submit();assert.match(result.textContent,/\$3,500/);
+elements.advisory.value='9800';events.advisory();assert.equal(elements.personal.disabled,false);fields.forEach(k=>elements[k].value='100');submit();assert.match(result.textContent,/\$1,974,800/);
+valid=false;events.input();submit();assert.match(result.textContent,/Calculate again/);
+console.log('PASS: default, independent mixed arithmetic, edit invalidation, advisory scope reset, upper boundary, invalid form');

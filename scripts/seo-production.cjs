@@ -35,3 +35,6 @@ if (!process.argv.includes('--source')) require('./install-meta-pixel.cjs')(root
 
 // Verify fee arithmetic in the final generated guide.
 if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-fee-calculator.cjs'),root], {cwd:repo,stdio:'inherit'});
+
+// Keep the published estimator consistent with the latest inputs.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-engagement-budget.cjs'),path.join(root,'pricing/index.html')], {cwd:repo,stdio:'inherit'});

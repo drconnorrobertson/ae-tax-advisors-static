@@ -2248,6 +2248,11 @@
                 personal.disabled = Number(form.elements.advisory.value) === 0;
                 if (personal.disabled) personal.value = 0;
             }
+            function invalidateBudget() {
+                result.textContent = 'Selections changed. Calculate again to update your preliminary budget.';
+            }
+            form.addEventListener('input', invalidateBudget);
+            form.addEventListener('change', invalidateBudget);
             form.elements.advisory.addEventListener('change', syncScope);
             form.addEventListener('submit', event => {
                 event.preventDefault();
