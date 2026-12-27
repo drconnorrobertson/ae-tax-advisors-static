@@ -15,7 +15,7 @@ import content_press as P
 
 BASE = "/press/"
 PUBLISHED = "2026-08-15"
-MODIFIED = "2026-12-16"
+MODIFIED = "2026-12-27"
 
 PRESS_CSS = """
     <style>
@@ -177,6 +177,7 @@ def main() -> int:
                             "@type": "NewsArticle",
                             "headline": p["title"],
                             "url": p["url"],
+                            **({"datePublished": p["date"]} if p.get("date") else {}),
                             "abstract": p["summary"],
                             "publisher": {"@type": "Organization", "name": p["outlet"]},
                             "about": {"@id": org_id},

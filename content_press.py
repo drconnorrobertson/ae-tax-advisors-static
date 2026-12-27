@@ -8,6 +8,15 @@ this list, so adding a mention is a one-line change plus a rebuild.
 
 PRESS = [
 {
+ "title": "AE Tax Advisors Opens Year-End Planning Reviews for Business Owners and Real Estate Investors Ahead of the 2026 Tax Year Close",
+ "outlet": "Yahoo Finance",
+ "url": "https://finance.yahoo.com/small-business/articles/ae-tax-advisors-opens-end-171400955.html",
+ "date": "2026-12-24",
+ "topic": "Tax Advisory",
+ "summary": "In a company press release on Yahoo Finance, AE Tax Advisors announced that business owners, real estate investors and high-income professionals can request a year-end tax planning review for 2026.",
+ "verification": "Headline and December 24, 2026 release date verified on Yahoo Finance."
+},
+{
  "title": "AE Tax Advisors: The Case for Year-Round Tax Strategy",
  "outlet": "International Business Times Singapore",
  "url": "https://www.ibtimes.sg/ae-tax-advisors-case-year-round-tax-strategy-97574",
@@ -15,6 +24,14 @@ PRESS = [
  "topic": "Tax Advisory",
  "summary": "International Business Times Singapore profiles AE Tax Advisors’ year-round planning for business owners and real estate investors, including its three-year return review.",
  "verification": "Headline and publication date verified on the publisher page."
+},
+{
+ "title": "AE Tax Advisors on Why Short-Term Rental Owners Should Document Before They Deduct",
+ "outlet": "Grit Daily",
+ "url": "https://gritdaily.com/short-term-rental-tax-deductions-documentation/",
+ "date": None,
+ "topic": "Real Estate Tax",
+ "summary": "Grit Daily features AE Tax Advisors on the documentation behind short-term rental tax planning, including participation records and cost segregation.",
 },
 {
  "title": "AE Tax Advisors on the Money Problem Nobody Warns Creatives About",
