@@ -38,3 +38,6 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 
 // Keep the published estimator consistent with the latest inputs.
 if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath, [path.join(__dirname,'test-engagement-budget.cjs'),path.join(root,'pricing/index.html')], {cwd:repo,stdio:'inherit'});
+
+// Verify every supported fit-answer combination in the final generated tool.
+if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'test-fit-ties.cjs'),path.join(root,'compare/tax-advisor-fit-assessment/index.html')],{cwd:repo,stdio:'inherit'});
