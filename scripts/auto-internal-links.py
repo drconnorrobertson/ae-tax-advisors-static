@@ -17,6 +17,7 @@ LIMIT = 8
 
 # Match the next decision even when other articles share more title words.
 DECISION_TOOLS = {
+    '/guides/condo-coop-rental-depreciation-questions/': '/blog/cost-segregation-cooperative-apartment-stock/',
     '/business-tax-questions/should-food-truck-owners-elect-s-corp-status/': '/s-corp-tax-savings-calculator/',
     '/business-tax-questions/should-restaurant-owners-elect-s-corp-status/': '/s-corp-tax-savings-calculator/',
 }
