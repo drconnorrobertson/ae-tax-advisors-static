@@ -15,7 +15,7 @@
 
   // Keep wide data tables inside a keyboard-accessible scrolling region.
   function prepareTables() {
-    document.querySelectorAll('main table').forEach((table) => {
+    document.querySelectorAll('main table').forEach((table, index) => {
       let wrapper = table.parentElement;
       if (!wrapper.classList.contains('ae-table-scroll')) {
         const style = getComputedStyle(wrapper);
@@ -30,7 +30,7 @@
       if (wrapper.scrollWidth > wrapper.clientWidth + 1) {
         wrapper.tabIndex = 0; wrapper.setAttribute('role', 'region');
         const caption = table.querySelector('caption');
-        wrapper.setAttribute('aria-label', caption ? caption.textContent.trim() : 'Scrollable data table');
+        wrapper.setAttribute('aria-label', caption ? caption.textContent.trim() : `Scrollable data table ${index + 1}`);
       } else {
         wrapper.removeAttribute('tabindex'); wrapper.removeAttribute('role'); wrapper.removeAttribute('aria-label');
       }
@@ -68,6 +68,19 @@
     const submenu = group.querySelector(':scope > .dropdown-content');
     if (!link || !submenu) return;
 
+    // Escape must override both hover and focus-within until the menu is reopened.
+    group.addEventListener('pointerenter', () => group.classList.remove('submenu-dismissed'));
+    group.addEventListener('focusin', (event) => {
+      if (!group.contains(event.relatedTarget)) group.classList.remove('submenu-dismissed');
+    });
+    link.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowDown' && !compactNavigation.matches) {
+        event.preventDefault();
+        group.classList.remove('submenu-dismissed');
+        submenu.querySelector('a[href]')?.focus();
+      }
+    });
+
     const label = link.textContent.replace('▾', '').trim();
     const submenuId = `mobile-submenu-${index + 1}`;
     submenu.id = submenu.id || submenuId;
@@ -92,7 +105,17 @@
   document.documentElement.classList.add('site-ux-ready');
 
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && compactNavigation.matches && menu.classList.contains('open')) {
+    if (event.key !== 'Escape') return;
+    if (!compactNavigation.matches) {
+      groups.forEach((group) => {
+        if (group.matches(':hover, :focus-within')) {
+          group.classList.add('submenu-dismissed');
+          if (group.contains(document.activeElement)) {
+            group.querySelector('.nav-link').focus({ preventScroll: true });
+          }
+        }
+      });
+    } else if (menu.classList.contains('open')) {
       closeMenu({ restoreFocus: true });
     }
   });
@@ -101,6 +124,12 @@
     if (compactNavigation.matches && menu.classList.contains('open') && !event.target.closest('header')) {
       closeMenu();
     }
+  });
+
+  // Tabbing out must not leave a fixed menu covering the next control.
+  document.addEventListener('focusin', (event) => {
+    if (compactNavigation.matches && menu.classList.contains('open') &&
+        !menu.contains(event.target) && event.target !== menuButton) closeMenu();
   });
 
   compactNavigation.addEventListener('change', () => closeMenu());

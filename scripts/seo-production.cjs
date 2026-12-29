@@ -41,3 +41,6 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 
 // Verify every supported fit-answer combination in the final generated tool.
 if (!process.argv.includes('--source')) require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'test-fit-ties.cjs'),path.join(root,'compare/tax-advisor-fit-assessment/index.html')],{cwd:repo,stdio:'inherit'});
+
+// Include templates generated after the shared header pass.
+if (!process.argv.includes('--source')) require('./accessibility.cjs').enhancePages(root);
