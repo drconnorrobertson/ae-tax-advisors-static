@@ -3051,7 +3051,7 @@ footer a {
 .featured-sep,
 .testimonial-stars,
 .required { color: var(--accent-text); }
-.contact-info-card a { color: var(--accent-text) !important; }
+.contact-info-card a:not(.btn-cta) { color: var(--accent-text) !important; }
 
 /* Finish the few controls that landed just below the 44px interaction floor. */
 @media (min-width: 1361px) {
@@ -3089,7 +3089,7 @@ footer a {
 .skip-link { position: fixed; top: 8px; left: 8px; z-index: 10000; padding: 12px 18px; background: #1b2a4a; color: #fff; transform: translateY(-160%); border-radius: 4px; }
 .skip-link:focus { transform: translateY(0); color: #fff; outline: 3px solid #c4a462; outline-offset: 2px; }
 .ae-table-scroll:focus-visible { outline: 3px solid #8d6d32; outline-offset: 3px; }
-main:focus { outline: none; }
+main:focus-visible { outline: 3px solid var(--primary); outline-offset: -3px; }
 [hidden] { display: none !important; }
 
 /* Shared research cards: separate providers and keep actions inside their card. */
@@ -3229,3 +3229,42 @@ main p a:not([class*="btn"]), main li a:not([class*="btn"]) {
     margin-bottom: 12px;
     font-weight: 700;
 }
+
+/* Leave space for the fixed consultation bar when tabbing through the page. */
+@media (max-width: 1360px) {
+    html:has(.sticky-cta) { scroll-padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+
+    /* Short article menus have no toggle. Keep their links available at zoom. */
+    header .header-inner:has(> :is(.main-nav, .nav-links)):not(:has(.mobile-toggle)) {
+        flex-wrap: wrap;
+        height: auto;
+        padding-block: 8px;
+        gap: 8px;
+    }
+    header .header-inner:not(:has(.mobile-toggle)) > :is(.main-nav, .nav-links) {
+        display: flex;
+        position: static;
+        flex-flow: row wrap;
+        align-items: center;
+        gap: 8px 16px;
+        padding: 0;
+        box-shadow: none;
+        border: 0;
+    }
+    header .header-inner:not(:has(.mobile-toggle)) .nav-cta {
+        width: auto;
+        margin: 0;
+    }
+}
+@media (min-width: 1361px) {
+    .nav-dropdown.submenu-dismissed > .dropdown-content { display: none; }
+    .nav-dropdown.submenu-dismissed .arrow { transform: none; }
+}
+
+/* The white inner ring stays visible on navy and the navy edge on light surfaces. */
+body :is(a, button, input, select, textarea, summary, [tabindex="0"]):focus-visible {
+    outline: 3px solid #102231 !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 3px white !important;
+}
+.breadcrumbs a { text-decoration: underline; text-underline-offset: .16em; }
