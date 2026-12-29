@@ -44,3 +44,6 @@ if (!process.argv.includes('--source')) require('node:child_process').execFileSy
 
 // Include templates generated after the shared header pass.
 if (!process.argv.includes('--source')) require('./accessibility.cjs').enhancePages(root);
+
+// Add and validate the reviewed page's downloadable working copy after all publishing passes.
+require('./publish-working-copy.cjs')(root);
