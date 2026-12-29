@@ -37,5 +37,6 @@ for (const command of [
   "python3 scripts/check-table-cells.py public",
   "python3 scripts/repair-source-links.py public",
   "node scripts/test-amendment-followup.cjs public",
+  "node -e \"require('./scripts/publish-working-copy.cjs')('public')\"",
   "node scripts/check-sitewide-links.cjs public"
 ]) execSync(command, {cwd:root,stdio:'inherit'});
