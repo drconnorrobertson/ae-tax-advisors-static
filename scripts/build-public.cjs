@@ -26,7 +26,7 @@ for (const relative of publicCsv) {
 // Already-published report and exports derived from public case studies.
 // Other research and source datasets remain outside the public build.
 const publicResearch = new Set(['research/index.html', 'research/tax-planning-case-study-outcomes/index.html', 'research/tax-planning-case-study-outcomes.json', 'research/tax-planning-case-study-outcomes.csv']);
-const assetTypes = new Set(['.css', '.js', '.png', '.jpg', '.jpeg', '.svg', '.gif', '.webp', '.avif', '.ico', '.woff', '.woff2', '.ttf', '.otf', '.mp4', '.webm', '.pdf']);
+const assetTypes = new Set(['.css', '.js', '.png', '.jpg', '.jpeg', '.svg', '.gif', '.webp', '.avif', '.ico', '.woff', '.woff2', '.ttf', '.otf', '.mp4', '.vtt', '.webm', '.pdf']);
 function allowed(relative) {
   const parts = relative.split('/');
   if (relative === '.well-known/llms.txt') return true;

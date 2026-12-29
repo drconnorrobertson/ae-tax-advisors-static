@@ -17,3 +17,24 @@ const existing = addSkipLink(shared).replace(' tabindex="-1"', '');
 assert.equal(addSkipLink(existing), addSkipLink(shared));
 assert.equal(addSkipLink(fixture.replace('<header>Site</header>', '')), fixture.replace('<header>Site</header>', ''));
 console.log('Skip link and focus target fixtures passed');
+
+const { addWidgetHelp, repairArticle } = require('./accessibility.cjs');
+const url = 'https://api.leadconnectorhq.com/widget/booking/Example123';
+const frame = `<iframe src="${url}" title="Book a time"></iframe>`;
+const calendar = fixture.replace('Article', `<div class="cal-frame">${frame}</div>`);
+const help = addWidgetHelp(calendar);
+assert.ok(help.indexOf('href="tel:') < help.indexOf('<div class="cal-frame">'));
+assert.match(help, /href="mailto:/);
+assert.ok(help.includes(frame));
+assert.ok(help.includes(`href="${url}"`));
+assert.equal(addWidgetHelp(help), help);
+const fallback = calendar.replace('</main>', `<a href="${url}">Calendar</a></main>`);
+assert.equal(addWidgetHelp(fallback).split(`href="${url}"`).length, 2);
+assert.equal(addWidgetHelp(fixture), fixture);
+
+const article = '<main><article class="blog-post">Guide</article></main><footer>Contact</footer></body>';
+const broken = article + '</html    <article class="blog-post">Old export</article></body></html>';
+assert.equal(repairArticle(broken).trim(), article + '</html>');
+assert.equal(repairArticle(fixture), fixture);
+assert.throws(() => repairArticle(broken.replace('</article>', '')), /incomplete article/);
+console.log('Widget alternatives and article boundaries passed');
