@@ -2217,8 +2217,9 @@
             <input id="schedule-c-returns" name="scheduleC" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <label for="schedule-c-properties">Schedule C properties ($250 each)</label>
             <input id="schedule-c-properties" name="scheduleCProperties" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <p id="rental-count-help">If you have two rentals and one is new, enter 2 under Schedule E rental properties and 1 below. One year of rental reporting costs $500. The new property adds $250, bringing the rental fees to $750.</p>
             <label for="new-schedule-e-properties">New Schedule E property add-ons ($250 each, in addition to the annual base fee)</label>
-            <input id="new-schedule-e-properties" name="newScheduleE" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
+            <input id="new-schedule-e-properties" aria-describedby="rental-count-help" name="newScheduleE" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <label for="disposed-properties">Disposed property add-ons ($250 each)</label>
             <input id="disposed-properties" name="disposedProperties" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <label for="partner-changes">Partner additions or removals ($250 each)</label>
@@ -2234,7 +2235,7 @@
             <label for="amended-years">Business return amendments (business-year count × $2,500)</label>
             <input id="amended-years" name="amended" type="number" min="0" max="100" step="1" value="0" required style="width:100%;padding:10px;margin:6px 0 18px">
             <button class="btn-cta" type="submit">Calculate preliminary budget</button>
-            <p id="project-cost-result" role="status" aria-live="polite" style="font-weight:700;margin:18px 0">Select services to estimate your project.</p>
+            <p id="project-cost-result" role="status" aria-live="polite" style="font-weight:700;margin:18px 0;white-space:pre-line">Select services to estimate your project.</p>
             <p>Cost segregation, additional schedules, state filings and other specialized work may require separate pricing. For studies, use the <a href="https://www.stratumcostsegregation.com/pricing/">Stratum study fee estimator</a>. Starting preparation fees can increase with complexity.</p>
             <p><a href="/discovery/">Discuss your project and confirm the fee</a></p>
         </form>
@@ -2258,14 +2259,49 @@
                 event.preventDefault();
                 if (!form.reportValidity()) return;
                 const advisory = Number(form.elements.advisory.value);
-                const returnFees = 1500 * Number(form.elements.business.value) + 1000 * Number(personal.value) + 2500 * Number(form.elements.amended.value);
-                const scheduleFees = 500 * Number(form.elements.scheduleC.value) + 250 * (Number(form.elements.scheduleCProperties.value) + Number(form.elements.scheduleE.value));
-                const k1Fees = 100 * (Number(form.elements.inboundK1.value) + Number(form.elements.outboundK1.value));
-                const addOnFees = 250 * (Number(form.elements.newScheduleE.value) + Number(form.elements.disposedProperties.value) + Number(form.elements.partnerChanges.value)) + 500 * Number(form.elements.payrollSetups.value);
-                const rdCreditFees = 10000 * Number(form.elements.rdCreditYears.value);
-                const bookkeepingFees = 1800 * Number(form.elements.bookkeepingCleanup.value) + 400 * Number(form.elements.bookkeepingMonths.value);
-                const total = advisory + returnFees + scheduleFees + k1Fees + addOnFees + rdCreditFees + bookkeepingFees;
-                result.textContent = 'Preliminary budget: ' + money.format(total) + (advisory ? ' (advisory payment installments: ' + money.format(advisory / 2) + ' each).' : '.') + ' Additional scoped fees may apply.';
+                if (Number(form.elements.newScheduleE.value) > Number(form.elements.scheduleE.value)) {
+                    result.textContent = 'Count each new rental in the Schedule E rental properties total above, then enter only the new ones in the add-on field. Calculate again after correcting the counts.';
+                    return;
+                }
+                const lines = [];
+                let total = advisory;
+                if (advisory) {
+                    lines.push('Advisory: ' + money.format(advisory) + ' (two payments of ' + money.format(advisory / 2) + ' each, 30 days apart).');
+                }
+                function addFee(field, label, rate) {
+                    const count = Number(form.elements[field].value);
+                    if (!count) return;
+                    const fee = count * rate;
+                    total += fee;
+                    lines.push(label + ': ' + count + ' × ' + money.format(rate) + ' = ' + money.format(fee));
+                }
+                addFee('business', 'Business returns', 1500);
+                addFee('personal', 'Household returns', 1000);
+                addFee('scheduleE', 'Schedule E rental base fees', 250);
+                addFee('inboundK1', 'Inbound K-1s', 100);
+                addFee('outboundK1', 'Outbound K-1s', 100);
+                addFee('scheduleC', 'Schedule C preparations', 500);
+                addFee('scheduleCProperties', 'Schedule C properties', 250);
+                addFee('newScheduleE', 'New Schedule E properties', 250);
+                addFee('disposedProperties', 'Disposed properties', 250);
+                addFee('partnerChanges', 'Partner changes', 250);
+                addFee('payrollSetups', 'Payroll setups', 500);
+                addFee('bookkeepingCleanup', 'Bookkeeping cleanup (12-month blocks)', 1800);
+                addFee('bookkeepingMonths', 'Monthly bookkeeping', 400);
+                addFee('rdCreditYears', 'R&D credit services (tax years)', 10000);
+                addFee('amended', 'Business return amendments', 2500);
+
+                if (!lines.length) {
+                    result.textContent = 'Select at least one service to calculate a budget. For a household return without advisory, ask us for a quote.';
+                    return;
+                }
+                const extras = total - advisory;
+                if (advisory && extras) {
+                    lines.push('Fees outside the two advisory payments: ' + money.format(extras) + '.');
+                }
+                lines.push('Preliminary budget: ' + money.format(total) + '. Additional scoped fees may apply.');
+                lines.push('Confirm the included work, extra fees and payment dates in your written proposal.');
+                result.textContent = lines.join('\n');
             });
             syncScope();
         })();
