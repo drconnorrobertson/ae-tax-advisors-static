@@ -8,4 +8,4 @@ function run(removeIndex,slug){
  const chosen=rs[removeIndex];handler({target:{closest:()=>({hasAttribute:k=>k==='data-remove',closest:()=>chosen})}});
  assert.equal(rs.length,2);return focused;
 }
-assert.equal(run(0,'tax-advisor-document-request-tracker'),1);assert.equal(run(1,'tax-advisor-document-request-tracker'),2);assert.equal(run(2,'tax-advisor-document-request-tracker'),1);assert.equal(run(1,'other-workbook'),-1);console.log('PASS: first/middle/last-row focus and unchanged other workbook behavior');
+assert.equal(run(0,'tax-advisor-document-request-tracker'),1);assert.equal(run(1,'tax-advisor-document-request-tracker'),2);assert.equal(run(2,'tax-advisor-document-request-tracker'),1);assert.equal(run(0,'tax-advisor-proposal-assumption-register'),1);assert.equal(run(1,'tax-advisor-proposal-assumption-register'),2);assert.equal(run(2,'tax-advisor-proposal-assumption-register'),1);assert.equal(run(1,'other-workbook'),-1);console.log('PASS: first/middle/last-row focus in document and proposal worksheets; unchanged other workbook behavior');
