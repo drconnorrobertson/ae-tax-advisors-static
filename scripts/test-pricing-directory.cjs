@@ -1,0 +1,23 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const code=fs.readFileSync(process.argv[2],'utf8'),html=fs.readFileSync(process.argv[3],'utf8');
+const select=html.match(/<select id="provider-category">([\s\S]*?)<\/select>/)[1];
+const options=[...select.matchAll(/<option value="([^"]*)">([^<]*)<\/option>/g)].map(m=>({value:m[1],textContent:m[2]}));
+const tbody=html.match(/<tbody id="provider-rows">([\s\S]*?)<\/tbody>/)[1];
+const rows=[...tbody.matchAll(/<tr ([^>]+)>([\s\S]*?)<\/tr>/g)].map(m=>{const a=Object.fromEntries([...m[1].matchAll(/data-(provider|kind|category)="([^"]*)"/g)].map(x=>[x[1],x[2]]));const cell={textContent:m[2].match(/<td>([^<]*)<\/td>/)[1]};return {dataset:a,cell,hidden:false,querySelector:()=>cell};});
+const events={},search={value:'',addEventListener:(e,f)=>events.search=f},evidence={value:'',addEventListener:(e,f)=>events.evidence=f},category={value:'',options,addEventListener:(e,f)=>events.category=f},count={textContent:''};
+vm.runInNewContext(code,{document:{getElementById:id=>({'provider-search':search,'provider-evidence':evidence,'provider-category':category,'provider-count':count}[id]),querySelectorAll:()=>rows},Map});
+assert(rows.length>0);
+for(const row of rows)assert.equal(row.cell.textContent,options.find(o=>o.value===row.dataset.category).textContent);
+const run=()=>events.search(), visible=()=>rows.filter(r=>!r.hidden).length;
+run();assert.equal(visible(),rows.length);
+for(const option of options.filter(o=>o.value)){category.value=option.value;run();assert.equal(visible(),rows.filter(r=>r.dataset.category===option.value).length);}
+category.value='costseg';evidence.value='published';run();assert.equal(visible(),rows.filter(r=>r.dataset.category==='costseg'&&r.dataset.kind==='published').length);
+category.value='';evidence.value='';search.value='  TAX HIVE  ';run();assert.equal(visible(),1);assert.equal(count.textContent,'1 provider');
+search.value='no-such-provider-xyz';run();assert.equal(visible(),0);assert.equal(count.textContent,'0 providers');
+search.value='';run();assert.equal(visible(),rows.length);
+const unknown={dataset:{provider:'future provider',category:'future',kind:'quote'},cell:{textContent:'Original future label'},querySelector(){return this.cell;}};
+vm.runInNewContext(code,{document:{getElementById:id=>({'provider-search':search,'provider-evidence':evidence,'provider-category':category,'provider-count':count}[id]),querySelectorAll:()=>[unknown]},Map});
+assert.equal(unknown.cell.textContent,'Original future label');
+vm.runInNewContext(code,{document:{getElementById:()=>null}});
+console.log('PASS: all '+rows.length+' labels, all '+(options.length-1)+' category filters, combined evidence, search, empty/reset, unknown category and missing controls');

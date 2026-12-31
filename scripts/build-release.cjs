@@ -4,6 +4,7 @@ const {execSync} = require('node:child_process');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 for (const command of [
+  "node scripts/test-pricing-directory.cjs assets/competitor-pricing.js compare/competitor-pricing/index.html",
   "node scripts/test-document-tracker-focus.cjs assets/owner-workbooks.js",
   "node scripts/build-public.cjs",
   "python3 scripts/build-property-records.py public",
