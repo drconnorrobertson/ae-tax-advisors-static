@@ -65,5 +65,21 @@ class InternalLinkTest(unittest.TestCase):
             link()
             self.assertNotIn('href="/s-corp-tax-savings-calculator/"', question.read_text())
 
+            # Keep article recommendations separate from orphaned calendars.
+            directory = page('/sitemap/', 'Site map')
+            booking = page('/book-advisor/', 'Book a rental finance call')
+            old.write_text(old.read_text().replace('</main>', '<ul class="related-articles">'
+                           '<li><a href="/rental-finance-loan/">Hand-picked guide</a></li></ul></main>'))
+            home.write_text(home.read_text().replace('</main>', '<a href="/sitemap/">Site map</a></main>'))
+            sitemap()
+            link()
+            link('--check')
+            self.assertIn('href="/book-advisor/"', directory.read_text())
+            self.assertNotIn('href="/book-advisor/"', old.read_text() + home.read_text())
+            self.assertNotIn('Related resources', old.read_text())
+            self.assertIn('auto-related:start', old.read_text())
+            self.assertEqual(old.read_text().count('href="/rental-finance-loan/"'), 1)
+            self.assertNotIn('auto-related:start', booking.read_text())
+
 if __name__ == '__main__':
     unittest.main()
