@@ -10,7 +10,18 @@ assert.match(enhanced, /<script defer src="\/assets\/site-ux.js" data-ae-navigat
 assert.equal(ensureSharedUx(enhanced), enhanced);
 assert.ok(enhanced.includes(header), 'inline handler and header unchanged');
 for (const untouched of [fixture.replace(header, ''), fixture.replace('aria-controls="primary-nav"','aria-controls="other"'), fixture.replace('id="primary-nav"','id="other"'), fixture.replace('</head>', '<script defer src="/assets/site-ux.js?v=1"></script></head>')]) assert.equal(ensureSharedUx(untouched), untouched);
+const locationFixture = fixture.replace('</head>', '<link rel="canonical" href="https://www.aetaxadvisors.com/alabama/"></head>')
+  .replace('</nav>', '<a href="/blog/" aria-current="page">Blog</a><a href="/alabama/" aria-current="page">Alabama</a></nav>');
+const resolved = ensureSharedUx(locationFixture);
+assert.ok(resolved.includes('<a href="/blog/">Blog</a>'));
+assert.ok(resolved.includes('<a href="/alabama/" aria-current="page">Alabama</a>'));
 const costMenu = '<div class="nav-dropdown"><a href="/cost-segregation-airbnb/" class="nav-link">Cost Segregation <span class="arrow">▾</span></a><div class="dropdown-content"><a href="/cost-segregation-airbnb/" class="dropdown-item">Cost Seg for Airbnb/STR</a></div></div>';
+const resources = '<a href="#" class="nav-link active">Resources <span class="arrow">▾</span></a>';
+const resourcePage = fixture.replace('</nav>', resources + '</nav>') + '<a href="#">Other</a>';
+const linked = ensureSharedUx(resourcePage);
+assert.ok(linked.includes(resources.replace('href="#"', 'href="/resources/"')));
+assert.ok(linked.includes('<a href="#">Other</a>'));
+assert.equal(ensureSharedUx(linked), linked);
 const menuFixture = fixture.replace('</nav>', costMenu + '</nav>');
 const routed = ensureSharedUx(menuFixture);
 assert.ok(routed.includes('<a href="/cost-segregation-study/" class="nav-link">Cost Segregation'));

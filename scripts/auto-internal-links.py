@@ -13,7 +13,46 @@ import xml.etree.ElementTree as ET
 BLOCK = re.compile(r'<!-- auto-related:start -->.*?<!-- auto-related:end -->\s*', re.S)
 WORDS = re.compile(r'[a-z0-9]{2,}')
 STOP = set('the and for from with your you how what when why where which that this into about can are does should will best guide page html index www com'.split())
+# Site branding and collection names are poor evidence of a shared topic.
+STOP.update("ae tax taxes advisor advisors planning blog guides studies articles resources questions profiles compare".split())
 LIMIT = 8
+
+# Prefer the next useful decision on hubs where titles alone are ambiguous.
+HUB_LINKS = {
+    '/profiles/': ('/compare/tax-advisor-buying-guide/', '/ae-tax-advisors-reviews/', '/editorial-policy/'),
+    '/sitemap/': (),
+    '/': ('/client-results/', '/ae-tax-advisors-reviews/', '/locations/'),
+    '/case-studies/': ('/research/tax-planning-case-study-outcomes/', '/client-results/', '/ae-tax-advisors-reviews/'),
+    '/bios/': ('/ae-tax-advisors-reviews/', '/client-results/', '/locations/'),
+    '/client-results/': ('/research/tax-planning-case-study-outcomes/', '/ae-tax-advisors-reviews/'),
+    '/about/': ('/client-results/', '/editorial-policy/', '/locations/'),
+    '/contact/': ('/locations/', '/data-security-policy/', '/privacy-policy/'),
+    '/blog/': ('/editorial-policy/', '/research/tax-planning-case-study-outcomes/', '/business-tax-questions/'),
+    '/pricing/': ('/compare/tax-advisor-buying-guide/', '/client-results/', '/ae-tax-advisors-reviews/'),
+    '/compare/': ('/compare/tax-advisor-buying-guide/', '/profiles/', '/ae-tax-advisors-reviews/'),
+    '/resources/': ('/business-tax-questions/', '/research/tax-planning-case-study-outcomes/', '/cost-segregation-resources/'),
+    '/services/': ('/client-results/', '/cost-segregation-resources/', '/business-tax-questions/'),
+    '/faq/': ('/business-tax-questions/', '/editorial-policy/', '/cost-segregation-resources/'),
+}
+POLICIES = {'/privacy-policy/', '/data-security-policy/', '/disclaimer/',
+            '/terms-of-service/', '/editorial-policy/', '/ai-disclosure/'}
+
+
+def is_appointment(path, page):
+    """Separate scheduling and follow-up workflows from editorial recommendations."""
+    if path.endswith('/book/'):
+        return True
+    if path.count('/') != 2:
+        return False
+    return bool(
+        re.search(r'<iframe\b[^>]+/widget/booking/', page.html, re.I)
+        or path.startswith(('/ae-tax-advisors-onboarding-', '/onboarding-', '/discovery-', '/book-'))
+        or path in {'/onboarding/', '/discovery/', '/check-in/', '/precall/',
+                    '/cost-seg-onboarding/', '/cost-seg-discovery/', '/alicia-survey/'}
+        or re.match(r'^/(?:\d+-day-(?:call|followup|recap)|[^/]+-\d+min|[^/]+-consultation)/$', path)
+        or re.match(r'^(?:Book (?:a |your |with )|Schedule your .*call)', page.label, re.I)
+    )
+
 
 # Match the next decision even when other articles share more title words.
 DECISION_TOOLS = {
@@ -139,11 +178,37 @@ def generate(pages):
     incoming = Counter(dest for links in existing.values() for dest in links)
     added = defaultdict(set)
 
+    paths = {url: urlsplit(url).path for url in pages}
+    appointments = {u for u in pages if is_appointment(paths[u], pages[u])}
+    # A state name alone should not send an Alabama reader to Alaska.
+    preferred_links = {}
+    for url, path in paths.items():
+        if path in HUB_LINKS:
+            preferred_links[url] = HUB_LINKS[path]
+        elif path in POLICIES:
+            preferred_links[url] = sorted(POLICIES)
+        elif path.count('/') == 2 and 'name="geo.region" content="US-' in pages[url].html and 'Cost Segregation' in pages[url].label:
+            preferred_links[url] = ('/cost-segregation-resources/', '/cost-segregation-documents-checklist/',
+                                    '/cost-segregation-study-cost-pricing/', '/tools/cost-seg-calculator/')
+    directory = next((url for url, path in paths.items() if path == '/sitemap/'), None)
+    editorial = pages.keys() - appointments - preferred_links.keys()
+    profiles = {url for url in editorial if paths[url].startswith('/profiles/')}
+
     def candidates(url):
+        if url not in editorial:
+            return []
+
         pool = set()
         for word in sorted(tokens[url], key=lambda w: (len(postings[w]), w))[:12]:
             if len(postings[word]) <= 500:
                 pool.update(postings[word])
+        # Do not promote appointment calendars or surveys as reading suggestions.
+        # Provider directory names can match ordinary words (e.g. "wave" or "choice").
+        if url in profiles:
+            pool.intersection_update(profiles)
+        else:
+            pool.intersection_update(editorial)
+            pool.difference_update(profiles)
         pool.discard(url)
         return sorted(pool, key=lambda other: (
             -round(sum(weights[w] for w in sorted(tokens[url] & tokens[other])), 10)
@@ -160,16 +225,22 @@ def generate(pages):
                     incoming[target] += 1
                     break
     for source in pages:
+        if source in appointments or source == directory:
+            continue
         choices = candidates(source)
+        if source in preferred_links:
+            paths_to_try = preferred_links[source]
+            choices = [urljoin(source, path) for path in paths_to_try]
+            choices = [url for url in choices if url in pages and url != source]
         tool = DECISION_TOOLS.get(urlsplit(source).path)
         if tool:
             destination = urljoin(source, tool)
-            if destination in pages and destination != source:
+            if destination in editorial and destination != source:
                 if destination in choices:
                     choices.remove(destination)
                 choices.insert(0, destination)
         for target in choices:
-            if len(added[source]) >= 5:
+            if len(added[source]) >= 4:
                 break
             if target not in existing[source] | added[source]:
                 added[source].add(target)
@@ -192,10 +263,18 @@ def generate(pages):
     for target in pages:
         if target in reached:
             continue
-        preferred = candidates(target) + groups[group(target)]
-        source = next((url for url in preferred if url in reached and len(added[url]) < LIMIT), None)
-        if source is None:
-            source = next((url for url in sorted(reached) if len(added[url]) < LIMIT), None)
+        # Keep previously orphaned calendars discoverable through the site map
+        # without interrupting an article or suggesting the wrong appointment.
+        if target in appointments and directory in reached:
+            source = directory
+        else:
+            preferred = candidates(target) + groups[group(target)]
+            source = next((url for url in preferred if url in reached and url in editorial
+                           and len(added[url]) < LIMIT), None)
+            if source is None:
+                source = next((url for url in sorted(reached & editorial) if len(added[url]) < LIMIT), None)
+            if source is None and len(added[home]) < LIMIT:
+                source = home
         if source is None:
             raise ValueError('Unable to connect sitemap page: ' + target)
         added[source].add(target)
@@ -203,14 +282,40 @@ def generate(pages):
         visit(target)
     return added, incoming, reached
 
+def link_label(page):
+    # Old calendar headings include internal abbreviations or identical titles.
+    path = urlsplit(page.url).path
+    if path == '/precall/':
+        return 'Prepare for your consultation'
+    if path == '/discovery-youtube/':
+        return 'Discovery call for YouTube visitors'
+    if path.startswith('/ae-tax-advisors-onboarding-call-today'):
+        option = path.rstrip('/').split('-')[-1]
+        return 'Onboarding call' if not option.isdigit() else 'Onboarding call (option ' + option + ')'
+    duration = re.fullmatch(r'/([a-z]+)-(\d+)min/', path)
+    if duration:
+        return f'{duration[1].capitalize()} — {duration[2]}-minute appointment'
+    return page.label
+
+
 def render(page, targets, pages):
     if not targets:
         return page.html
-    items = ''.join('<li><a href="' + escape(urlsplit(url).path, quote=True) + '">' +
-                    escape(pages[url].label) + '</a></li>' for url in sorted(targets))
-    block = ('<!-- auto-related:start -->\n<section aria-label="Related resources" '
+    labels = {url: link_label(pages[url]) for url in targets}
+    ordered = sorted(targets, key=lambda u: (labels[u].casefold(), u))
+    items = ''.join('<li><a href="' + escape(urlsplit(url).path, quote=True) + '">'
+                    + escape(labels[url]) + '</a></li>' for url in ordered)
+    # Extend the existing reading list in place, preserving hand-picked links first.
+    reading = re.search(r'<ul class="related-articles">(?:(?!</?ul\b).)*</ul>', page.html, re.S)
+    if reading and urlsplit(page.url).path != '/sitemap/':
+        before = reading.end() - len('</ul>')
+        return (page.html[:before] + '<!-- auto-related:start -->' + items
+                + '<!-- auto-related:end -->' + page.html[before:])
+    heading = ('Appointments and client forms' if urlsplit(page.url).path == '/sitemap/'
+               else 'Related resources')
+    block = ('<!-- auto-related:start -->\n<section class="ae-next-links" aria-label="' + heading + '" '
              'style="max-width:70rem;margin:2rem auto;padding:1rem 1.5rem">'
-             '<h2>Related resources</h2><ul>' + items + '</ul></section>\n'
+             '<h2>' + heading + '</h2><ul>' + items + '</ul></section>\n'
              '<!-- auto-related:end -->\n')
     ends = list(re.finditer(r'</main\s*>', page.html, re.I))
     if not ends:
