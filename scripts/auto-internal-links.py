@@ -1,5 +1,6 @@
 """Build crawlable related-reading links from the final public sitemap inventory."""
 import argparse
+import comparison_navigation
 from collections import Counter, defaultdict, deque
 from html import escape
 from html.parser import HTMLParser
@@ -307,6 +308,8 @@ def render(page, targets, pages):
                     + escape(labels[url]) + '</a></li>' for url in ordered)
     # Extend the existing reading list in place, preserving hand-picked links first.
     reading = re.search(r'<ul class="related-articles">(?:(?!</?ul\b).)*</ul>', page.html, re.S)
+    if comparison_navigation.is_guide(urlsplit(page.url).path):
+        reading = re.search(r'<h2>Related Reading</h2>\s*<ul class="related-links">(?:(?!</?ul\b).)*</ul>', page.html, re.S) or reading
     if reading and urlsplit(page.url).path != '/sitemap/':
         before = reading.end() - len('</ul>')
         return (page.html[:before] + '<!-- auto-related:start -->' + items
@@ -333,6 +336,8 @@ def main():
     pages = inventory(args.root, args.domain)
     if not pages:
         raise ValueError('No eligible sitemap pages')
+    for page in pages.values():
+        page.html = comparison_navigation.enhance(page.html, page.url)
     added, incoming, reached = generate(pages)
     changed = 0
     for url, page in pages.items():
