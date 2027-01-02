@@ -11,6 +11,7 @@ for (const command of [
   "python3 scripts/build-return-correction-questions.py public",
   "node scripts/brand-check.mjs public",
   "node scripts/consolidate-content.cjs",
+  "python3 scripts/publish-youtube-articles.py public",
   "node scripts/check-nth-degree.cjs",
   "python3 scripts/improve-editorial-discovery.py public",
   "python3 scripts/enforce-provider-exclusion.py public",
