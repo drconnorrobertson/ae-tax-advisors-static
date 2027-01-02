@@ -34,7 +34,7 @@ class DiscoveryTests(unittest.TestCase):
             urls=re.findall(r'\]\('+re.escape(BASE)+r'([^\)]+)\)',(ROOT/name).read_text())
             self.assertTrue(all(u in self.pages or (u.endswith(('.xml','.json','.txt')) and (ROOT/u.lstrip('/')).is_file()) for u in urls),name)
 
-    def test_crawlers_can_see_public_content_and_staging_noindex(self):
+    def test_crawlers_can_see_public_content_and_staging_redirects(self):
         parser=urllib.robotparser.RobotFileParser();parser.parse((ROOT/'robots.txt').read_text().splitlines())
         for bot in ('Googlebot','Bingbot','OAI-SearchBot','ChatGPT-User','PerplexityBot','ClaudeBot','Claude-SearchBot','Claude-User','Perplexity-User','GPTBot','Google-Extended','Applebot','Applebot-Extended','MistralAI-User','MistralAI-Index','DuckDuckBot','CCBot','UnlistedSearchCrawler'):
             self.assertTrue(parser.can_fetch(bot,BASE+'/cost-segregation-study/'),bot)
@@ -42,6 +42,20 @@ class DiscoveryTests(unittest.TestCase):
             # stdlib robotparser does not implement Google's wildcard matching.
             # Check that there is no bot-specific group overriding the wildcard group.
             self.assertFalse(any(bot.lower() in [a.lower() for a in e.useragents] for e in parser.entries),bot)
+
+    def test_retired_staging_links_go_directly_to_public_articles(self):
+        mapping = redirects()
+        paths = {src for src in mapping if src.startswith('/blog-staging/')}
+        self.assertTrue(paths)
+        for src in paths:
+            with self.subTest(source=src):
+                destination = mapping[src]
+                self.assertNotIn(destination, mapping)
+                self.assertTrue(destination.startswith('/blog/'))
+                self.assertFalse((ROOT / src.strip('/') / 'index.html').exists())
+                article = ROOT / destination.strip('/') / 'index.html'
+                meta = Metadata(article.read_text(encoding='utf-8'))
+                self.assertEqual(meta.canonical, BASE + destination)
 
     def test_consolidation_has_no_chain(self):
         mapping=redirects()
