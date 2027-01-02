@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Keep utility and duplicate URLs out of the search index.
+"""Keep meeting links, confirmations, test pages and duplicate URLs out of search.
 
-The pages remain live for clients and campaigns. Search engines can still crawl
-their links, but the primary sitemap is reserved for substantive search pages.
+Public scheduling, onboarding, follow-up and policy pages belong in the sitemap.
 """
 
 from __future__ import annotations
@@ -15,21 +14,9 @@ ROBOTS = re.compile(r'<meta name="robots" content="[^"]*">', re.I)
 CANONICAL = re.compile(r'<link rel="canonical" href="[^"]*">', re.I)
 
 NOINDEX = {
-    "alicia-survey", "alicia-zoom", "christina-zoom", "jack-zoom",
-    "krister-zoom", "mark-zoom", "nick-zoom", "connor-zoom",
-    "ashley-30min", "ashley-45min", "ashley-60min",
-    "alicia-30min", "alicia-45min", "alicia-60min",
-    "christina-30min", "christina-45min", "christina-60min",
-    "thank-you", "onboarding", "onboarding-call",
-    "ae-tax-advisors-onboarding-calendar", "ae-tax-advisors-onboarding-form",
-    "ae-tax-advisors-onboarding-call-today",
-    "ae-tax-advisors-onboarding-call-today-2",
-    "ae-tax-advisors-onboarding-call-today-3",
-    "check-in", "precall", "7-day-recap", "7-day-followup",
-    "30-day-recap", "30-day-followup", "30-minute-consultation",
-    "45-minute-consultation", "60-minute-consultation", "zoom-consultation",
-    "connor-1-1", "discovery-facebook", "discovery-youtube",
-    "blog/test-delete-me", "blog/test-push-verification",
+    "alicia-zoom", "christina-zoom", "jack-zoom", "krister-zoom",
+    "mark-zoom", "nick-zoom", "connor-zoom", "connor-1-1",
+    "thank-you", "blog/test-delete-me", "blog/test-push-verification",
     "christina-30", "christina-60", "tools/property-review-prep",
 }
 
