@@ -1796,6 +1796,1166 @@
       "source": "/c-corporation-strategy-guide.pdf",
       "destination": "/c-corporation-strategy/",
       "permanent": true
+    },
+    {
+      "source": "/blog-staging/1031-exchange-alternatives",
+      "destination": "/blog/1031-exchange-alternatives/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/1031-exchange-alternatives/",
+      "destination": "/blog/1031-exchange-alternatives/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/1031-exchange-planning-timing",
+      "destination": "/blog/1031-exchange-planning-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/1031-exchange-planning-timing/",
+      "destination": "/blog/1031-exchange-planning-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/1031-exchange-planning-timing-rules-mistakes",
+      "destination": "/blog/1031-exchange-planning-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/1031-exchange-planning-timing-rules-mistakes/",
+      "destination": "/blog/1031-exchange-planning-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/3115-change-accounting-method-playbook",
+      "destination": "/blog/3115-change-accounting-method-playbook/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/3115-change-accounting-method-playbook/",
+      "destination": "/blog/3115-change-accounting-method-playbook/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/5-signs-cpa-doesnt-understand-real-estate-tax",
+      "destination": "/blog/5-signs-cpa-doesnt-understand-real-estate-tax/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/5-signs-cpa-doesnt-understand-real-estate-tax/",
+      "destination": "/blog/5-signs-cpa-doesnt-understand-real-estate-tax/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/accountable-plan-setup-s-corp-benefits",
+      "destination": "/blog/accountable-plan-setup-s-corp-benefits/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/accountable-plan-setup-s-corp-benefits/",
+      "destination": "/blog/accountable-plan-setup-s-corp-benefits/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/ai-tax-advice-vs-professional-strategy",
+      "destination": "/blog/ai-tax-advice-vs-professional-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/ai-tax-advice-vs-professional-strategy/",
+      "destination": "/blog/ai-tax-advice-vs-professional-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/augusta-rule-irc-280a-business-owners",
+      "destination": "/blog/augusta-rule-irc-280a-business-owners/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/augusta-rule-irc-280a-business-owners/",
+      "destination": "/blog/augusta-rule-irc-280a-business-owners/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/augusta-rule-real-estate-investors-irc-280a",
+      "destination": "/blog/augusta-rule-real-estate-investors-irc-280a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/augusta-rule-real-estate-investors-irc-280a/",
+      "destination": "/blog/augusta-rule-real-estate-investors-irc-280a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/bonus-depreciation-2025-2026-real-estate-investors",
+      "destination": "/blog/bonus-depreciation-2025-2026-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/bonus-depreciation-2025-2026-real-estate-investors/",
+      "destination": "/blog/bonus-depreciation-2025-2026-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/bonus-depreciation-obbba-permanent-100-percent",
+      "destination": "/blog/bonus-depreciation-obbba-permanent-100-percent/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/bonus-depreciation-obbba-permanent-100-percent/",
+      "destination": "/blog/bonus-depreciation-obbba-permanent-100-percent/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/bonus-depreciation-obbba-real-estate-changes",
+      "destination": "/blog/bonus-depreciation-obbba-real-estate-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/bonus-depreciation-obbba-real-estate-changes/",
+      "destination": "/blog/bonus-depreciation-obbba-real-estate-changes/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/bookkeeper-and-tax-strategist-same-team",
+      "destination": "/blog/bookkeeper-and-tax-strategist-same-team/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/bookkeeper-and-tax-strategist-same-team/",
+      "destination": "/blog/bookkeeper-and-tax-strategist-same-team/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/building-tax-efficient-portfolio-from-scratch",
+      "destination": "/blog/building-tax-efficient-portfolio-from-scratch/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/building-tax-efficient-portfolio-from-scratch/",
+      "destination": "/blog/building-tax-efficient-portfolio-from-scratch/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/business-valuation-divorce-proceedings",
+      "destination": "/blog/business-valuation-divorce-proceedings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/business-valuation-divorce-proceedings/",
+      "destination": "/blog/business-valuation-divorce-proceedings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/clean-up-books-before-selling-business",
+      "destination": "/blog/clean-up-books-before-selling-business/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/clean-up-books-before-selling-business/",
+      "destination": "/blog/clean-up-books-before-selling-business/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/community-property-vs-separate-property-business",
+      "destination": "/blog/community-property-vs-separate-property-business/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/community-property-vs-separate-property-business/",
+      "destination": "/blog/community-property-vs-separate-property-business/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/comparing-tax-advisory-fees-apples-to-oranges",
+      "destination": "/blog/comparing-tax-advisory-fees-apples-to-oranges/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/comparing-tax-advisory-fees-apples-to-oranges/",
+      "destination": "/blog/comparing-tax-advisory-fees-apples-to-oranges/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/convert-primary-residence-to-rental-property",
+      "destination": "/blog/convert-primary-residence-to-rental-property/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/convert-primary-residence-to-rental-property/",
+      "destination": "/blog/convert-primary-residence-to-rental-property/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-airbnb-year-1-depreciation",
+      "destination": "/blog/cost-segregation-airbnb-year-1-depreciation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-airbnb-year-1-depreciation/",
+      "destination": "/blog/cost-segregation-airbnb-year-1-depreciation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-basics-rental-properties",
+      "destination": "/blog/cost-segregation-basics-rental-properties/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-basics-rental-properties/",
+      "destination": "/blog/cost-segregation-basics-rental-properties/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-myths-costing-you-money",
+      "destination": "/blog/cost-segregation-myths-costing-you-money/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-myths-costing-you-money/",
+      "destination": "/blog/cost-segregation-myths-costing-you-money/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-new-construction-vs-existing",
+      "destination": "/blog/cost-segregation-new-construction-vs-existing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-new-construction-vs-existing/",
+      "destination": "/blog/cost-segregation-new-construction-vs-existing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-six-figure-tax-savings",
+      "destination": "/blog/cost-segregation-six-figure-tax-savings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-six-figure-tax-savings/",
+      "destination": "/blog/cost-segregation-six-figure-tax-savings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-study-str-properties-guide",
+      "destination": "/blog/cost-segregation-for-airbnb-short-term-rental-properties/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/cost-segregation-study-str-properties-guide/",
+      "destination": "/blog/cost-segregation-for-airbnb-short-term-rental-properties/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/deducting-str-losses-against-w2-income",
+      "destination": "/blog/deducting-str-losses-against-w2-income/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/deducting-str-losses-against-w2-income/",
+      "destination": "/blog/deducting-str-losses-against-w2-income/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/depreciation-recapture-planning",
+      "destination": "/blog/depreciation-recapture-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/depreciation-recapture-planning/",
+      "destination": "/blog/depreciation-recapture-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/discovery-call-what-to-expect-ae-tax",
+      "destination": "/blog/discovery-call-what-to-expect-ae-tax/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/discovery-call-what-to-expect-ae-tax/",
+      "destination": "/blog/discovery-call-what-to-expect-ae-tax/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/diy-entity-structuring-tax-bomb",
+      "destination": "/blog/diy-entity-structuring-tax-bomb/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/diy-entity-structuring-tax-bomb/",
+      "destination": "/blog/diy-entity-structuring-tax-bomb/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/entity-restructuring-multi-property-portfolios",
+      "destination": "/blog/entity-restructuring-multi-property-portfolios/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/entity-restructuring-multi-property-portfolios/",
+      "destination": "/blog/entity-restructuring-multi-property-portfolios/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/entity-structuring-rental-property-portfolios",
+      "destination": "/blog/entity-structuring-rental-property-portfolios/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/entity-structuring-rental-property-portfolios/",
+      "destination": "/blog/entity-structuring-rental-property-portfolios/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/entity-structuring-rental-property-portfolios-guide",
+      "destination": "/blog/entity-structuring-rental-property-portfolios-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/entity-structuring-rental-property-portfolios-guide/",
+      "destination": "/blog/entity-structuring-rental-property-portfolios-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/estimated-tax-payment-strategies-business-owners",
+      "destination": "/blog/estimated-tax-payment-strategies-business-owners/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/estimated-tax-payment-strategies-business-owners/",
+      "destination": "/blog/estimated-tax-payment-strategies-business-owners/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/filing-status-optimization-during-separation",
+      "destination": "/blog/filing-status-optimization-during-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/filing-status-optimization-during-separation/",
+      "destination": "/blog/filing-status-optimization-during-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/first-time-penalty-abatement-irs",
+      "destination": "/blog/first-time-penalty-abatement-irs/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/first-time-penalty-abatement-irs/",
+      "destination": "/blog/first-time-penalty-abatement-irs/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/first-year-investor-guide-tax-optimized-real-estate",
+      "destination": "/blog/first-year-investor-guide-tax-optimized-real-estate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/first-year-investor-guide-tax-optimized-real-estate/",
+      "destination": "/blog/first-year-investor-guide-tax-optimized-real-estate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/form-3115-cost-segregation-catch-up",
+      "destination": "/blog/form-3115-cost-segregation-catch-up/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/form-3115-cost-segregation-catch-up/",
+      "destination": "/blog/form-3115-cost-segregation-catch-up/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/form-3115-tax-strategy-cpa-not-telling-you",
+      "destination": "/blog/form-3115-tax-strategy-cpa-not-telling-you/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/form-3115-tax-strategy-cpa-not-telling-you/",
+      "destination": "/blog/form-3115-tax-strategy-cpa-not-telling-you/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/from-62k-tax-bill-to-zero",
+      "destination": "/blog/from-62k-tax-bill-to-zero/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/from-62k-tax-bill-to-zero/",
+      "destination": "/blog/from-62k-tax-bill-to-zero/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/grouping-elections-real-estate-irc-469",
+      "destination": "/blog/grouping-elections-real-estate-irc-469/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/grouping-elections-real-estate-irc-469/",
+      "destination": "/blog/grouping-elections-real-estate-irc-469/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/hidden-cost-of-cheap-tax-preparation",
+      "destination": "/blog/hidden-cost-of-cheap-tax-preparation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/hidden-cost-of-cheap-tax-preparation/",
+      "destination": "/blog/hidden-cost-of-cheap-tax-preparation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/home-office-deduction-s-corp-owners",
+      "destination": "/blog/home-office-deduction-s-corp-owners/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/home-office-deduction-s-corp-owners/",
+      "destination": "/blog/home-office-deduction-s-corp-owners/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-much-should-you-pay-tax-advisory",
+      "destination": "/blog/how-much-should-you-pay-tax-advisory/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-much-should-you-pay-tax-advisory/",
+      "destination": "/blog/how-much-should-you-pay-tax-advisory/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-to-depreciate-furnished-rentals",
+      "destination": "/blog/how-to-depreciate-furnished-rentals/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-to-depreciate-furnished-rentals/",
+      "destination": "/blog/how-to-depreciate-furnished-rentals/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-to-evaluate-cost-segregation-study",
+      "destination": "/blog/how-to-evaluate-cost-segregation-study/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-to-evaluate-cost-segregation-study/",
+      "destination": "/blog/how-to-evaluate-cost-segregation-study/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-to-evaluate-tax-advisor",
+      "destination": "/blog/how-to-evaluate-tax-advisor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-to-evaluate-tax-advisor/",
+      "destination": "/blog/how-to-evaluate-tax-advisor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-to-respond-irs-notice",
+      "destination": "/blog/how-to-respond-irs-notice/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/how-to-respond-irs-notice/",
+      "destination": "/blog/how-to-respond-irs-notice/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/innocent-spouse-relief-irc-6015",
+      "destination": "/blog/innocent-spouse-relief-irc-6015/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/innocent-spouse-relief-irc-6015/",
+      "destination": "/blog/innocent-spouse-relief-irc-6015/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/insurance-entity-structure-asset-protection-guide",
+      "destination": "/blog/insurance-entity-structure-asset-protection-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/insurance-entity-structure-asset-protection-guide/",
+      "destination": "/blog/insurance-entity-structure-asset-protection-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/investor-saved-127k-cost-segregation-study",
+      "destination": "/blog/investor-saved-127k-cost-segregation-study/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/investor-saved-127k-cost-segregation-study/",
+      "destination": "/blog/investor-saved-127k-cost-segregation-study/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/irc-1041-tax-free-spousal-transfers",
+      "destination": "/blog/irc-1041-tax-free-spousal-transfers/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/irc-1041-tax-free-spousal-transfers/",
+      "destination": "/blog/irc-1041-tax-free-spousal-transfers/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/irc-1060-asset-classification-business-sellers",
+      "destination": "/blog/irc-1060-asset-classification-business-sellers/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/irc-1060-asset-classification-business-sellers/",
+      "destination": "/blog/irc-1060-asset-classification-business-sellers/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/irc-469-passive-activity-loss-rules-real-estate",
+      "destination": "/blog/irc-469-passive-activity-loss-rules-real-estate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/irc-469-passive-activity-loss-rules-real-estate/",
+      "destination": "/blog/irc-469-passive-activity-loss-rules-real-estate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/irc-section-168-accelerated-depreciation-explained",
+      "destination": "/blog/irc-section-168-accelerated-depreciation-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/irc-section-168-accelerated-depreciation-explained/",
+      "destination": "/blog/irc-section-168-accelerated-depreciation-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/landlord-guide-depreciation-27-5-vs-39-year",
+      "destination": "/blog/landlord-guide-depreciation-27-5-vs-39-year/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/landlord-guide-depreciation-27-5-vs-39-year/",
+      "destination": "/blog/landlord-guide-depreciation-27-5-vs-39-year/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/late-s-corp-election-form-2553-strategies",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/late-s-corp-election-form-2553-strategies/",
+      "destination": "/blog/late-s-corp-election-form-2553-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/lookback-depreciation-recovering-missed-deductions",
+      "destination": "/blog/lookback-depreciation-recovering-missed-deductions/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/lookback-depreciation-recovering-missed-deductions/",
+      "destination": "/blog/lookback-depreciation-recovering-missed-deductions/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/material-participation-str-investors",
+      "destination": "/blog/material-participation-str-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/material-participation-str-investors/",
+      "destination": "/blog/material-participation-str-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/material-participation-tests-str-owners",
+      "destination": "/blog/material-participation-tests-str-owners-irc-469/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/material-participation-tests-str-owners/",
+      "destination": "/blog/material-participation-tests-str-owners-irc-469/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/material-participation-tests-str-owners-irc-469",
+      "destination": "/blog/material-participation-tests-str-owners-irc-469/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/material-participation-tests-str-owners-irc-469/",
+      "destination": "/blog/material-participation-tests-str-owners-irc-469/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/merp-medical-expense-reimbursement-plan-s-corp",
+      "destination": "/blog/merp-medical-expense-reimbursement-plan-s-corp/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/merp-medical-expense-reimbursement-plan-s-corp/",
+      "destination": "/blog/merp-medical-expense-reimbursement-plan-s-corp/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/mfs-vs-mfj-analysis-divorcing-couples",
+      "destination": "/blog/mfs-vs-mfj-analysis-divorcing-couples/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/mfs-vs-mfj-analysis-divorcing-couples/",
+      "destination": "/blog/mfs-vs-mfj-analysis-divorcing-couples/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/multi-entity-structures-liability-protection",
+      "destination": "/blog/multi-entity-structures-liability-protection/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/multi-entity-structures-liability-protection/",
+      "destination": "/blog/multi-entity-structures-liability-protection/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/multi-property-portfolio-restructuring-saves-200k",
+      "destination": "/blog/multi-property-portfolio-restructuring-saves-200k/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/multi-property-portfolio-restructuring-saves-200k/",
+      "destination": "/blog/multi-property-portfolio-restructuring-saves-200k/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/non-compete-allocation-tax-treatment",
+      "destination": "/blog/non-compete-allocation-tax-treatment/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/non-compete-allocation-tax-treatment/",
+      "destination": "/blog/non-compete-allocation-tax-treatment/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/offer-in-compromise-myths-reality",
+      "destination": "/blog/offer-in-compromise-myths-reality/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/offer-in-compromise-myths-reality/",
+      "destination": "/blog/offer-in-compromise-myths-reality/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/operating-agreement-asset-protection-provisions",
+      "destination": "/blog/operating-agreement-asset-protection-provisions/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/operating-agreement-asset-protection-provisions/",
+      "destination": "/blog/operating-agreement-asset-protection-provisions/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/partial-asset-disposition-overlooked-tax-strategy",
+      "destination": "/blog/partial-asset-disposition-overlooked-tax-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/partial-asset-disposition-overlooked-tax-strategy/",
+      "destination": "/blog/partial-asset-disposition-overlooked-tax-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/passive-activity-loss-rules-investor-guide",
+      "destination": "/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/passive-activity-loss-rules-investor-guide/",
+      "destination": "/blog/passive-activity-loss-rules-for-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/personal-expenses-through-business-irs-risk",
+      "destination": "/blog/personal-expenses-through-business-irs-risk/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/personal-expenses-through-business-irs-risk/",
+      "destination": "/blog/personal-expenses-through-business-irs-risk/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/post-divorce-entity-restructuring",
+      "destination": "/blog/post-divorce-entity-restructuring/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/post-divorce-entity-restructuring/",
+      "destination": "/blog/post-divorce-entity-restructuring/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/protecting-s-corp-basis-during-divorce",
+      "destination": "/blog/protecting-s-corp-basis-during-divorce/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/protecting-s-corp-basis-during-divorce/",
+      "destination": "/blog/protecting-s-corp-basis-during-divorce/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/purchase-price-allocation-optimization-business-sale",
+      "destination": "/blog/purchase-price-allocation-optimization-business-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/purchase-price-allocation-optimization-business-sale/",
+      "destination": "/blog/purchase-price-allocation-optimization-business-sale/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/qbi-deduction-optimization-irc-199a",
+      "destination": "/blog/qbi-deduction-optimization-irc-199a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/qbi-deduction-optimization-irc-199a/",
+      "destination": "/blog/qbi-deduction-optimization-irc-199a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/qbi-deduction-optimization-real-estate",
+      "destination": "/blog/qbi-deduction-optimization-real-estate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/qbi-deduction-optimization-real-estate/",
+      "destination": "/blog/qbi-deduction-optimization-real-estate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/qualified-opportunity-zone-business-sale-proceeds",
+      "destination": "/blog/qualified-opportunity-zone-business-sale-proceeds/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/qualified-opportunity-zone-business-sale-proceeds/",
+      "destination": "/blog/qualified-opportunity-zone-business-sale-proceeds/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/qualified-opportunity-zones-real-estate-2026",
+      "destination": "/blog/qualified-opportunity-zones-real-estate-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/qualified-opportunity-zones-real-estate-2026/",
+      "destination": "/blog/qualified-opportunity-zones-real-estate-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-cost-of-not-doing-cost-segregation",
+      "destination": "/blog/real-cost-of-not-doing-cost-segregation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-cost-of-not-doing-cost-segregation/",
+      "destination": "/blog/real-cost-of-not-doing-cost-segregation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-investor-annual-tax-calendar",
+      "destination": "/blog/real-estate-investor-annual-tax-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-investor-annual-tax-calendar/",
+      "destination": "/blog/real-estate-investor-annual-tax-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-investor-estimated-tax-payments",
+      "destination": "/blog/real-estate-investor-estimated-tax-payments/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-investor-estimated-tax-payments/",
+      "destination": "/blog/real-estate-investor-estimated-tax-payments/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-investors-lose-30k-waiting-one-year",
+      "destination": "/blog/real-estate-investors-lose-30k-waiting-one-year/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-investors-lose-30k-waiting-one-year/",
+      "destination": "/blog/real-estate-investors-lose-30k-waiting-one-year/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-professional-status-2026",
+      "destination": "/blog/real-estate-professional-status-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-professional-status-2026/",
+      "destination": "/blog/real-estate-professional-status-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-professional-status-qualification-guide",
+      "destination": "/blog/what-is-real-estate-professional-status-and-how-do-i-qualify/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/real-estate-professional-status-qualification-guide/",
+      "destination": "/blog/what-is-real-estate-professional-status-and-how-do-i-qualify/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/reasonable-compensation-s-corp-analysis",
+      "destination": "/blog/reasonable-compensation-s-corp-analysis/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/reasonable-compensation-s-corp-analysis/",
+      "destination": "/blog/reasonable-compensation-s-corp-analysis/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/retirement-plan-strategies-s-corp-owners",
+      "destination": "/blog/retirement-plan-strategies-s-corp-owners/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/retirement-plan-strategies-s-corp-owners/",
+      "destination": "/blog/retirement-plan-strategies-s-corp-owners/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/s-corp-to-c-corp-conversion-when-it-makes-sense",
+      "destination": "/blog/can-i-convert-my-s-corp-to-a-c-corp-for-tax-savings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/s-corp-to-c-corp-conversion-when-it-makes-sense/",
+      "destination": "/blog/can-i-convert-my-s-corp-to-a-c-corp-for-tax-savings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/s-corp-vs-c-corp-comparison-high-earners",
+      "destination": "/blog/s-corp-vs-c-corp-high-income/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/s-corp-vs-c-corp-comparison-high-earners/",
+      "destination": "/blog/s-corp-vs-c-corp-high-income/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/self-rental-rules-business-rents-from-you",
+      "destination": "/blog/self-rental-rules-business-rents-from-you/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/self-rental-rules-business-rents-from-you/",
+      "destination": "/blog/self-rental-rules-business-rents-from-you/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/shareholder-basis-tracking-before-exit",
+      "destination": "/blog/shareholder-basis-tracking-before-exit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/shareholder-basis-tracking-before-exit/",
+      "destination": "/blog/shareholder-basis-tracking-before-exit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/shareholder-basis-tracking-s-corp-essentials",
+      "destination": "/blog/shareholder-basis-tracking-s-corp-essentials/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/shareholder-basis-tracking-s-corp-essentials/",
+      "destination": "/blog/shareholder-basis-tracking-s-corp-essentials/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/statute-of-limitations-tax-amendments",
+      "destination": "/blog/statute-of-limitations-tax-amendments/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/statute-of-limitations-tax-amendments/",
+      "destination": "/blog/statute-of-limitations-tax-amendments/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/stock-sale-vs-asset-sale-tax-implications",
+      "destination": "/blog/stock-sale-vs-asset-sale-tax-implications/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/stock-sale-vs-asset-sale-tax-implications/",
+      "destination": "/blog/stock-sale-vs-asset-sale-tax-implications/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/str-loophole-7-day-rule-explained",
+      "destination": "/blog/str-loophole-7-day-rule-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/str-loophole-7-day-rule-explained/",
+      "destination": "/blog/str-loophole-7-day-rule-explained/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/str-operators-beating-traditional-landlords-taxes",
+      "destination": "/blog/str-operators-beating-traditional-landlords-taxes/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/str-operators-beating-traditional-landlords-taxes/",
+      "destination": "/blog/str-operators-beating-traditional-landlords-taxes/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/str-vs-ltr-tax-treatment-differences",
+      "destination": "/blog/str-vs-ltr-tax-treatment-differences/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/str-vs-ltr-tax-treatment-differences/",
+      "destination": "/blog/str-vs-ltr-tax-treatment-differences/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/str-vs-ltr-which-saves-more-tax",
+      "destination": "/blog/str-vs-ltr-which-saves-more-tax/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/str-vs-ltr-which-saves-more-tax/",
+      "destination": "/blog/str-vs-ltr-which-saves-more-tax/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/structure-llcs-asset-protection-tax-benefit",
+      "destination": "/blog/structure-llcs-asset-protection-tax-benefit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/structure-llcs-asset-protection-tax-benefit/",
+      "destination": "/blog/structure-llcs-asset-protection-tax-benefit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-planning-is-not-tax-preparation",
+      "destination": "/blog/tax-planning-is-not-tax-preparation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-planning-is-not-tax-preparation/",
+      "destination": "/blog/tax-planning-is-not-tax-preparation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-planning-real-estate-portfolios-over-5m",
+      "destination": "/blog/tax-planning-real-estate-portfolios-over-5m/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-planning-real-estate-portfolios-over-5m/",
+      "destination": "/blog/tax-planning-real-estate-portfolios-over-5m/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-planning-timeline-before-selling-business",
+      "destination": "/blog/tax-planning-timeline-before-selling-business/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-planning-timeline-before-selling-business/",
+      "destination": "/blog/tax-planning-timeline-before-selling-business/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-preparation-vs-tax-strategy-difference",
+      "destination": "/blog/tax-preparation-vs-tax-strategy-difference/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-preparation-vs-tax-strategy-difference/",
+      "destination": "/blog/tax-preparation-vs-tax-strategy-difference/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-strategies-airbnb-vrbo-operators",
+      "destination": "/blog/tax-strategies-airbnb-vrbo-operators/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-strategies-airbnb-vrbo-operators/",
+      "destination": "/blog/tax-strategies-airbnb-vrbo-operators/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-strategies-top-1-percent-real-estate-investors",
+      "destination": "/blog/tax-strategies-top-1-percent-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/tax-strategies-top-1-percent-real-estate-investors/",
+      "destination": "/blog/tax-strategies-top-1-percent-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/unfiled-tax-returns-strategy",
+      "destination": "/blog/unfiled-tax-returns-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/unfiled-tax-returns-strategy/",
+      "destination": "/blog/unfiled-tax-returns-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/voluntary-correction-vs-waiting-for-audit",
+      "destination": "/blog/voluntary-correction-vs-waiting-for-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/voluntary-correction-vs-waiting-for-audit/",
+      "destination": "/blog/voluntary-correction-vs-waiting-for-audit/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/what-to-look-for-real-estate-tax-advisor",
+      "destination": "/blog/what-to-look-for-real-estate-tax-advisor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/what-to-look-for-real-estate-tax-advisor/",
+      "destination": "/blog/what-to-look-for-real-estate-tax-advisor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/what-triggers-irs-audit-s-corp",
+      "destination": "/blog/what-triggers-irs-audit-s-corp/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/what-triggers-irs-audit-s-corp/",
+      "destination": "/blog/what-triggers-irs-audit-s-corp/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/what-you-actually-get-with-ae-tax-advisors",
+      "destination": "/blog/what-you-actually-get-with-ae-tax-advisors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/what-you-actually-get-with-ae-tax-advisors/",
+      "destination": "/blog/what-you-actually-get-with-ae-tax-advisors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/when-to-convert-llc-to-s-corp",
+      "destination": "/blog/when-to-convert-llc-to-s-corp/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/when-to-convert-llc-to-s-corp/",
+      "destination": "/blog/when-to-convert-llc-to-s-corp/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/when-to-fire-your-cpa-7-red-flags",
+      "destination": "/blog/when-to-fire-your-cpa-7-red-flags/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/when-to-fire-your-cpa-7-red-flags/",
+      "destination": "/blog/when-to-fire-your-cpa-7-red-flags/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-7800-tax-advisory-saves-50k",
+      "destination": "/blog/why-7800-tax-advisory-saves-50k/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-7800-tax-advisory-saves-50k/",
+      "destination": "/blog/why-7800-tax-advisory-saves-50k/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-best-investors-hire-tax-strategists",
+      "destination": "/blog/why-best-investors-hire-tax-strategists/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-best-investors-hire-tax-strategists/",
+      "destination": "/blog/why-best-investors-hire-tax-strategists/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-waiting-until-next-year-costs-thousands",
+      "destination": "/blog/why-waiting-until-next-year-costs-thousands/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-waiting-until-next-year-costs-thousands/",
+      "destination": "/blog/why-waiting-until-next-year-costs-thousands/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-your-cpa-costing-money-rental-properties",
+      "destination": "/blog/why-your-cpa-costing-money-rental-properties/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-your-cpa-costing-money-rental-properties/",
+      "destination": "/blog/why-your-cpa-costing-money-rental-properties/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-your-cpa-is-costing-you-thousands",
+      "destination": "/blog/why-your-cpa-is-costing-you-thousands/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/why-your-cpa-is-costing-you-thousands/",
+      "destination": "/blog/why-your-cpa-is-costing-you-thousands/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/year-end-tax-planning-checklist-real-estate-investors",
+      "destination": "/blog/year-end-tax-planning-checklist-real-estate-investors/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-staging/year-end-tax-planning-checklist-real-estate-investors/",
+      "destination": "/blog/year-end-tax-planning-checklist-real-estate-investors/",
+      "permanent": true
     }
   ],
   "headers": [

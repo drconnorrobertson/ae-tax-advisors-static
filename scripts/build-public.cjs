@@ -10,7 +10,7 @@ let discoveryCtaPages = 0, discoveryCtaParagraphs = 0;
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const out = path.join(root, 'public');
-const forbidden = new Set(['public', 'scripts', 'research', 'node_modules']);
+const forbidden = new Set(['public', 'scripts', 'research', 'node_modules', 'blog-staging']);
 // Public ownership-verification file downloaded from the existing FreeListingUSA claim.
 const rootNames = new Set(['robots.txt', 'llms.txt', 'llms-full.txt', 'llms.md', 'feed.xml', 'FreeListingUSA2132950783a30f5899b7c3c4b25520cf.txt']);
 const reviewHolds = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(root, 'discovery_review_holds.json'), 'utf8'))));
