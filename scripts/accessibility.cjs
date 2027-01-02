@@ -50,6 +50,8 @@ function addWidgetHelp(html) {
   const frame = html.match(/<iframe\b[^>]*\bsrc="(https:\/\/api\.leadconnectorhq\.com\/widget\/(booking|form|survey)\/[a-zA-Z0-9_-]+)"[^>]*>/i);
   if (!frame) return html;
   const [, url, kind] = frame;
+  // Keep the R&D lead dialog focused on the first step of booking.
+  if (url === 'https://api.leadconnectorhq.com/widget/form/E7QhoyczAMGZbPQ0pJ4l') return html;
   const calendar = kind === 'booking';
   const heading = calendar ? 'Schedule by phone or email' : 'Get help with this form';
   const direct = html.replace(/<noscript>[\s\S]*?<\/noscript>/gi, '').includes(`href="${url}"`) ? '' :
